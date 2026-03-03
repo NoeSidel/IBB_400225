@@ -1,0 +1,1696 @@
+(*
+T: RESOURCE CPU
+FW: NO
+CI#: 0
+QSL: 281
+QVE: 281
+QVPC: 281
+QPar: 0
+QFBI: 0
+*)
+@V 1 12 0
+SafeModuleOk_0500A3	1	VAR_GLOBAL	@TYP:43
+%SIX 17.0		     
+
+;
+
+@V 1 13 0
+SafeModuleOk_0500A3_1	2	VAR_GLOBAL	@TYP:43
+%SIX 17.1		     
+
+;
+
+@V 1 14 0
+SafeModuleOk_0500A3_2	3	VAR_GLOBAL	@TYP:43
+%SIX 17.2		     
+
+;
+
+@V 1 15 0
+SafeModuleOk_0500A4	4	VAR_GLOBAL	@TYP:43
+%SIX 17.3		     
+
+;
+
+@V 1 16 0
+SafeModuleOk_0500A6	5	VAR_GLOBAL	@TYP:43
+%SIX 17.4		     
+
+;
+
+@V 1 17 0
+SafeModuleOk_0500A6_1	6	VAR_GLOBAL	@TYP:43
+%SIX 17.5		     
+
+;
+
+@V 1 18 0
+SafeModuleOk_0500A6_2	7	VAR_GLOBAL	@TYP:43
+%SIX 17.6		     
+
+;
+
+@V 1 19 0
+SafeModuleOk_0500A7	8	VAR_GLOBAL	@TYP:43
+%SIX 17.7		     
+
+;
+
+@V 1 20 0
+SafeModuleOk_0500A7_1	9	VAR_GLOBAL	@TYP:43
+%SIX 18.0		     
+
+;
+
+@V 1 21 0
+SafeModuleOk_0500A7_2	10	VAR_GLOBAL	@TYP:43
+%SIX 18.1		     
+
+;
+
+@V 1 22 0
+SafeModuleOk_0501A2_1	11	VAR_GLOBAL	@TYP:43
+%SIX 18.2		     
+
+;
+
+@V 1 23 0
+SafeModuleOk_0501A3_1	12	VAR_GLOBAL	@TYP:43
+%SIX 18.3		     
+
+;
+
+@V 1 24 0
+SafeModuleOk_0501A3_2	13	VAR_GLOBAL	@TYP:43
+%SIX 18.7		     
+
+;
+
+@V 1 25 0
+SafeModuleOk_0350U2-M1	14	VAR_GLOBAL	@TYP:43
+%SIX 20.3		     
+
+;
+
+@V 1 26 0
+SafeModuleOk_0350U2_1-M1	15	VAR_GLOBAL	@TYP:43
+%SIX 18.5		     
+
+;
+
+@V 1 27 0
+SafeModuleOk_0350U3-M1	16	VAR_GLOBAL	@TYP:43
+%SIX 19.1		     
+
+;
+
+@V 1 28 0
+SafeModuleOk_0350U3-M2	17	VAR_GLOBAL	@TYP:43
+%SIX 20.2		     
+
+;
+
+@V 1 29 0
+SafeModuleOk_0350U3_1-M1	18	VAR_GLOBAL	@TYP:43
+%SIX 20.5		     
+
+;
+
+@V 1 30 0
+SafeModuleOk_0350U3_1-M2	19	VAR_GLOBAL	@TYP:43
+%SIX 19.3		     
+
+;
+
+@V 1 31 0
+SafeModuleOk_0350U4-M1	20	VAR_GLOBAL	@TYP:43
+%SIX 19.4		     
+
+;
+
+@V 1 32 0
+SafeModuleOk_0350U4-M2	21	VAR_GLOBAL	@TYP:43
+%SIX 19.5		     
+
+;
+
+@V 1 33 0
+SafeModuleOk_0350U5_2-M1	22	VAR_GLOBAL	@TYP:43
+%SIX 20.6		     
+
+;
+
+@V 1 34 0
+SafeModuleOk_6575A1	23	VAR_GLOBAL	@TYP:43
+%SIX 19.7		     
+
+;
+
+@V 1 35 0
+SafeModuleOk_6575A3	24	VAR_GLOBAL	@TYP:43
+%SIX 18.4		     
+
+;
+
+@V 1 36 0
+SafeModuleOk_0410A3	25	VAR_GLOBAL	@TYP:43
+%SIX 19.2		     
+
+;
+
+@V 1 37 0
+SafeModuleOk_0410A3_1	26	VAR_GLOBAL	@TYP:43
+%SIX 19.6		     
+
+;
+
+@V 1 38 0
+SafeModuleOk_0410A3_2	27	VAR_GLOBAL	@TYP:43
+%SIX 20.4		     
+
+;
+
+@V 1 39 0
+SafeModuleOk_0420A3_2	28	VAR_GLOBAL	@TYP:43
+%SIX 20.7		     
+
+;
+
+@V 1 40 0
+SafeModuleOk_Hotmelt	29	VAR_GLOBAL	@TYP:43
+%SIX 18.6		     
+
+;
+
+@V 1 41 0
+SafeModuleOk_Peninsula	30	VAR_GLOBAL	@TYP:43
+%SIX 19.0		     
+
+;
+
+@V 1 43 0
+siMaintPanel	31	VAR_GLOBAL	@TYP:43
+%SIX 82.3		     
+
+;
+
+@V 1 44 0
+soHeadLiftFwd	32	VAR_GLOBAL	@TYP:43
+%SQX 13.1		     
+
+;
+
+@V 1 45 0
+roHeadLiftFwd	33	VAR_GLOBAL	@TYP:1
+%NSQX 132.1		     
+
+;
+
+@V 1 46 0
+soHeadLiftBack	34	VAR_GLOBAL	@TYP:43
+%SQX 13.2		     
+
+;
+
+@V 1 47 0
+roHeadLiftBack	35	VAR_GLOBAL	@TYP:1
+%NSQX 132.2		     
+
+;
+
+@V 1 48 0
+soEnableAirCh1	36	VAR_GLOBAL	@TYP:43
+%SQX 15.5		     
+
+;
+
+@V 1 49 0
+roEnableAirCh1	37	VAR_GLOBAL	@TYP:1
+%NSQX 134.5		     
+
+;
+
+@V 1 50 0
+soEnableAirCh2	38	VAR_GLOBAL	@TYP:43
+%SQX 15.4		     
+
+;
+
+@V 1 51 0
+roEnableAirCh2	39	VAR_GLOBAL	@TYP:1
+%NSQX 134.4		     
+
+;
+
+@V 1 52 0
+siEnableAirFbkCh1	40	VAR_GLOBAL	@TYP:43
+%SIX 82.1		     
+
+;
+
+@V 1 53 0
+siEnableAirFbkCh2	41	VAR_GLOBAL	@TYP:43
+%SIX 82.2		     
+
+;
+
+@V 1 54 0
+soEnableConvIn	42	VAR_GLOBAL	@TYP:43
+%SQX 13.0		     
+
+;
+
+@V 1 55 0
+roEnableConvIn	43	VAR_GLOBAL	@TYP:1
+%NSQX 132.0		     
+
+;
+
+@V 1 56 0
+soEnableConvOut	44	VAR_GLOBAL	@TYP:43
+%SQX 13.3		     
+
+;
+
+@V 1 57 0
+roEnableConvOut	45	VAR_GLOBAL	@TYP:1
+%NSQX 132.3		     
+
+;
+
+@V 1 58 0
+soEnablePlatesCh1	46	VAR_GLOBAL	@TYP:43
+%SQX 15.1		     
+
+;
+
+@V 1 59 0
+roEnablePlatesCh1	47	VAR_GLOBAL	@TYP:1
+%NSQX 134.1		     
+
+;
+
+@V 1 60 0
+siPlatesFbkCh1	48	VAR_GLOBAL	@TYP:43
+%SIX 81.0		     
+
+;
+
+@V 1 62 0
+soEnableIBBCh1	49	VAR_GLOBAL	@TYP:43
+%SQX 64.0		     
+
+;
+
+@V 1 63 0
+roEnableIBBCh1	50	VAR_GLOBAL	@TYP:1
+%NSQX 152.0		     
+
+;
+
+@V 1 64 0
+soEnableIBBCh2	51	VAR_GLOBAL	@TYP:43
+%SQX 64.1		     
+
+;
+
+@V 1 65 0
+roEnableIBBCh2	52	VAR_GLOBAL	@TYP:1
+%NSQX 152.1		     
+
+;
+
+@V 1 66 0
+siIBBWatchDog	53	VAR_GLOBAL	@TYP:43
+%SIX 280.0		     
+
+;
+
+@V 1 68 0
+soEnableCoderCh1	54	VAR_GLOBAL	@TYP:43
+%SQX 13.4		     
+
+;
+
+@V 1 69 0
+roEnableCoderCh1	55	VAR_GLOBAL	@TYP:1
+%NSQX 132.4		     
+
+;
+
+@V 1 70 0
+soEnableCoderCh2	56	VAR_GLOBAL	@TYP:43
+%SQX 13.5		     
+
+;
+
+@V 1 71 0
+roEnableCoderCh2	57	VAR_GLOBAL	@TYP:1
+%NSQX 132.5		     
+
+;
+
+@V 1 72 0
+siEnableCoderFbkCh1	58	VAR_GLOBAL	@TYP:43
+%SIX 80.6		     
+
+;
+
+@V 1 73 0
+siEnableCoderFbkCh2	59	VAR_GLOBAL	@TYP:43
+%SIX 80.7		     
+
+;
+
+@V 1 75 0
+siEmgyOp1	60	VAR_GLOBAL	@TYP:43
+%SIX 58.4		     
+
+;
+
+@V 1 76 0
+siEmgyOp2	61	VAR_GLOBAL	@TYP:43
+%SIX 58.5		     
+
+;
+
+@V 1 77 0
+siEmgyOp3	62	VAR_GLOBAL	@TYP:43
+%SIX 58.6		     
+
+;
+
+@V 1 78 0
+siEmgyOp4	63	VAR_GLOBAL	@TYP:43
+%SIX 247.2		     
+
+;
+
+@V 1 79 0
+siEmgyOp5	64	VAR_GLOBAL	@TYP:43
+%SIX 247.3		     
+
+;
+
+@V 1 80 0
+siEmgyOp6	65	VAR_GLOBAL	@TYP:43
+%SIX 58.7		     
+
+;
+
+@V 1 81 0
+siEmgyOp7	66	VAR_GLOBAL	@TYP:43
+%SIX 59.0		     
+
+;
+
+@V 1 84 0
+siGuard1	67	VAR_GLOBAL	@TYP:43
+%SIX 74.4		     
+
+;
+
+@V 1 85 0
+soGuardUnlock1	68	VAR_GLOBAL	@TYP:43
+%SQX 14.0		     
+
+;
+
+@V 1 86 0
+roGuardUnlock1	69	VAR_GLOBAL	@TYP:1
+%NSQX 133.0		     
+
+;
+
+@V 1 87 0
+siGuard2	70	VAR_GLOBAL	@TYP:43
+%SIX 74.5		     
+
+;
+
+@V 1 88 0
+soGuardUnlock2	71	VAR_GLOBAL	@TYP:43
+%SQX 14.1		     
+
+;
+
+@V 1 89 0
+roGuardUnlock2	72	VAR_GLOBAL	@TYP:1
+%NSQX 133.1		     
+
+;
+
+@V 1 90 0
+siGuard3	73	VAR_GLOBAL	@TYP:43
+%SIX 74.6		     
+
+;
+
+@V 1 91 0
+soGuardUnlock3	74	VAR_GLOBAL	@TYP:43
+%SQX 14.2		     
+
+;
+
+@V 1 92 0
+roGuardUnlock3	75	VAR_GLOBAL	@TYP:1
+%NSQX 133.2		     
+
+;
+
+@V 1 93 0
+siGuard5	76	VAR_GLOBAL	@TYP:43
+%SIX 246.4		     
+
+;
+
+@V 1 94 0
+soGuardUnlock5	77	VAR_GLOBAL	@TYP:43
+%SQX 56.0		     
+
+;
+
+@V 1 95 0
+roGuardUnlock5	78	VAR_GLOBAL	@TYP:1
+		     
+
+;
+
+@V 1 96 0
+siGuard6	79	VAR_GLOBAL	@TYP:43
+%SIX 246.5		     
+
+;
+
+@V 1 97 0
+soGuardUnlock6	80	VAR_GLOBAL	@TYP:43
+%SQX 56.1		     
+
+;
+
+@V 1 98 0
+roGuardUnlock6	81	VAR_GLOBAL	@TYP:1
+		     
+
+;
+
+@V 1 99 0
+roGuardUnlock5_6	82	VAR_GLOBAL	@TYP:1
+%NSQX 151.0		     
+
+;
+
+@V 1 100 0
+siGuard7	83	VAR_GLOBAL	@TYP:43
+%SIX 74.7		     
+
+;
+
+@V 1 101 0
+soGuardUnlock7	84	VAR_GLOBAL	@TYP:43
+%SQX 14.3		     
+
+;
+
+@V 1 102 0
+roGuardUnlock7	85	VAR_GLOBAL	@TYP:1
+%NSQX 133.3		     
+
+;
+
+@V 1 103 0
+siGuard9	86	VAR_GLOBAL	@TYP:43
+%SIX 75.0		     
+
+;
+
+@V 1 104 0
+soGuardUnlock9	87	VAR_GLOBAL	@TYP:43
+%SQX 14.4		     
+
+;
+
+@V 1 105 0
+roGuardUnlock9	88	VAR_GLOBAL	@TYP:1
+%NSQX 133.4		     
+
+;
+
+@V 1 106 0
+siGuard10	89	VAR_GLOBAL	@TYP:43
+%SIX 75.1		     
+
+;
+
+@V 1 107 0
+soGuardUnlock10	90	VAR_GLOBAL	@TYP:43
+%SQX 14.5		     
+
+;
+
+@V 1 108 0
+roGuardUnlock10	91	VAR_GLOBAL	@TYP:1
+%NSQX 133.5		     
+
+;
+
+@V 1 109 0
+siGuard11	92	VAR_GLOBAL	@TYP:43
+%SIX 75.2		     
+
+;
+
+@V 1 110 0
+soGuardUnlock11	93	VAR_GLOBAL	@TYP:43
+%SQX 15.0		     
+
+;
+
+@V 1 111 0
+roGuardUnlock11	94	VAR_GLOBAL	@TYP:1
+%NSQX 134.0		     
+
+;
+
+@V 1 113 0
+siPresenceBay1	95	VAR_GLOBAL	@TYP:43
+%SIX 253.0		     
+
+;
+
+@V 1 114 0
+siPresenceBay2	96	VAR_GLOBAL	@TYP:43
+%SIX 253.1		     
+
+;
+
+@V 1 115 0
+siPresenceBay3	97	VAR_GLOBAL	@TYP:43
+%SIX 101.0		     
+
+;
+
+@V 1 117 0
+siKeyZone2	98	VAR_GLOBAL	@TYP:43
+%SIX 81.4		     
+
+;
+
+@V 1 118 0
+siKeyZone3	99	VAR_GLOBAL	@TYP:43
+%SIX 81.5		     
+
+;
+
+@V 1 119 0
+siKeyZone6	100	VAR_GLOBAL	@TYP:43
+%SIX 81.6		     
+
+;
+
+@V 1 121 0
+siJogPosBay1	101	VAR_GLOBAL	@TYP:43
+%SIX 66.4		     
+
+;
+
+@V 1 122 0
+siJogPosBay2	102	VAR_GLOBAL	@TYP:43
+%SIX 66.5		     
+
+;
+
+@V 1 123 0
+siJogPosBay3	103	VAR_GLOBAL	@TYP:43
+%SIX 66.6		     
+
+;
+
+@V 1 124 0
+siJogPosBay4	104	VAR_GLOBAL	@TYP:43
+%SIX 95.2		     
+
+;
+
+@V 1 125 0
+siJogPosBay5	105	VAR_GLOBAL	@TYP:43
+%SIX 95.3		     
+
+;
+
+@V 1 126 0
+siJogPosOp2	106	VAR_GLOBAL	@TYP:43
+%SIX 66.7		     
+
+;
+
+@V 1 127 0
+siJogPosOp3	107	VAR_GLOBAL	@TYP:43
+%SIX 67.0		     
+
+;
+
+@V 1 128 0
+siJogPosOp4	108	VAR_GLOBAL	@TYP:43
+%SIX 246.6		     
+
+;
+
+@V 1 129 0
+siJogPosOp5	109	VAR_GLOBAL	@TYP:43
+%SIX 246.7		     
+
+;
+
+@V 1 130 0
+siJogPosOp6	110	VAR_GLOBAL	@TYP:43
+%SIX 67.1		     
+
+;
+
+@V 1 131 0
+siJogPosOp7	111	VAR_GLOBAL	@TYP:43
+%SIX 67.2		     
+
+;
+
+@V 1 132 0
+siJogPosOp8	112	VAR_GLOBAL	@TYP:43
+%SIX 67.5		     
+
+;
+
+@V 1 133 0
+siJogNC1OpBay1_3	113	VAR_GLOBAL	@TYP:43
+%SIX 66.0		     
+
+;
+
+@V 1 134 0
+siJogNO1OpBay1_3	114	VAR_GLOBAL	@TYP:43
+%SIX 65.6		     
+
+;
+
+@V 1 135 0
+siJogNC2OpBay1_3	115	VAR_GLOBAL	@TYP:43
+%SIX 66.1		     
+
+;
+
+@V 1 136 0
+siJogNO2OpBay1_3	116	VAR_GLOBAL	@TYP:43
+%SIX 65.7		     
+
+;
+
+@V 1 137 0
+siJogEmgyOpBay1_3	117	VAR_GLOBAL	@TYP:43
+%SIX 67.4		     
+
+;
+
+@V 1 138 0
+siJogNC1Op4_5	118	VAR_GLOBAL	@TYP:43
+%SIX 245.2		     
+
+;
+
+@V 1 139 0
+siJogNO1Op4_5	119	VAR_GLOBAL	@TYP:43
+%SIX 245.0		     
+
+;
+
+@V 1 140 0
+siJogNC2Op4_5	120	VAR_GLOBAL	@TYP:43
+%SIX 245.3		     
+
+;
+
+@V 1 141 0
+siJogNO2Op4_5	121	VAR_GLOBAL	@TYP:43
+%SIX 245.1		     
+
+;
+
+@V 1 142 0
+siJogEmgyOp4_5	122	VAR_GLOBAL	@TYP:43
+%SIX 247.1		     
+
+;
+
+@V 1 143 0
+siJogNC1Bay4_5	123	VAR_GLOBAL	@TYP:43
+%SIX 94.0		     
+
+;
+
+@V 1 144 0
+siJogNO1Bay4_5	124	VAR_GLOBAL	@TYP:43
+%SIX 94.2		     
+
+;
+
+@V 1 145 0
+siJogNC2Bay4_5	125	VAR_GLOBAL	@TYP:43
+%SIX 94.1		     
+
+;
+
+@V 1 146 0
+siJogNO2Bay4_5	126	VAR_GLOBAL	@TYP:43
+%SIX 94.3		     
+
+;
+
+@V 1 147 0
+siJogEmgyBay4_5	127	VAR_GLOBAL	@TYP:43
+%SIX 95.4		     
+
+;
+
+@V 1 149 0
+siUnlockReadyBay1	128	VAR_GLOBAL	@TYP:43
+%SIX 82.4		     
+
+;
+
+@V 1 150 0
+siEmgyBay1	129	VAR_GLOBAL	@TYP:43
+%SIX 59.1		     
+
+;
+
+@V 1 151 0
+siDoorsBay1	130	VAR_GLOBAL	@TYP:43
+%SIX 75.3		     
+
+;
+
+@V 1 152 0
+soEmgyBay1Ch1	131	VAR_GLOBAL	@TYP:43
+%SQX 16.0		     
+
+;
+
+@V 1 153 0
+roEmgyBay1Ch1	132	VAR_GLOBAL	@TYP:1
+%NSQX 135.0		     
+
+;
+
+@V 1 154 0
+soEmgyBay1Ch2	133	VAR_GLOBAL	@TYP:43
+%SQX 16.1		     
+
+;
+
+@V 1 155 0
+roEmgyBay1Ch2	134	VAR_GLOBAL	@TYP:1
+%NSQX 135.1		     
+
+;
+
+@V 1 156 0
+soDoorsBay1Ch1	135	VAR_GLOBAL	@TYP:43
+%SQX 16.2		     
+
+;
+
+@V 1 157 0
+roDoorsBay1Ch1	136	VAR_GLOBAL	@TYP:1
+%NSQX 135.2		     
+
+;
+
+@V 1 158 0
+soDoorsBay1Ch2	137	VAR_GLOBAL	@TYP:43
+%SQX 16.3		     
+
+;
+
+@V 1 159 0
+roDoorsBay1Ch2	138	VAR_GLOBAL	@TYP:1
+%NSQX 135.3		     
+
+;
+
+@V 1 160 0
+soUnlockReadyBay1Ch1	139	VAR_GLOBAL	@TYP:43
+%SQX 16.4		     
+
+;
+
+@V 1 161 0
+roUnlockReadyBay1Ch1	140	VAR_GLOBAL	@TYP:1
+%NSQX 135.4		     
+
+;
+
+@V 1 162 0
+soUnlockReadyBay1Ch2	141	VAR_GLOBAL	@TYP:43
+%SQX 16.5		     
+
+;
+
+@V 1 163 0
+roUnlockReadyBay1Ch2	142	VAR_GLOBAL	@TYP:1
+%NSQX 135.5		     
+
+;
+
+@V 1 165 0
+siUnlockReadyBay2	143	VAR_GLOBAL	@TYP:43
+%SIX 82.5		     
+
+;
+
+@V 1 166 0
+siEmgyBay2	144	VAR_GLOBAL	@TYP:43
+%SIX 59.2		     
+
+;
+
+@V 1 167 0
+siDoorsBay2	145	VAR_GLOBAL	@TYP:43
+%SIX 75.4		     
+
+;
+
+@V 1 168 0
+soEmgyBay2Ch1	146	VAR_GLOBAL	@TYP:43
+%SQX 17.0		     
+
+;
+
+@V 1 169 0
+roEmgyBay2Ch1	147	VAR_GLOBAL	@TYP:1
+%NSQX 136.0		     
+
+;
+
+@V 1 170 0
+soEmgyBay2Ch2	148	VAR_GLOBAL	@TYP:43
+%SQX 17.1		     
+
+;
+
+@V 1 171 0
+roEmgyBay2Ch2	149	VAR_GLOBAL	@TYP:1
+%NSQX 136.1		     
+
+;
+
+@V 1 172 0
+soDoorsBay2Ch1	150	VAR_GLOBAL	@TYP:43
+%SQX 17.2		     
+
+;
+
+@V 1 173 0
+roDoorsBay2Ch1	151	VAR_GLOBAL	@TYP:1
+%NSQX 136.2		     
+
+;
+
+@V 1 174 0
+soDoorsBay2Ch2	152	VAR_GLOBAL	@TYP:43
+%SQX 17.3		     
+
+;
+
+@V 1 175 0
+roDoorsBay2Ch2	153	VAR_GLOBAL	@TYP:1
+%NSQX 136.3		     
+
+;
+
+@V 1 176 0
+soUnlockReadyBay2Ch1	154	VAR_GLOBAL	@TYP:43
+%SQX 17.4		     
+
+;
+
+@V 1 177 0
+roUnlockReadyBay2Ch1	155	VAR_GLOBAL	@TYP:1
+%NSQX 136.4		     
+
+;
+
+@V 1 178 0
+soUnlockReadyBay2Ch2	156	VAR_GLOBAL	@TYP:43
+%SQX 17.5		     
+
+;
+
+@V 1 179 0
+roUnlockReadyBay2Ch2	157	VAR_GLOBAL	@TYP:1
+%NSQX 136.5		     
+
+;
+
+@V 1 181 0
+siUnlockReadyBay3	158	VAR_GLOBAL	@TYP:43
+%SIX 82.6		     
+
+;
+
+@V 1 182 0
+siEmgyBay3	159	VAR_GLOBAL	@TYP:43
+%SIX 59.3		     
+
+;
+
+@V 1 183 0
+siDoorsBay3	160	VAR_GLOBAL	@TYP:43
+%SIX 75.5		     
+
+;
+
+@V 1 184 0
+soEmgyBay3Ch1	161	VAR_GLOBAL	@TYP:43
+%SQX 18.0		     
+
+;
+
+@V 1 185 0
+roEmgyBay3Ch1	162	VAR_GLOBAL	@TYP:1
+%NSQX 137.0		     
+
+;
+
+@V 1 186 0
+soEmgyBay3Ch2	163	VAR_GLOBAL	@TYP:43
+%SQX 18.1		     
+
+;
+
+@V 1 187 0
+roEmgyBay3Ch2	164	VAR_GLOBAL	@TYP:1
+%NSQX 137.1		     
+
+;
+
+@V 1 188 0
+soDoorsBay3Ch1	165	VAR_GLOBAL	@TYP:43
+%SQX 18.2		     
+
+;
+
+@V 1 189 0
+roDoorsBay3Ch1	166	VAR_GLOBAL	@TYP:1
+%NSQX 137.2		     
+
+;
+
+@V 1 190 0
+soDoorsBay3Ch2	167	VAR_GLOBAL	@TYP:43
+%SQX 18.3		     
+
+;
+
+@V 1 191 0
+roDoorsBay3Ch2	168	VAR_GLOBAL	@TYP:1
+%NSQX 137.3		     
+
+;
+
+@V 1 192 0
+soUnlockReadyBay3Ch1	169	VAR_GLOBAL	@TYP:43
+%SQX 18.4		     
+
+;
+
+@V 1 193 0
+roUnlockReadyBay3Ch1	170	VAR_GLOBAL	@TYP:1
+%NSQX 137.4		     
+
+;
+
+@V 1 194 0
+soUnlockReadyBay3Ch2	171	VAR_GLOBAL	@TYP:43
+%SQX 18.5		     
+
+;
+
+@V 1 195 0
+roUnlockReadyBay3Ch2	172	VAR_GLOBAL	@TYP:1
+%NSQX 137.5		     
+
+;
+
+@V 1 197 0
+siUnlockReadyBay4	173	VAR_GLOBAL	@TYP:43
+%SIX 95.0		     
+
+;
+
+@V 1 198 0
+siEmgyBay4	174	VAR_GLOBAL	@TYP:43
+%SIX 94.4		     
+
+;
+
+@V 1 199 0
+siDoorsBay4	175	VAR_GLOBAL	@TYP:43
+%SIX 94.6		     
+
+;
+
+@V 1 200 0
+soEmgyBay4Ch1	176	VAR_GLOBAL	@TYP:43
+%SQX 19.0		     
+
+;
+
+@V 1 201 0
+roEmgyBay4Ch1	177	VAR_GLOBAL	@TYP:1
+%NSQX 138.0		     
+
+;
+
+@V 1 202 0
+soEmgyBay4Ch2	178	VAR_GLOBAL	@TYP:43
+%SQX 19.1		     
+
+;
+
+@V 1 203 0
+roEmgyBay4Ch2	179	VAR_GLOBAL	@TYP:1
+%NSQX 138.1		     
+
+;
+
+@V 1 204 0
+soDoorsBay4Ch1	180	VAR_GLOBAL	@TYP:43
+%SQX 19.2		     
+
+;
+
+@V 1 205 0
+roDoorsBay4Ch1	181	VAR_GLOBAL	@TYP:1
+%NSQX 138.2		     
+
+;
+
+@V 1 206 0
+soDoorsBay4Ch2	182	VAR_GLOBAL	@TYP:43
+%SQX 19.3		     
+
+;
+
+@V 1 207 0
+roDoorsBay4Ch2	183	VAR_GLOBAL	@TYP:1
+%NSQX 138.3		     
+
+;
+
+@V 1 208 0
+soUnlockReadyBay4Ch1	184	VAR_GLOBAL	@TYP:43
+%SQX 19.4		     
+
+;
+
+@V 1 209 0
+roUnlockReadyBay4Ch1	185	VAR_GLOBAL	@TYP:1
+%NSQX 138.4		     
+
+;
+
+@V 1 210 0
+soUnlockReadyBay4Ch2	186	VAR_GLOBAL	@TYP:43
+%SQX 19.5		     
+
+;
+
+@V 1 211 0
+roUnlockReadyBay4Ch2	187	VAR_GLOBAL	@TYP:1
+%NSQX 138.5		     
+
+;
+
+@V 1 213 0
+siUnlockReadyBay5	188	VAR_GLOBAL	@TYP:43
+%SIX 95.1		     
+
+;
+
+@V 1 214 0
+siEmgyBay5	189	VAR_GLOBAL	@TYP:43
+%SIX 94.5		     
+
+;
+
+@V 1 215 0
+siDoorsBay5	190	VAR_GLOBAL	@TYP:43
+%SIX 94.7		     
+
+;
+
+@V 1 216 0
+soEmgyBay5Ch1	191	VAR_GLOBAL	@TYP:43
+%SQX 28.0		     
+
+;
+
+@V 1 217 0
+roEmgyBay5Ch1	192	VAR_GLOBAL	@TYP:1
+%NSQX 139.0		     
+
+;
+
+@V 1 218 0
+soEmgyBay5Ch2	193	VAR_GLOBAL	@TYP:43
+%SQX 28.1		     
+
+;
+
+@V 1 219 0
+roEmgyBay5Ch2	194	VAR_GLOBAL	@TYP:1
+%NSQX 139.1		     
+
+;
+
+@V 1 220 0
+soDoorsBay5Ch1	195	VAR_GLOBAL	@TYP:43
+%SQX 28.2		     
+
+;
+
+@V 1 221 0
+roDoorsBay5Ch1	196	VAR_GLOBAL	@TYP:1
+%NSQX 139.2		     
+
+;
+
+@V 1 222 0
+soDoorsBay5Ch2	197	VAR_GLOBAL	@TYP:43
+%SQX 28.3		     
+
+;
+
+@V 1 223 0
+roDoorsBay5Ch2	198	VAR_GLOBAL	@TYP:1
+%NSQX 139.3		     
+
+;
+
+@V 1 224 0
+soUnlockReadyBay5Ch1	199	VAR_GLOBAL	@TYP:43
+%SQX 28.4		     
+
+;
+
+@V 1 225 0
+roUnlockReadyBay5Ch1	200	VAR_GLOBAL	@TYP:1
+%NSQX 139.4		     
+
+;
+
+@V 1 226 0
+soUnlockReadyBay5Ch2	201	VAR_GLOBAL	@TYP:43
+%SQX 28.5		     
+
+;
+
+@V 1 227 0
+roUnlockReadyBay5Ch2	202	VAR_GLOBAL	@TYP:1
+%NSQX 139.5		     
+
+;
+
+@V 1 229 0
+HanHm_01	203	VAR_GLOBAL	@TYP:43
+%SQX 68.0		     
+
+;
+
+@V 1 230 0
+HanHm_02	204	VAR_GLOBAL	@TYP:43
+%SQX 68.1		     
+
+;
+
+@V 1 231 0
+HanHm_03	205	VAR_GLOBAL	@TYP:43
+%SQX 68.2		     
+
+;
+
+@V 1 232 0
+HanHm_04	206	VAR_GLOBAL	@TYP:43
+%SQX 68.3		     
+
+;
+
+@V 1 233 0
+HanHm_05	207	VAR_GLOBAL	@TYP:43
+%SQX 68.4		     
+
+;
+
+@V 1 234 0
+HanHm_06	208	VAR_GLOBAL	@TYP:43
+%SQX 68.5		     
+
+;
+
+@V 1 235 0
+HanHm_07	209	VAR_GLOBAL	@TYP:43
+%SQX 68.6		     
+
+;
+
+@V 1 236 0
+HanHm_08	210	VAR_GLOBAL	@TYP:43
+%SQX 68.7		     
+
+;
+
+@V 1 238 0
+HanPen_01	211	VAR_GLOBAL	@TYP:43
+%SQX 76.0		     
+
+;
+
+@V 1 239 0
+HanPen_02	212	VAR_GLOBAL	@TYP:43
+%SQX 76.1		     
+
+;
+
+@V 1 240 0
+HanPen_03	213	VAR_GLOBAL	@TYP:43
+%SQX 76.2		     
+
+;
+
+@V 1 241 0
+HanPen_04	214	VAR_GLOBAL	@TYP:43
+%SQX 76.3		     
+
+;
+
+@V 1 242 0
+HanPen_05	215	VAR_GLOBAL	@TYP:43
+%SQX 76.4		     
+
+;
+
+@V 1 243 0
+HanPen_06	216	VAR_GLOBAL	@TYP:43
+%SQX 76.5		     
+
+;
+
+@V 1 244 0
+HanPen_07	217	VAR_GLOBAL	@TYP:43
+%SQX 76.6		     
+
+;
+
+@V 1 245 0
+HanPen_08	218	VAR_GLOBAL	@TYP:43
+%SQX 76.7		     
+
+;
+
+@V 1 246 0
+PenHan_01	219	VAR_GLOBAL	@TYP:43
+%SIX 284.0		     
+
+;
+
+@V 1 247 0
+PenHan_02	220	VAR_GLOBAL	@TYP:43
+%SIX 284.1		     
+
+;
+
+@V 1 248 0
+PenHan_03	221	VAR_GLOBAL	@TYP:43
+%SIX 284.2		     
+
+;
+
+@V 1 249 0
+PenHan_04	222	VAR_GLOBAL	@TYP:43
+%SIX 284.3		     
+
+;
+
+@V 1 250 0
+PenHan_05	223	VAR_GLOBAL	@TYP:43
+%SIX 284.4		     
+
+;
+
+@V 1 251 0
+PenHan_06	224	VAR_GLOBAL	@TYP:43
+%SIX 284.5		     
+
+;
+
+@V 1 252 0
+PenHan_07	225	VAR_GLOBAL	@TYP:43
+%SIX 284.6		     
+
+;
+
+@V 1 253 0
+PenHan_08	226	VAR_GLOBAL	@TYP:43
+%SIX 284.7		     
+
+;
+
+@V 1 255 0
+gSafetyRunning	227	VAR_GLOBAL	@TYP:1
+%NSQX 0.0		     
+
+;
+
+@V 1 256 0
+gSafeAir	228	VAR_GLOBAL	@TYP:1
+%NSQX 0.1		     
+
+;
+
+@V 1 257 0
+gEmergency	229	VAR_GLOBAL	@TYP:1
+%NSQX 0.2		     
+
+;
+
+@V 1 258 0
+gBayEmgy	230	VAR_GLOBAL	@TYP:1
+%NSQX 2.4		     
+
+;
+
+@V 1 259 0
+gResetSafety	231	VAR_GLOBAL	@TYP:1
+%NSIX 0.0		     
+
+;
+
+@V 1 260 0
+gPeninsulaSafeCommOk	232	VAR_GLOBAL	@TYP:1
+%NSQX 4.6		     
+
+;
+
+@V 1 261 0
+gHotmeltSafeCommOk	233	VAR_GLOBAL	@TYP:1
+%NSQX 5.0		     
+
+;
+
+@V 1 263 0
+gMotionIsSafe	234	VAR_GLOBAL	@TYP:1
+%NSQX 0.3		     
+
+;
+
+@V 1 264 0
+gMotionIsEnabled	235	VAR_GLOBAL	@TYP:1
+%NSQX 0.4		     
+
+;
+
+@V 1 265 0
+gEnableMotion	236	VAR_GLOBAL	@TYP:1
+%NSIX 0.1		     
+
+;
+
+@V 1 266 0
+gAxCarouselErr	237	VAR_GLOBAL	@TYP:1
+%NSQX 3.3		     
+
+;
+
+@V 1 267 0
+gAxBeltErr	238	VAR_GLOBAL	@TYP:1
+%NSQX 3.4		     
+
+;
+
+@V 1 268 0
+gAxStar1InErr	239	VAR_GLOBAL	@TYP:1
+%NSQX 3.5		     
+
+;
+
+@V 1 269 0
+gAxStar2InErr	240	VAR_GLOBAL	@TYP:1
+%NSQX 3.6		     
+
+;
+
+@V 1 270 0
+gAxStar1OutErr	241	VAR_GLOBAL	@TYP:1
+%NSQX 3.7		     
+
+;
+
+@V 1 271 0
+gAxStar2OutErr	242	VAR_GLOBAL	@TYP:1
+%NSQX 4.0		     
+
+;
+
+@V 1 272 0
+gAxWormErr	243	VAR_GLOBAL	@TYP:1
+%NSQX 4.1		     
+
+;
+
+@V 1 273 0
+gAxWorm2Err	244	VAR_GLOBAL	@TYP:1
+%NSQX 4.2		     
+
+;
+
+@V 1 274 0
+gAxWormOutErr	245	VAR_GLOBAL	@TYP:1
+%NSQX 4.3		     
+
+;
+
+@V 1 276 0
+gJogCmd	246	VAR_GLOBAL	@TYP:1
+%NSQX 1.0		     
+
+;
+
+@V 1 277 0
+gEnableModeChange	247	VAR_GLOBAL	@TYP:1
+%NSIX 0.3		     
+
+;
+
+@V 1 278 0
+gJogDoorClosed	248	VAR_GLOBAL	@TYP:1
+%NSIX 1.4		     
+
+;
+
+@V 1 279 0
+gErrManyJog	249	VAR_GLOBAL	@TYP:1
+%NSQX 1.1		     
+
+;
+
+@V 1 281 0
+gGuard1UnlockReady	250	VAR_GLOBAL	@TYP:1
+%NSQX 1.3		     
+
+;
+
+@V 1 282 0
+gGuard2UnlockReady	251	VAR_GLOBAL	@TYP:1
+%NSQX 1.4		     
+
+;
+
+@V 1 283 0
+gGuard3UnlockReady	252	VAR_GLOBAL	@TYP:1
+%NSQX 1.5		     
+
+;
+
+@V 1 284 0
+gGuard5UnlockReady	253	VAR_GLOBAL	@TYP:1
+%NSQX 1.7		     
+
+;
+
+@V 1 285 0
+gGuard6UnlockReady	254	VAR_GLOBAL	@TYP:1
+%NSQX 2.0		     
+
+;
+
+@V 1 286 0
+gGuard7UnlockReady	255	VAR_GLOBAL	@TYP:1
+%NSQX 2.1		     
+
+;
+
+@V 1 287 0
+gGuard9UnlockReady	256	VAR_GLOBAL	@TYP:1
+%NSQX 5.5		     
+
+;
+
+@V 1 288 0
+gGuard10UnlockReady	257	VAR_GLOBAL	@TYP:1
+%NSQX 5.6		     
+
+;
+
+@V 1 289 0
+gGuard11UnlockReady	258	VAR_GLOBAL	@TYP:1
+%NSQX 5.7		     
+
+;
+
+@V 1 290 0
+gAllGuardsOk	259	VAR_GLOBAL	@TYP:1
+%NSQX 2.3		     
+
+;
+
+@V 1 291 0
+gPeninsulaGuardsOk	260	VAR_GLOBAL	@TYP:1
+%NSQX 4.5		     
+
+;
+
+@V 1 293 0
+OPT_TwoHandJog	261	VAR_GLOBAL	@TYP:43
+%SIX 0.0		     
+
+;
+
+@V 1 294 0
+OPT_Bay1	262	VAR_GLOBAL	@TYP:43
+%SIX 0.1		     
+
+;
+
+@V 1 295 0
+OPT_Bay2	263	VAR_GLOBAL	@TYP:43
+%SIX 0.2		     
+
+;
+
+@V 1 296 0
+OPT_Bay3	264	VAR_GLOBAL	@TYP:43
+%SIX 0.3		     
+
+;
+
+@V 1 297 0
+OPT_Bay4	265	VAR_GLOBAL	@TYP:43
+%SIX 0.4		     
+
+;
+
+@V 1 298 0
+OPT_Bay5	266	VAR_GLOBAL	@TYP:43
+%SIX 0.5		     
+
+;
+
+@V 1 299 0
+OPT_IBB	267	VAR_GLOBAL	@TYP:43
+%SIX 0.6		     
+
+;
+
+@V 1 300 0
+OPT_Cat3PLd	268	VAR_GLOBAL	@TYP:43
+%SIX 0.7		     
+
+;
+
+@V 1 301 0
+OPT_Peninsula	269	VAR_GLOBAL	@TYP:43
+%SIX 1.0		     
+
+;
+
+@V 1 302 0
+OPT_OP4_5	270	VAR_GLOBAL	@TYP:43
+%SIX 1.1		     
+
+;
+
+@V 1 303 0
+OPT_Flex1	271	VAR_GLOBAL	@TYP:43
+%SIX 3.3		     
+
+;
+
+@V 1 304 0
+OPT_Flex2	272	VAR_GLOBAL	@TYP:43
+%SIX 3.4		     
+
+;
+
+@V 1 305 0
+OPT_Flex3	273	VAR_GLOBAL	@TYP:43
+%SIX 3.5		     
+
+;
+
+@V 1 306 0
+OPT_Flex4	274	VAR_GLOBAL	@TYP:43
+%SIX 3.6		     
+
+;
+
+@V 1 307 0
+OPT_Flex5	275	VAR_GLOBAL	@TYP:43
+%SIX 3.7		     
+
+;
+
+@V 1 308 0
+OPT_Worm	276	VAR_GLOBAL	@TYP:43
+%SIX 1.5		     
+
+;
+
+@V 1 309 0
+OPT_Worm2	277	VAR_GLOBAL	@TYP:43
+%SIX 1.6		     
+
+;
+
+@V 1 310 0
+OPT_Star2In	278	VAR_GLOBAL	@TYP:43
+%SIX 1.7		     
+
+;
+
+@V 1 311 0
+OPT_Star2Out	279	VAR_GLOBAL	@TYP:43
+%SIX 2.0		     
+
+;
+
+@V 1 312 0
+OPT_Belt	280	VAR_GLOBAL	@TYP:43
+%SIX 2.1		     
+
+;
+
+@V 1 313 0
+OPT_WormOut	281	VAR_GLOBAL	@TYP:43
+%SIX 2.2		     
+
+;
+

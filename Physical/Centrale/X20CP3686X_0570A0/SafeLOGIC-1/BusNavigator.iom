@@ -1,0 +1,345 @@
+<!--xml version= "1.0" encoding="utf-8"-->
+<!--IOMapping Version="4.0"-->
+<IOOffsets SIBytes="2048" SOBytes="2048" NSIBytes="1024" NSOBytes="1024" ConnectionsValidOffset="17" >
+		<Module Name="SL21.SM1" Hardware="X20SL8101" SafeLogicID="21" SafeModuleID="1" SISize="1" SOSize="1" NSISize="132" NSOSize="132" SIOffset="16" SOOffset="12" NSIOffset="0" NSOOffset="0" HWTypeCode="5" >
+			<Channel Name="SafeMachineOption00" Mapping="SIX0.0" Variable="OPT_TwoHandJog" />
+			<Channel Name="SafeMachineOption01" Mapping="SIX0.1" Variable="OPT_Bay1" />
+			<Channel Name="SafeMachineOption02" Mapping="SIX0.2" Variable="OPT_Bay2" />
+			<Channel Name="SafeMachineOption03" Mapping="SIX0.3" Variable="OPT_Bay3" />
+			<Channel Name="SafeMachineOption04" Mapping="SIX0.4" Variable="OPT_Bay4" />
+			<Channel Name="SafeMachineOption05" Mapping="SIX0.5" Variable="OPT_Bay5" />
+			<Channel Name="SafeMachineOption06" Mapping="SIX0.6" Variable="OPT_IBB" />
+			<Channel Name="SafeMachineOption07" Mapping="SIX0.7" Variable="OPT_Cat3PLd" />
+			<Channel Name="SafeMachineOption08" Mapping="SIX1.0" Variable="OPT_Peninsula" />
+			<Channel Name="SafeMachineOption09" Mapping="SIX1.1" Variable="OPT_OP4_5" />
+			<Channel Name="SafeMachineOption13" Mapping="SIX1.5" Variable="OPT_Worm" />
+			<Channel Name="SafeMachineOption14" Mapping="SIX1.6" Variable="OPT_Worm2" />
+			<Channel Name="SafeMachineOption15" Mapping="SIX1.7" Variable="OPT_Star2In" />
+			<Channel Name="SafeMachineOption16" Mapping="SIX2.0" Variable="OPT_Star2Out" />
+			<Channel Name="SafeMachineOption17" Mapping="SIX2.1" Variable="OPT_Belt" />
+			<Channel Name="SafeMachineOption18" Mapping="SIX2.2" Variable="OPT_WormOut" />
+			<Channel Name="SafeMachineOption27" Mapping="SIX3.3" Variable="OPT_Flex1" />
+			<Channel Name="SafeMachineOption28" Mapping="SIX3.4" Variable="OPT_Flex2" />
+			<Channel Name="SafeMachineOption29" Mapping="SIX3.5" Variable="OPT_Flex3" />
+			<Channel Name="SafeMachineOption30" Mapping="SIX3.6" Variable="OPT_Flex4" />
+			<Channel Name="SafeMachineOption31" Mapping="SIX3.7" Variable="OPT_Flex5" />
+			<Channel Name="BOOL001" Mapping="NSQX0.0" Variable="gSafetyRunning" Address="gSafetyRunning" SODIndex="0x2580" SODSubIndex="0x1" />
+			<Channel Name="BOOL002" Mapping="NSQX0.1" Variable="gSafeAir" Address="gSafeAir" SODIndex="0x2580" SODSubIndex="0x1" />
+			<Channel Name="BOOL003" Mapping="NSQX0.2" Variable="gEmergency" Address="gEmergency" SODIndex="0x2580" SODSubIndex="0x1" />
+			<Channel Name="BOOL004" Mapping="NSQX0.3" Variable="gMotionIsSafe" Address="gMotionIsSafe" SODIndex="0x2580" SODSubIndex="0x1" />
+			<Channel Name="BOOL005" Mapping="NSQX0.4" Variable="gMotionIsEnabled" Address="gMotionIsEnabled" SODIndex="0x2580" SODSubIndex="0x1" />
+			<Channel Name="BOOL009" Mapping="NSQX1.0" Variable="gJogCmd" Address="gJogCmd" SODIndex="0x2580" SODSubIndex="0x2" />
+			<Channel Name="BOOL010" Mapping="NSQX1.1" Variable="gErrManyJog" Address="gErrManyJog" SODIndex="0x2580" SODSubIndex="0x2" />
+			<Channel Name="BOOL012" Mapping="NSQX1.3" Variable="gGuard1UnlockReady" Address="Handling:Guard1.diUnlockReady" SODIndex="0x2580" SODSubIndex="0x2" />
+			<Channel Name="BOOL013" Mapping="NSQX1.4" Variable="gGuard2UnlockReady" Address="Handling:Guard2.diUnlockReady" SODIndex="0x2580" SODSubIndex="0x2" />
+			<Channel Name="BOOL014" Mapping="NSQX1.5" Variable="gGuard3UnlockReady" Address="Handling:Guard3.diUnlockReady" SODIndex="0x2580" SODSubIndex="0x2" />
+			<Channel Name="BOOL016" Mapping="NSQX1.7" Variable="gGuard5UnlockReady" Address="Handling:Guard5.diUnlockReady" SODIndex="0x2580" SODSubIndex="0x2" />
+			<Channel Name="BOOL017" Mapping="NSQX2.0" Variable="gGuard6UnlockReady" Address="Handling:Guard6.diUnlockReady" SODIndex="0x2580" SODSubIndex="0x3" />
+			<Channel Name="BOOL018" Mapping="NSQX2.1" Variable="gGuard7UnlockReady" Address="Handling:Guard7.diUnlockReady" SODIndex="0x2580" SODSubIndex="0x3" />
+			<Channel Name="BOOL020" Mapping="NSQX2.3" Variable="gAllGuardsOk" Address="gAllGuardsOk" SODIndex="0x2580" SODSubIndex="0x3" />
+			<Channel Name="BOOL021" Mapping="NSQX2.4" Variable="gBayEmgy" Address="gBayEmgy" SODIndex="0x2580" SODSubIndex="0x3" />
+			<Channel Name="BOOL028" Mapping="NSQX3.3" Variable="gAxCarouselErr" Address="gAxCarouselErr" SODIndex="0x2580" SODSubIndex="0x4" />
+			<Channel Name="BOOL029" Mapping="NSQX3.4" Variable="gAxBeltErr" Address="gAxBeltErr" SODIndex="0x2580" SODSubIndex="0x4" />
+			<Channel Name="BOOL030" Mapping="NSQX3.5" Variable="gAxStar1InErr" Address="gAxStar1InErr" SODIndex="0x2580" SODSubIndex="0x4" />
+			<Channel Name="BOOL031" Mapping="NSQX3.6" Variable="gAxStar2InErr" Address="gAxStar2InErr" SODIndex="0x2580" SODSubIndex="0x4" />
+			<Channel Name="BOOL032" Mapping="NSQX3.7" Variable="gAxStar1OutErr" Address="gAxStar1OutErr" SODIndex="0x2580" SODSubIndex="0x4" />
+			<Channel Name="BOOL033" Mapping="NSQX4.0" Variable="gAxStar2OutErr" Address="gAxStar2OutErr" SODIndex="0x2580" SODSubIndex="0x5" />
+			<Channel Name="BOOL034" Mapping="NSQX4.1" Variable="gAxWormErr" Address="gAxWormErr" SODIndex="0x2580" SODSubIndex="0x5" />
+			<Channel Name="BOOL035" Mapping="NSQX4.2" Variable="gAxWorm2Err" Address="gAxWorm2Err" SODIndex="0x2580" SODSubIndex="0x5" />
+			<Channel Name="BOOL036" Mapping="NSQX4.3" Variable="gAxWormOutErr" Address="gAxWormOutErr" SODIndex="0x2580" SODSubIndex="0x5" />
+			<Channel Name="BOOL038" Mapping="NSQX4.5" Variable="gPeninsulaGuardsOk" Address="gPeninsulaGuardsOk" SODIndex="0x2580" SODSubIndex="0x5" />
+			<Channel Name="BOOL039" Mapping="NSQX4.6" Variable="gPeninsulaSafeCommOk" Address="gPeninsulaSafeCommOk" SODIndex="0x2580" SODSubIndex="0x5" />
+			<Channel Name="BOOL041" Mapping="NSQX5.0" Variable="gHotmeltSafeCommOk" SODIndex="0x2580" SODSubIndex="0x6" />
+			<Channel Name="BOOL046" Mapping="NSQX5.5" Variable="gGuard9UnlockReady" Address="Handling:Guard9.diUnlockReady" SODIndex="0x2580" SODSubIndex="0x6" />
+			<Channel Name="BOOL047" Mapping="NSQX5.6" Variable="gGuard10UnlockReady" Address="Handling:Guard10.diUnlockReady" SODIndex="0x2580" SODSubIndex="0x6" />
+			<Channel Name="BOOL048" Mapping="NSQX5.7" Variable="gGuard11UnlockReady" Address="Handling:Guard11.diUnlockReady" SODIndex="0x2580" SODSubIndex="0x6" />
+			<Channel Name="BOOL101" Mapping="NSIX0.0" Variable="gResetSafety" Address="gResetSafety" SODIndex="0x2500" SODSubIndex="0x1" />
+			<Channel Name="BOOL102" Mapping="NSIX0.1" Variable="gEnableMotion" Address="gEnableMotion" SODIndex="0x2500" SODSubIndex="0x1" />
+			<Channel Name="BOOL104" Mapping="NSIX0.3" Variable="gEnableModeChange" Address="gEnableModeChange" SODIndex="0x2500" SODSubIndex="0x1" />
+			<Channel Name="BOOL113" Mapping="NSIX1.4" Variable="gJogDoorClosed" Address="gJogDoorClosed" SODIndex="0x2500" SODSubIndex="0x2" />
+			<Channel Name="C05_SL22_SafeBOOL001" Mapping="SQX68.0" Variable="HanHm_01" />
+			<Channel Name="C05_SL22_SafeBOOL002" Mapping="SQX68.1" Variable="HanHm_02" />
+			<Channel Name="C05_SL22_SafeBOOL003" Mapping="SQX68.2" Variable="HanHm_03" />
+			<Channel Name="C05_SL22_SafeBOOL004" Mapping="SQX68.3" Variable="HanHm_04" />
+			<Channel Name="C05_SL22_SafeBOOL005" Mapping="SQX68.4" Variable="HanHm_05" />
+			<Channel Name="C05_SL22_SafeBOOL006" Mapping="SQX68.5" Variable="HanHm_06" />
+			<Channel Name="C05_SL22_SafeBOOL007" Mapping="SQX68.6" Variable="HanHm_07" />
+			<Channel Name="C05_SL22_SafeBOOL008" Mapping="SQX68.7" Variable="HanHm_08" />
+			<Channel Name="C06_SL23_SafeBOOL001" Mapping="SQX76.0" Variable="HanPen_01" />
+			<Channel Name="C06_SL23_SafeBOOL002" Mapping="SQX76.1" Variable="HanPen_02" />
+			<Channel Name="C06_SL23_SafeBOOL003" Mapping="SQX76.2" Variable="HanPen_03" />
+			<Channel Name="C06_SL23_SafeBOOL004" Mapping="SQX76.3" Variable="HanPen_04" />
+			<Channel Name="C06_SL23_SafeBOOL005" Mapping="SQX76.4" Variable="HanPen_05" />
+			<Channel Name="C06_SL23_SafeBOOL006" Mapping="SQX76.5" Variable="HanPen_06" />
+			<Channel Name="C06_SL23_SafeBOOL007" Mapping="SQX76.6" Variable="HanPen_07" />
+			<Channel Name="C06_SL23_SafeBOOL008" Mapping="SQX76.7" Variable="HanPen_08" />
+		</Module>
+		<Module Name="SL21.SM100" Hardware="X20SI9100" SafeLogicID="21" SafeModuleID="100" SISize="8" SOSize="0" NSISize="0" NSOSize="0" SIOffset="56" ConnectionValidBitNumber="0" HWTypeCode="27" >
+			<Channel Name="SafeModuleOk" Mapping="SIX17.0" Variable="SafeModuleOk_0500A3" />
+			<Channel Name="SafeTwoChannelInput0102" Mapping="SIX58.4" Variable="siEmgyOp1" Address="Cyclic#3.HandlingHMI.Safety.Emergency[1].Pressed" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0304" Mapping="SIX58.5" Variable="siEmgyOp2" Address="Cyclic#3.HandlingHMI.Safety.Emergency[2].Pressed" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0506" Mapping="SIX58.6" Variable="siEmgyOp3" Address="Cyclic#3.HandlingHMI.Safety.Emergency[3].Pressed" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0708" Mapping="SIX58.7" Variable="siEmgyOp6" Address="Cyclic#3.HandlingHMI.Safety.Emergency[6].Pressed" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0910" Mapping="SIX59.0" Variable="siEmgyOp7" Address="Cyclic#3.HandlingHMI.Safety.Emergency[7].Pressed" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1112" Mapping="SIX59.1" Variable="siEmgyBay1" Address="Cyclic#3.siEmgyBay[1]" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1314" Mapping="SIX59.2" Variable="siEmgyBay2" Address="Cyclic#3.siEmgyBay[2]" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1516" Mapping="SIX59.3" Variable="siEmgyBay3" Address="Cyclic#3.siEmgyBay[3]" SODIndex="0x6000" SODSubIndex="0x4" />
+		</Module>
+		<Module Name="SL21.SM101" Hardware="X20SI9100" SafeLogicID="21" SafeModuleID="101" SISize="8" SOSize="0" NSISize="0" NSOSize="0" SIOffset="64" ConnectionValidBitNumber="1" HWTypeCode="27" >
+			<Channel Name="SafeModuleOk" Mapping="SIX17.1" Variable="SafeModuleOk_0500A3_1" />
+			<Channel Name="SafeTwoChannelInput0102" Mapping="SIX66.4" Variable="siJogPosBay1" Address="Cyclic#3.HandlingHMI.Safety.JogBay[1].Plugged" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0304" Mapping="SIX66.5" Variable="siJogPosBay2" Address="Cyclic#3.HandlingHMI.Safety.JogBay[2].Plugged" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0506" Mapping="SIX66.6" Variable="siJogPosBay3" Address="Cyclic#3.HandlingHMI.Safety.JogBay[3].Plugged" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0708" Mapping="SIX66.7" Variable="siJogPosOp2" Address="Cyclic#3.HandlingHMI.Safety.Jog[2].Plugged" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0910" Mapping="SIX67.0" Variable="siJogPosOp3" Address="Cyclic#3.HandlingHMI.Safety.Jog[3].Plugged" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1112" Mapping="SIX67.1" Variable="siJogPosOp6" Address="Cyclic#3.HandlingHMI.Safety.Jog[6].Plugged" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeDigitalInput15" Mapping="SIX65.6" Variable="siJogNO1OpBay1_3" SODIndex="0x6000" SODSubIndex="0x2" />
+			<Channel Name="SafeDigitalInput16" Mapping="SIX65.7" Variable="siJogNO2OpBay1_3" SODIndex="0x6000" SODSubIndex="0x2" />
+			<Channel Name="SafeTwoChannelInput1314" Mapping="SIX67.2" Variable="siJogPosOp7" Address="Cyclic#3.HandlingHMI.Safety.Jog[7].Plugged" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeDigitalInput17" Mapping="SIX66.0" Variable="siJogNC1OpBay1_3" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeDigitalInput18" Mapping="SIX66.1" Variable="siJogNC2OpBay1_3" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput1718" Mapping="SIX67.4" Variable="siJogEmgyOpBay1_3" Address="diJogStopPressed" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1920" Mapping="SIX67.5" Variable="siJogPosOp8" Address="Cyclic#3.HandlingHMI.Safety.Jog[8].Plugged" SODIndex="0x6000" SODSubIndex="0x4" />
+		</Module>
+		<Module Name="SL21.SM102" Hardware="X20SI9100" SafeLogicID="21" SafeModuleID="102" SISize="8" SOSize="0" NSISize="0" NSOSize="0" SIOffset="72" ConnectionValidBitNumber="2" HWTypeCode="27" >
+			<Channel Name="SafeModuleOk" Mapping="SIX17.2" Variable="SafeModuleOk_0500A3_2" />
+			<Channel Name="SafeTwoChannelInput0102" Mapping="SIX74.4" Variable="siGuard1" Address="Handling:Guard1.siSafe" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0304" Mapping="SIX74.5" Variable="siGuard2" Address="Handling:Guard2.siSafe" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0506" Mapping="SIX74.6" Variable="siGuard3" Address="Handling:Guard3.siSafe" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0708" Mapping="SIX74.7" Variable="siGuard7" Address="Handling:Guard7.siSafe" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0910" Mapping="SIX75.0" Variable="siGuard9" Address="Handling:Guard9.siSafe" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1112" Mapping="SIX75.1" Variable="siGuard10" Address="Handling:Guard10.siSafe" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1314" Mapping="SIX75.2" Variable="siGuard11" Address="Handling:Guard11.siSafe" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1516" Mapping="SIX75.3" Variable="siDoorsBay1" Address="Handling:GuardBay[1].siSafe" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1718" Mapping="SIX75.4" Variable="siDoorsBay2" Address="Handling:GuardBay[2].siSafe" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1920" Mapping="SIX75.5" Variable="siDoorsBay3" Address="Handling:GuardBay[3].siSafe" SODIndex="0x6000" SODSubIndex="0x4" />
+		</Module>
+		<Module Name="SL21.SM103" Hardware="X20SI9100" SafeLogicID="21" SafeModuleID="103" SISize="8" SOSize="0" NSISize="0" NSOSize="0" SIOffset="80" ConnectionValidBitNumber="3" HWTypeCode="27" >
+			<Channel Name="SafeModuleOk" Mapping="SIX17.3" Variable="SafeModuleOk_0500A4" />
+			<Channel Name="SafeTwoChannelInput0102" Mapping="SIX82.4" Variable="siUnlockReadyBay1" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0304" Mapping="SIX82.5" Variable="siUnlockReadyBay2" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeDigitalInput07" Mapping="SIX80.6" Variable="siEnableCoderFbkCh1" SODIndex="0x6000" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalInput08" Mapping="SIX80.7" Variable="siEnableCoderFbkCh2" SODIndex="0x6000" SODSubIndex="0x1" />
+			<Channel Name="SafeTwoChannelInput0506" Mapping="SIX82.6" Variable="siUnlockReadyBay3" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeDigitalInput09" Mapping="SIX81.0" Variable="siPlatesFbkCh1" SODIndex="0x6000" SODSubIndex="0x2" />
+			<Channel Name="SafeDigitalInput13" Mapping="SIX81.4" Variable="siKeyZone2" Address="siDoorKey[2]" SODIndex="0x6000" SODSubIndex="0x2" />
+			<Channel Name="SafeDigitalInput14" Mapping="SIX81.5" Variable="siKeyZone3" Address="siDoorKey[3]" SODIndex="0x6000" SODSubIndex="0x2" />
+			<Channel Name="SafeDigitalInput15" Mapping="SIX81.6" Variable="siKeyZone6" Address="siDoorKey[6]" SODIndex="0x6000" SODSubIndex="0x2" />
+			<Channel Name="SafeDigitalInput18" Mapping="SIX82.1" Variable="siEnableAirFbkCh1" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeDigitalInput19" Mapping="SIX82.2" Variable="siEnableAirFbkCh2" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeDigitalInput20" Mapping="SIX82.3" Variable="siMaintPanel" Address="siJogMode" SODIndex="0x6000" SODSubIndex="0x3" />
+		</Module>
+		<Module Name="SL21.SM105" Hardware="X20SO6300" SafeLogicID="21" SafeModuleID="105" SISize="1" SOSize="1" NSISize="2" NSOSize="1" SIOffset="53" SOOffset="13" NSIOffset="132" NSOOffset="132" ConnectionValidBitNumber="4" HWTypeCode="43" >
+			<Channel Name="SafeModuleOk" Mapping="SIX17.4" Variable="SafeModuleOk_0500A6" />
+			<Channel Name="SafeDigitalOutput01" Mapping="SQX13.0" Variable="soEnableConvIn" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput02" Mapping="SQX13.1" Variable="soHeadLiftFwd" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput03" Mapping="SQX13.2" Variable="soHeadLiftBack" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput04" Mapping="SQX13.3" Variable="soEnableConvOut" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput05" Mapping="SQX13.4" Variable="soEnableCoderCh1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput06" Mapping="SQX13.5" Variable="soEnableCoderCh2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="ReleaseOutput01" Mapping="NSQX132.0" Variable="roEnableConvIn" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput02" Mapping="NSQX132.1" Variable="roHeadLiftFwd" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput03" Mapping="NSQX132.2" Variable="roHeadLiftBack" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput04" Mapping="NSQX132.3" Variable="roEnableConvOut" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput05" Mapping="NSQX132.4" Variable="roEnableCoderCh1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput06" Mapping="NSQX132.5" Variable="roEnableCoderCh2" SODIndex="0x6200" SODSubIndex="0x2" />
+		</Module>
+		<Module Name="SL21.SM106" Hardware="X20SO6300" SafeLogicID="21" SafeModuleID="106" SISize="1" SOSize="1" NSISize="2" NSOSize="1" SIOffset="54" SOOffset="14" NSIOffset="134" NSOOffset="133" ConnectionValidBitNumber="5" HWTypeCode="43" >
+			<Channel Name="SafeModuleOk" Mapping="SIX17.5" Variable="SafeModuleOk_0500A6_1" />
+			<Channel Name="SafeDigitalOutput01" Mapping="SQX14.0" Variable="soGuardUnlock1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput02" Mapping="SQX14.1" Variable="soGuardUnlock2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput03" Mapping="SQX14.2" Variable="soGuardUnlock3" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput04" Mapping="SQX14.3" Variable="soGuardUnlock7" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput05" Mapping="SQX14.4" Variable="soGuardUnlock9" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput06" Mapping="SQX14.5" Variable="soGuardUnlock10" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="ReleaseOutput01" Mapping="NSQX133.0" Variable="roGuardUnlock1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput02" Mapping="NSQX133.1" Variable="roGuardUnlock2" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput03" Mapping="NSQX133.2" Variable="roGuardUnlock3" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput04" Mapping="NSQX133.3" Variable="roGuardUnlock7" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput05" Mapping="NSQX133.4" Variable="roGuardUnlock9" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput06" Mapping="NSQX133.5" Variable="roGuardUnlock10" SODIndex="0x6200" SODSubIndex="0x2" />
+		</Module>
+		<Module Name="SL21.SM107" Hardware="X20SO6300" SafeLogicID="21" SafeModuleID="107" SISize="1" SOSize="1" NSISize="2" NSOSize="1" SIOffset="55" SOOffset="15" NSIOffset="136" NSOOffset="134" ConnectionValidBitNumber="6" HWTypeCode="43" >
+			<Channel Name="SafeModuleOk" Mapping="SIX17.6" Variable="SafeModuleOk_0500A6_2" />
+			<Channel Name="SafeDigitalOutput01" Mapping="SQX15.0" Variable="soGuardUnlock11" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput02" Mapping="SQX15.1" Variable="soEnablePlatesCh1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput05" Mapping="SQX15.4" Variable="soEnableAirCh2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput06" Mapping="SQX15.5" Variable="soEnableAirCh1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="ReleaseOutput01" Mapping="NSQX134.0" Variable="roGuardUnlock11" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput02" Mapping="NSQX134.1" Variable="roEnablePlatesCh1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput05" Mapping="NSQX134.4" Variable="roEnableAirCh2" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput06" Mapping="NSQX134.5" Variable="roEnableAirCh1" SODIndex="0x6200" SODSubIndex="0x2" />
+		</Module>
+		<Module Name="SL21.SM108" Hardware="X20SO6300" SafeLogicID="21" SafeModuleID="108" SISize="1" SOSize="1" NSISize="2" NSOSize="1" SIOffset="88" SOOffset="16" NSIOffset="138" NSOOffset="135" ConnectionValidBitNumber="7" HWTypeCode="43" >
+			<Channel Name="SafeModuleOk" Mapping="SIX17.7" Variable="SafeModuleOk_0500A7" />
+			<Channel Name="SafeDigitalOutput01" Mapping="SQX16.0" Variable="soEmgyBay1Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput02" Mapping="SQX16.1" Variable="soEmgyBay1Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput03" Mapping="SQX16.2" Variable="soDoorsBay1Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput04" Mapping="SQX16.3" Variable="soDoorsBay1Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput05" Mapping="SQX16.4" Variable="soUnlockReadyBay1Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput06" Mapping="SQX16.5" Variable="soUnlockReadyBay1Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="ReleaseOutput01" Mapping="NSQX135.0" Variable="roEmgyBay1Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput02" Mapping="NSQX135.1" Variable="roEmgyBay1Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput03" Mapping="NSQX135.2" Variable="roDoorsBay1Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput04" Mapping="NSQX135.3" Variable="roDoorsBay1Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput05" Mapping="NSQX135.4" Variable="roUnlockReadyBay1Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput06" Mapping="NSQX135.5" Variable="roUnlockReadyBay1Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+		</Module>
+		<Module Name="SL21.SM109" Hardware="X20SO6300" SafeLogicID="21" SafeModuleID="109" SISize="1" SOSize="1" NSISize="2" NSOSize="1" SIOffset="89" SOOffset="17" NSIOffset="140" NSOOffset="136" ConnectionValidBitNumber="8" HWTypeCode="43" >
+			<Channel Name="SafeModuleOk" Mapping="SIX18.0" Variable="SafeModuleOk_0500A7_1" />
+			<Channel Name="SafeDigitalOutput01" Mapping="SQX17.0" Variable="soEmgyBay2Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput02" Mapping="SQX17.1" Variable="soEmgyBay2Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput03" Mapping="SQX17.2" Variable="soDoorsBay2Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput04" Mapping="SQX17.3" Variable="soDoorsBay2Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput05" Mapping="SQX17.4" Variable="soUnlockReadyBay2Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput06" Mapping="SQX17.5" Variable="soUnlockReadyBay2Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="ReleaseOutput01" Mapping="NSQX136.0" Variable="roEmgyBay2Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput02" Mapping="NSQX136.1" Variable="roEmgyBay2Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput03" Mapping="NSQX136.2" Variable="roDoorsBay2Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput04" Mapping="NSQX136.3" Variable="roDoorsBay2Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput05" Mapping="NSQX136.4" Variable="roUnlockReadyBay2Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput06" Mapping="NSQX136.5" Variable="roUnlockReadyBay2Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+		</Module>
+		<Module Name="SL21.SM110" Hardware="X20SO6300" SafeLogicID="21" SafeModuleID="110" SISize="1" SOSize="1" NSISize="2" NSOSize="1" SIOffset="90" SOOffset="18" NSIOffset="142" NSOOffset="137" ConnectionValidBitNumber="9" HWTypeCode="43" >
+			<Channel Name="SafeModuleOk" Mapping="SIX18.1" Variable="SafeModuleOk_0500A7_2" />
+			<Channel Name="SafeDigitalOutput01" Mapping="SQX18.0" Variable="soEmgyBay3Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput02" Mapping="SQX18.1" Variable="soEmgyBay3Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput03" Mapping="SQX18.2" Variable="soDoorsBay3Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput04" Mapping="SQX18.3" Variable="soDoorsBay3Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput05" Mapping="SQX18.4" Variable="soUnlockReadyBay3Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput06" Mapping="SQX18.5" Variable="soUnlockReadyBay3Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="ReleaseOutput01" Mapping="NSQX137.0" Variable="roEmgyBay3Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput02" Mapping="NSQX137.1" Variable="roEmgyBay3Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput03" Mapping="NSQX137.2" Variable="roDoorsBay3Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput04" Mapping="NSQX137.3" Variable="roDoorsBay3Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput05" Mapping="NSQX137.4" Variable="roUnlockReadyBay3Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput06" Mapping="NSQX137.5" Variable="roUnlockReadyBay3Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+		</Module>
+		<Module Name="SL21.SM120" Hardware="X20SI9100" SafeLogicID="21" SafeModuleID="120" SISize="8" SOSize="0" NSISize="0" NSOSize="0" SIOffset="92" ConnectionValidBitNumber="10" HWTypeCode="27" >
+			<Channel Name="SafeModuleOk" Mapping="SIX18.2" Variable="SafeModuleOk_0501A2_1" />
+			<Channel Name="SafeTwoChannelInput0102" Mapping="SIX94.4" Variable="siEmgyBay4" Address="Cyclic#3.HandlingHMI.Safety.EmgyBay[4].Pressed" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0304" Mapping="SIX94.5" Variable="siEmgyBay5" Address="Cyclic#3.HandlingHMI.Safety.EmgyBay[5].Pressed" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0506" Mapping="SIX94.6" Variable="siDoorsBay4" Address="Handling:GuardBay[4].siSafe" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0708" Mapping="SIX94.7" Variable="siDoorsBay5" Address="Handling:GuardBay[5].siSafe" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0910" Mapping="SIX95.0" Variable="siUnlockReadyBay4" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1112" Mapping="SIX95.1" Variable="siUnlockReadyBay5" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1314" Mapping="SIX95.2" Variable="siJogPosBay4" Address="Cyclic#3.HandlingHMI.Safety.JogBay[4].Plugged" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1516" Mapping="SIX95.3" Variable="siJogPosBay5" Address="Cyclic#3.HandlingHMI.Safety.JogBay[5].Plugged" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeDigitalInput17" Mapping="SIX94.0" Variable="siJogNC1Bay4_5" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeDigitalInput18" Mapping="SIX94.1" Variable="siJogNC2Bay4_5" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeDigitalInput19" Mapping="SIX94.2" Variable="siJogNO1Bay4_5" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeDigitalInput20" Mapping="SIX94.3" Variable="siJogNO2Bay4_5" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput1718" Mapping="SIX95.4" Variable="siJogEmgyBay4_5" Address="diJogStopPressedBay4_5" SODIndex="0x6000" SODSubIndex="0x4" />
+		</Module>
+		<Module Name="SL21.SM125" Hardware="X20SO6300" SafeLogicID="21" SafeModuleID="125" SISize="1" SOSize="1" NSISize="2" NSOSize="1" SIOffset="91" SOOffset="19" NSIOffset="144" NSOOffset="138" ConnectionValidBitNumber="11" HWTypeCode="43" >
+			<Channel Name="SafeModuleOk" Mapping="SIX18.3" Variable="SafeModuleOk_0501A3_1" />
+			<Channel Name="SafeDigitalOutput01" Mapping="SQX19.0" Variable="soEmgyBay4Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput02" Mapping="SQX19.1" Variable="soEmgyBay4Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput03" Mapping="SQX19.2" Variable="soDoorsBay4Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput04" Mapping="SQX19.3" Variable="soDoorsBay4Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput05" Mapping="SQX19.4" Variable="soUnlockReadyBay4Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput06" Mapping="SQX19.5" Variable="soUnlockReadyBay4Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="ReleaseOutput01" Mapping="NSQX138.0" Variable="roEmgyBay4Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput02" Mapping="NSQX138.1" Variable="roEmgyBay4Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput03" Mapping="NSQX138.2" Variable="roDoorsBay4Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput04" Mapping="NSQX138.3" Variable="roDoorsBay4Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput05" Mapping="NSQX138.4" Variable="roUnlockReadyBay4Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput06" Mapping="NSQX138.5" Variable="roUnlockReadyBay4Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+		</Module>
+		<Module Name="SL21.SM126" Hardware="X20SO6300" SafeLogicID="21" SafeModuleID="126" SISize="1" SOSize="1" NSISize="2" NSOSize="1" SIOffset="108" SOOffset="28" NSIOffset="150" NSOOffset="139" ConnectionValidBitNumber="15" HWTypeCode="43" >
+			<Channel Name="SafeModuleOk" Mapping="SIX18.7" Variable="SafeModuleOk_0501A3_2" />
+			<Channel Name="SafeDigitalOutput01" Mapping="SQX28.0" Variable="soEmgyBay5Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput02" Mapping="SQX28.1" Variable="soEmgyBay5Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput03" Mapping="SQX28.2" Variable="soDoorsBay5Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput04" Mapping="SQX28.3" Variable="soDoorsBay5Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput05" Mapping="SQX28.4" Variable="soUnlockReadyBay5Ch1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput06" Mapping="SQX28.5" Variable="soUnlockReadyBay5Ch2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="ReleaseOutput01" Mapping="NSQX139.0" Variable="roEmgyBay5Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput02" Mapping="NSQX139.1" Variable="roEmgyBay5Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput03" Mapping="NSQX139.2" Variable="roDoorsBay5Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput04" Mapping="NSQX139.3" Variable="roDoorsBay5Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput05" Mapping="NSQX139.4" Variable="roUnlockReadyBay5Ch1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput06" Mapping="NSQX139.5" Variable="roUnlockReadyBay5Ch2" SODIndex="0x6200" SODSubIndex="0x2" />
+		</Module>
+		<Module Name="SL21.SM130" Hardware="X20SI9100" SafeLogicID="21" SafeModuleID="130" SISize="8" SOSize="0" NSISize="0" NSOSize="0" SIOffset="244" ConnectionValidBitNumber="18" HWTypeCode="27" >
+			<Channel Name="SafeModuleOk" Mapping="SIX19.2" Variable="SafeModuleOk_0410A3" />
+			<Channel Name="SafeTwoChannelInput0102" Mapping="SIX246.4" Variable="siGuard5" Address="Handling:Guard5.siSafe" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0304" Mapping="SIX246.5" Variable="siGuard6" Address="Handling:Guard6.siSafe" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0506" Mapping="SIX246.6" Variable="siJogPosOp4" Address="Cyclic#3.HandlingHMI.Safety.Jog[4].Plugged" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeTwoChannelInput0708" Mapping="SIX246.7" Variable="siJogPosOp5" Address="Cyclic#3.HandlingHMI.Safety.Jog[5].Plugged" SODIndex="0x6000" SODSubIndex="0x3" />
+			<Channel Name="SafeDigitalInput09" Mapping="SIX245.0" Variable="siJogNO1Op4_5" SODIndex="0x6000" SODSubIndex="0x2" />
+			<Channel Name="SafeDigitalInput10" Mapping="SIX245.1" Variable="siJogNO2Op4_5" SODIndex="0x6000" SODSubIndex="0x2" />
+			<Channel Name="SafeDigitalInput11" Mapping="SIX245.2" Variable="siJogNC1Op4_5" SODIndex="0x6000" SODSubIndex="0x2" />
+			<Channel Name="SafeDigitalInput12" Mapping="SIX245.3" Variable="siJogNC2Op4_5" SODIndex="0x6000" SODSubIndex="0x2" />
+			<Channel Name="SafeTwoChannelInput1112" Mapping="SIX247.1" Variable="siJogEmgyOp4_5" Address="diJogStopPressedOp4_5" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1314" Mapping="SIX247.2" Variable="siEmgyOp4" Address="Cyclic#3.HandlingHMI.Safety.Emergency[4].Pressed" SODIndex="0x6000" SODSubIndex="0x4" />
+			<Channel Name="SafeTwoChannelInput1516" Mapping="SIX247.3" Variable="siEmgyOp5" Address="Cyclic#3.HandlingHMI.Safety.Emergency[5].Pressed" SODIndex="0x6000" SODSubIndex="0x4" />
+		</Module>
+		<Module Name="SL21.SM131" Hardware="X20SI4100" SafeLogicID="21" SafeModuleID="131" SISize="2" SOSize="0" NSISize="0" NSOSize="0" SIOffset="110" ConnectionValidBitNumber="22" HWTypeCode="27" >
+			<Channel Name="SafeModuleOk" Mapping="SIX19.6" Variable="SafeModuleOk_0410A3_1" />
+		</Module>
+		<Module Name="SL21.SM135" Hardware="X20SO6530" SafeLogicID="21" SafeModuleID="135" SISize="2" SOSize="3" NSISize="1" NSOSize="1" SIOffset="130" SOOffset="56" NSIOffset="153" NSOOffset="151" ConnectionValidBitNumber="28" HWTypeCode="43" >
+			<Channel Name="SafeModuleOk" Mapping="SIX20.4" Variable="SafeModuleOk_0410A3_2" />
+			<Channel Name="SafeDigitalOutput01" Mapping="SQX56.0" Variable="soGuardUnlock5" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput02" Mapping="SQX56.1" Variable="soGuardUnlock6" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="ReleaseOutput" Mapping="NSQX151.0" Variable="roGuardUnlock5_6" SODIndex="0x6200" SODSubIndex="0x3" />
+		</Module>
+		<Module Name="SL21.SM140" Hardware="X20SC0806" SafeLogicID="21" SafeModuleID="140" SISize="4" SOSize="2" NSISize="1" NSOSize="1" SIOffset="280" SOOffset="64" NSIOffset="160" NSOOffset="152" ConnectionValidBitNumber="31" HWTypeCode="59" >
+			<Channel Name="SafeModuleOk" Mapping="SIX20.7" Variable="SafeModuleOk_0420A3_2" />
+			<Channel Name="SafeDigitalInput01" Mapping="SIX280.0" Variable="siIBBWatchDog" SODIndex="0x6000" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput01" Mapping="SQX64.0" Variable="soEnableIBBCh1" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="SafeDigitalOutput02" Mapping="SQX64.1" Variable="soEnableIBBCh2" SODIndex="0x6200" SODSubIndex="0x1" />
+			<Channel Name="ReleaseOutput01" Mapping="NSQX152.0" Variable="roEnableIBBCh1" SODIndex="0x6200" SODSubIndex="0x2" />
+			<Channel Name="ReleaseOutput02" Mapping="NSQX152.1" Variable="roEnableIBBCh2" SODIndex="0x6200" SODSubIndex="0x2" />
+		</Module>
+		<Module Name="SL21.SM180" Hardware="X67SI8103" SafeLogicID="21" SafeModuleID="180" SISize="4" SOSize="0" NSISize="2" NSOSize="2" SIOffset="252" NSIOffset="154" NSOOffset="144" ConnectionValidBitNumber="23" HWTypeCode="27" >
+			<Channel Name="SafeModuleOk" Mapping="SIX19.7" Variable="SafeModuleOk_6575A1" />
+			<Channel Name="SafeTwoChannelInput0102" Mapping="SIX253.0" Variable="siPresenceBay1" Address="Handling:PresenceBay1.siSafe" SODIndex="0x6000" SODSubIndex="0x2" />
+			<Channel Name="SafeTwoChannelInput0304" Mapping="SIX253.1" Variable="siPresenceBay2" Address="Handling:PresenceBay2.siSafe" SODIndex="0x6000" SODSubIndex="0x2" />
+		</Module>
+		<Module Name="SL21.SM181" Hardware="X67SI8103" SafeLogicID="21" SafeModuleID="181" SISize="4" SOSize="0" NSISize="2" NSOSize="2" SIOffset="100" NSIOffset="146" NSOOffset="140" ConnectionValidBitNumber="12" HWTypeCode="27" >
+			<Channel Name="SafeModuleOk" Mapping="SIX18.4" Variable="SafeModuleOk_6575A3" />
+			<Channel Name="SafeTwoChannelInput0102" Mapping="SIX101.0" Variable="siPresenceBay3" Address="Handling:PresenceBay3.siSafe" SODIndex="0x6000" SODSubIndex="0x2" />
+		</Module>
+		<Module Name="SL21.SM202" Hardware="8BVSV2SAFE1-1" SafeLogicID="21" SafeModuleID="202" SISize="13" SOSize="4" NSISize="0" NSOSize="0" SIOffset="116" SOOffset="24" ConnectionValidBitNumber="27" AxisID="0" AxisName="gAxCarousel" HWTypeCode="131" >
+			<Channel Name="SafeModuleOk" Mapping="SIX20.3" Variable="SafeModuleOk_0350U2-M1" />
+		</Module>
+		<Module Name="SL21.SM203" Hardware="8BVSV2SAFE1-1" SafeLogicID="21" SafeModuleID="203" SISize="13" SOSize="4" NSISize="0" NSOSize="0" SIOffset="132" SOOffset="20" ConnectionValidBitNumber="13" AxisID="1" AxisName="gAxBelt" HWTypeCode="131" >
+			<Channel Name="SafeModuleOk" Mapping="SIX18.5" Variable="SafeModuleOk_0350U2_1-M1" />
+		</Module>
+		<Module Name="SL21.SM204" Hardware="8BVSV2SAFE1-1" SafeLogicID="21" SafeModuleID="204" SISize="13" SOSize="4" NSISize="0" NSOSize="0" SIOffset="164" SOOffset="36" ConnectionValidBitNumber="17" AxisID="3" AxisName="gAxStar1In" HWTypeCode="131" >
+			<Channel Name="SafeModuleOk" Mapping="SIX19.1" Variable="SafeModuleOk_0350U3-M1" />
+		</Module>
+		<Module Name="SL21.SM205" Hardware="8BVSV2SAFE1-1" SafeLogicID="21" SafeModuleID="205" SISize="13" SOSize="4" NSISize="0" NSOSize="0" SIOffset="180" SOOffset="40" ConnectionValidBitNumber="26" AxisID="4" AxisName="gAxStar1Out" HWTypeCode="131" >
+			<Channel Name="SafeModuleOk" Mapping="SIX20.2" Variable="SafeModuleOk_0350U3-M2" />
+		</Module>
+		<Module Name="SL21.SM206" Hardware="8BVSV2SAFE1-1" SafeLogicID="21" SafeModuleID="206" SISize="13" SOSize="4" NSISize="0" NSOSize="0" SIOffset="148" SOOffset="32" ConnectionValidBitNumber="29" AxisID="2" AxisName="gAxStar2In" HWTypeCode="131" >
+			<Channel Name="SafeModuleOk" Mapping="SIX20.5" Variable="SafeModuleOk_0350U3_1-M1" />
+		</Module>
+		<Module Name="SL21.SM207" Hardware="8BVSV2SAFE1-1" SafeLogicID="21" SafeModuleID="207" SISize="13" SOSize="4" NSISize="0" NSOSize="0" SIOffset="196" SOOffset="44" ConnectionValidBitNumber="19" AxisID="5" AxisName="gAxStar2Out" HWTypeCode="131" >
+			<Channel Name="SafeModuleOk" Mapping="SIX19.3" Variable="SafeModuleOk_0350U3_1-M2" />
+		</Module>
+		<Module Name="SL21.SM208" Hardware="8BVSV2SAFE1-1" SafeLogicID="21" SafeModuleID="208" SISize="13" SOSize="4" NSISize="0" NSOSize="0" SIOffset="212" SOOffset="48" ConnectionValidBitNumber="20" AxisID="6" AxisName="gAxWorm" HWTypeCode="131" >
+			<Channel Name="SafeModuleOk" Mapping="SIX19.4" Variable="SafeModuleOk_0350U4-M1" />
+		</Module>
+		<Module Name="SL21.SM209" Hardware="8BVSV2SAFE1-1" SafeLogicID="21" SafeModuleID="209" SISize="13" SOSize="4" NSISize="0" NSOSize="0" SIOffset="228" SOOffset="52" ConnectionValidBitNumber="21" AxisID="7" AxisName="gAxWorm2" HWTypeCode="131" >
+			<Channel Name="SafeModuleOk" Mapping="SIX19.5" Variable="SafeModuleOk_0350U4-M2" />
+		</Module>
+		<Module Name="SL21.SM210" Hardware="8BVSV2SAFE1-1" SafeLogicID="21" SafeModuleID="210" SISize="13" SOSize="4" NSISize="0" NSOSize="0" SIOffset="264" SOOffset="60" ConnectionValidBitNumber="30" AxisID="8" AxisName="gAxWormOut" HWTypeCode="131" >
+			<Channel Name="SafeModuleOk" Mapping="SIX20.6" Variable="SafeModuleOk_0350U5_2-M1" />
+		</Module>
+		<Module Name="SL22.SM1.C5" Hardware="X20SLX402" SafeLogicID="22" SafeModuleID="1" ConnectionID="5" SISize="8" SOSize="8" NSISize="0" NSOSize="0" SIOffset="256" SOOffset="68" ConnectionValidBitNumber="14" ExtendedSourceSL="1" HWTypeCode="63" >
+			<Channel Name="SafeModuleOk" Mapping="SIX18.6" Variable="SafeModuleOk_Hotmelt" />
+		</Module>
+		<Module Name="SL23.SM1.C6" Hardware="X20SL8101" SafeLogicID="23" SafeModuleID="1" ConnectionID="6" SISize="64" SOSize="64" NSISize="0" NSOSize="0" SIOffset="284" SOOffset="76" ConnectionValidBitNumber="16" ExtendedSourceSL="1" HWTypeCode="5" >
+			<Channel Name="SafeModuleOk" Mapping="SIX19.0" Variable="SafeModuleOk_Peninsula" />
+			<Channel Name="SL21_C06_SafeBOOL001" Mapping="SIX284.0" Variable="PenHan_01" />
+			<Channel Name="SL21_C06_SafeBOOL002" Mapping="SIX284.1" Variable="PenHan_02" />
+			<Channel Name="SL21_C06_SafeBOOL003" Mapping="SIX284.2" Variable="PenHan_03" />
+			<Channel Name="SL21_C06_SafeBOOL004" Mapping="SIX284.3" Variable="PenHan_04" />
+			<Channel Name="SL21_C06_SafeBOOL005" Mapping="SIX284.4" Variable="PenHan_05" />
+			<Channel Name="SL21_C06_SafeBOOL006" Mapping="SIX284.5" Variable="PenHan_06" />
+			<Channel Name="SL21_C06_SafeBOOL007" Mapping="SIX284.6" Variable="PenHan_07" />
+			<Channel Name="SL21_C06_SafeBOOL008" Mapping="SIX284.7" Variable="PenHan_08" />
+		</Module>
+</IOOffsets>

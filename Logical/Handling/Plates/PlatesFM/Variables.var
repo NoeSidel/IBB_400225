@@ -1,0 +1,55 @@
+(********************************************************************
+ * COPYRIGHT --  
+ ********************************************************************
+ * Program: PlatesFileManager
+ * File: CamFileManager.var
+ ********************************************************************
+ * Local variables of program PlatesFileManager
+ ********************************************************************)
+(*Mapp function block*)
+VAR
+	MpRecipeXmlFM : MpRecipeXml;
+	MpRecipeRegPar_Recipe : MpRecipeRegPar;
+	pMpLinkRecipeXml : UDINT; (*Pointer to MpLink of RecipeXml object*)
+END_VAR
+(*File IO function block*)
+VAR
+	CreateDir : DirCreate;
+	OpenDir : DirOpen;
+	DReadEx : DirReadEx;
+	CloseDir : DirClose;
+END_VAR
+(*AsTime function block*)
+VAR
+	GetDateTime : DTGetTime;
+END_VAR
+(*Process variables*)
+VAR
+	PVNameRecipe : STRING[100]; (*Target variable for the Recipes*)
+END_VAR
+(*Command*)
+VAR
+	CmdFolderCreate : BOOL; (*Create default folder*)
+	CmdRecFileList : BOOL; (*List recipes*)
+END_VAR
+(*Var*)
+VAR
+	FileHeader : MpRecipeXmlHeaderType; (*File header*)
+	FirstRecipeLoad : BOOL; (*First load of a Recipe*)
+	RecInTmp : USINT; (*Number of recipe in temporary memory*)
+	StBoot : UINT; (*Boot state machine - current state*)
+	StFMState : t_FileManagerState; (*File manager internal state*)
+	StFileList : t_FileListState; (*FILE_LIST internal state*)
+	FileList : fiDIR_READ_EX_DATA; (*List of files*)
+	FileName : STRING[12];
+	i : USINT;
+	j : UINT;
+	FilterName : ARRAY[0..12] OF USINT; (*Filter for file list creation*)
+	RecipeSize : UINT; (*Size of recipe structure*)
+	CategoryRecipe : STRING[50];
+	RecipeEditAddr : UDINT; (*Pointer to recipe in edit*)
+	RecipeRunAddr : UDINT; (*Pointer to recipe running*)
+	RecipeTmpAddr : UDINT; (*Pointer to recipe in temporary location*)
+	DefaultRecAddr : UDINT; (*Pointer to default recipe*)
+	R_RecName : R_TRIG; (*Pulse to update rec name trigger*)
+END_VAR

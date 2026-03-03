@@ -1,0 +1,59 @@
+(*Modules number*)
+VAR CONSTANT
+	VMASTER : USINT := 0;
+	VSTEP : USINT := 1;
+	CAROUSEL : USINT := 2;
+	STAR1IN : USINT := 3;
+	STAR2IN : USINT := 4;
+	STAR1OUT : USINT := 5;
+	STAR2OUT : USINT := 6;
+	WORM : USINT := 7;
+	WORM2 : USINT := 8;
+	PLATES : USINT := 9;
+	HEADLIFT : USINT := 10;
+	CONVIN : USINT := 11;
+	CONVOUT : USINT := 12;
+	CARLIFT : USINT := 13;
+	VDOUBLE : USINT := 14;
+	VBLOWER : USINT := 15;
+	IBB : USINT := 16;
+	VISION_VERTICAL : USINT := 20;
+	VISION_HORIZONTAL : USINT := 21;
+	BELT : USINT := 22;
+	WORMOUT : USINT := 23;
+END_VAR
+(*Supercombi stars*)
+VAR CONSTANT
+	STARM10 : USINT := 3;
+	STARM11 : USINT := 4;
+	STARM12 : USINT := 5;
+	STARM14 : USINT := 6;
+	STARM15 : USINT := 17;
+	STARM16 : USINT := 18;
+	STARM17 : USINT := 19;
+END_VAR
+(*Plates optional*)
+VAR CONSTANT
+	PLATES_NONE : USINT := 0; (*Optional - plates none*)
+	PLATES_BELT : USINT := 1; (*Optional - belt*)
+	PLATES_MOTOR : USINT := 2; (*Optional - motorized plates*)
+END_VAR
+(*Label check type*)
+VAR CONSTANT
+	CFG_CHECK_NONE : USINT := 0; (*Label check type - none*)
+	CFG_CHECK_PRESSCO : USINT := 1; (*Label check type - Pressco SIS*)
+	CFG_CHECK_HEUFT : USINT := 3; (*Label check type - Heuft*)
+	CFG_CHECK_FT : USINT := 5; (*Label check type - FT System*)
+	CGC_LOGIC_CONTROL : USINT := 11; (*Label check type - Logic & Control*)
+	CFG_CHECK_LINE : USINT := 20; (*Label check type - connected to conveyor cabinet*)
+END_VAR
+(*Coder type*)
+VAR CONSTANT
+	CFG_CODER_NONE : USINT := 0; (*Coder type - none*)
+	CFG_CODER_MARKEM : USINT := 1; (*Coder type - Markem*)
+	CFG_CODER_VIDEOJET_LASER : USINT := 3; (*Coder type - Videojet Laser*)
+	CFG_CODER_VIDEOJET_INKJET : USINT := 4; (*Coder type - Videojet Inkjet*)
+	CFG_CODER_DOMINO : USINT := 5; (*Coder type - Domino*)
+	CFG_CODER_MUNDISCAN : USINT := 7; (*Coder type - Mundiscan*)
+	CFG_CODER_LINE : USINT := 20; (*Coder type - connected to conveyor cabinet*)
+END_VAR

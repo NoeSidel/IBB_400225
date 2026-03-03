@@ -1,0 +1,116 @@
+(*I/O - Open door*)
+VAR
+	diOpenDoorReq : ARRAY[2..7] OF BOOL; (*Door opener zone x - request to open*)
+	diOpenDoorReq7_7 : BOOL; (*Door opener zone 7, OP7 - request to open*)
+	diOpenDoorReq7_8 : BOOL; (*Door opener zone 7, OP8 - request to open*)
+	siDoorKey : ARRAY[2..6] OF BOOL; (*Door key zone x*)
+END_VAR
+(*I/O - Jog*)
+VAR
+	diJogStopPressed : BOOL; (*Jog stop pusbutton pressed - OP and bay 1..3*)
+	diJogStopPressedOp4_5 : BOOL; (*Jog stop pusbutton pressed - OP 4..5*)
+	diJogStopPressedBay4_5 : BOOL; (*Jog stop pusbutton pressed - bay 4..5*)
+	diJogShCircStop : BOOL; (*Jog stop pushbutton input safe channel not ok - OP and bay 1..3*)
+	diJogShCircStopOp4_5 : BOOL; (*Jog stop pushbutton input safe channel not ok - OP 4..5*)
+	diJogShCircStopBay4_5 : BOOL; (*Jog stop pushbutton input safe channel not ok - bay 4..5*)
+END_VAR
+(*I/O - Vacuum pump*)
+VAR
+	doVacuumPump : ARRAY[1..MAX_ROLL_GROUPS] OF BOOL; (*Vacuum pump command*)
+	diVacuumPumpOv : ARRAY[1..MAX_ROLL_GROUPS] OF BOOL := [MAX_ROLL_GROUPS(TRUE)]; (*Vacuum pump overload*)
+	aiVacuumPumpTemp : ARRAY[1..MAX_ROLL_GROUPS] OF INT; (*Vacuum pump exhaust actual temperature*)
+	diVacuumPumpSwitch : ARRAY[1..MAX_ROLL_GROUPS] OF BOOL; (*Vacuum pump motor switch*)
+END_VAR
+(*I/O - Glue fumes extractor fan*)
+VAR
+	doFumesExtractor : ARRAY[1..MAX_ROLL_GROUPS] OF BOOL; (*Glue fumes extractor fan command*)
+	diFumesExtractorOv : ARRAY[1..MAX_ROLL_GROUPS] OF BOOL := [MAX_ROLL_GROUPS(TRUE)]; (*Glue fumes extractor fan overload*)
+END_VAR
+(*I/O - UPS*)
+VAR
+	diUPSBat : BOOL; (*UPS in battery mode*)
+	diUPSFaulty : BOOL; (*UPS faulty*)
+	doHmiOff : BOOL; (*Shutdown HMI*)
+END_VAR
+(*I/O - Lifting*)
+VAR
+	diHeadLiftOv : BOOL := TRUE; (*Head lifting overload tripped*)
+	diHeadLiftReverseFault : BOOL; (*Head lifting reversing contactor faulty*)
+END_VAR
+(*I/O - Conveyor*)
+VAR
+	diConvInOv : BOOL := TRUE; (*Infeed conveyor - overload*)
+	diConvOutOv : BOOL := TRUE; (*Outfeed conveyor - overload*)
+END_VAR
+(*I/O - Bay*)
+VAR
+	diBayPowerOv : ARRAY[1..MAX_BAY] OF BOOL := [MAX_BAY(TRUE)]; (*Bay power supply - overload*)
+	diBayAuxOv : ARRAY[1..MAX_BAY] OF BOOL := [MAX_BAY(TRUE)]; (*Bay aux supply - overload*)
+END_VAR
+(*I/O - Misc*)
+VAR
+	diDCBusExtenderFault : BOOL; (*Acopos DC bus extender faulty*)
+	diConditionerOv : BOOL := TRUE; (*Air conditioner - overload*)
+	diConditionerReady : BOOL; (*Air conditioner - ready*)
+	diCPUBattery : USINT; (*Battery status CPU (0 = battery low or missing, 1 = battery ok,)*)
+	doJackPressureOn : BOOL; (*Turn on jack pressurization*)
+	diLightSwitch : BOOL; (*Light mode switch (0 = automatic, 1 = manual)*)
+	doLighting : BOOL; (*Handling lighting*)
+	diMotionOv : BOOL := TRUE; (*Motion overload*)
+	diKochReady : BOOL := TRUE; (*Koch module ready*)
+	diAuxOnePhaseOv : BOOL := TRUE; (*One phase aux overload*)
+	diSurgeProtection : BOOL; (*Surge protection*)
+	doDryerOnMachine : BOOL; (*Bottle dryer on machine*)
+	doBlowerOnMachine : BOOL; (*Plate blower on machine*)
+	diBrokenBottleIn : BOOL := FALSE; (*Broken bottle detection at infeed*)
+	diBrokenBottleOut : BOOL := FALSE; (*Broken bottle detection at outfeed*)
+	doInfeedGate : BOOL; (*Infeed gate machine*)
+END_VAR
+(*I/O - Plates and IBB*)
+VAR
+	diPlatesPowerOv : BOOL := TRUE; (*Motorized plates PSU power - overload*)
+	diPlatesAuxOv : BOOL := TRUE; (*Motorized plates PSU aux - overload*)
+	diPlates24Ov : BOOL := TRUE; (*Motorized plates 24Vdc - overload*)
+	diLinearPowerOv : BOOL := TRUE; (*Linear motors PSU power - overload*)
+	diLinear24Ov : BOOL := TRUE; (*Linear motors 24Vdc - overload*)
+	diChillerOv : BOOL := TRUE; (*Chiller - overload*)
+	doChiller : BOOL; (*Chiller - command*)
+	doIBBCleaning : BOOL; (*IBB cleaning - water command*)
+END_VAR
+(*I/O - Coder system*)
+VAR
+	diCoderReady : BOOL; (*Coder - ready*)
+	diCoderWarning : BOOL; (*Coder - warning*)
+	diCoderFault : BOOL; (*Coder - fault*)
+	diCoderPulse : BOOL; (*Coder - mark pulse*)
+	doCoderStart : BOOL; (*Coder - start*)
+	soCoderSafeCh1 : BOOL; (*Coder - safety circuit engaged - Ch1*)
+	soCoderSafeCh2 : BOOL; (*Coder - safety circuit engaged - Ch2*)
+	diPyrometer : BOOL; (*Pyrometer input*)
+END_VAR
+(*I/O - Label check system*)
+VAR
+	diLabelCheckReady : BOOL; (*Label check - ready*)
+	diLabelCheckWarning : BOOL; (*Label check - warning*)
+	diLabelCheckReject : BOOL; (*Label check - reject*)
+	doLabelCheckCarouselPulse : BOOL; (*Label check - head 1 pulse*)
+	doLabelCheckStationPulse : BOOL; (*Label check - station 1 pulse*)
+	doLabelCheckStepPulse : BOOL; (*Label check - step pulse*)
+	doLabelCheckFineStepPulse : BOOL; (*Label check - fine step pulse*)
+	doLabelCheckBottlePresence : BOOL; (*Label check - bottle present*)
+	doLabelCheckReset : BOOL; (*Label check - alarm reset*)
+END_VAR
+(*I/O - Vision system*)
+VAR
+	diVisionVerOv : BOOL := TRUE; (*Vision system vertical movement overload*)
+	diVisionHorOv : BOOL := TRUE; (*Vision system horizontal movement overload*)
+	doVisionEnable : BOOL; (*Enable vision system*)
+END_VAR
+(*I/O - Emergency pushbutton*)
+VAR
+	siEmgyBay : ARRAY[1..5] OF BOOL; (*Emergency ok on bay*)
+	siEmgyBaySafeChannelOk : ARRAY[1..5] OF BOOL; (*Emergency channel ok on bay*)
+	doEmgyLamp : ARRAY[1..15] OF BOOL; (*Emergency OP - pushbutton lamp*)
+	doEmgyCabinetPowerLamp : BOOL; (*Emergency cabinet power - pushbutton lamp*)
+	doEmgyCabinetControlLamp : BOOL; (*Emergency cabinet control - pushbutton lamp*)
+END_VAR

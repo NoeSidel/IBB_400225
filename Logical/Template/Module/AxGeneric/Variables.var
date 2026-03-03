@@ -1,0 +1,142 @@
+(********************************************************************
+ * COPYRIGHT -- Sidel
+ ********************************************************************
+ * Program: AxGeneric
+ * File: Variables.var
+ ********************************************************************
+ * Local variables of program AxGeneric
+ ********************************************************************)
+(*Module parameters*)
+VAR
+	ModNum : USINT; (*My own module number*)
+END_VAR
+(*Movement parameters*)
+VAR
+	PosDirection : MpAxisMoveDirectionEnum; (*Direction of movement during positioning*)
+	MoveSpeed : REAL; (*Move (abs, vel) speed*)
+	MoveAccDec : REAL; (*Move (abs, vel) acceleration and deceleration*)
+	EmergencyDec : REAL; (*Emergency deceleration (exit from automat)*)
+	LimitSpeed : REAL; (*Limit positive and negative speed*)
+	LimitAccDec : REAL; (*Limit acceleration and deceleration*)
+END_VAR
+(*Drive parameters*)
+VAR
+	Virtual : BOOL; (*Axis is virtual*)
+	GearIn : UDINT; (*Drive gearbox gear in*)
+	GearOut : UDINT; (*Drive gearbox gear out*)
+	NominalTorque : REAL; (*Motor nominal torque [Nm]*)
+	PeakTorque : REAL; (*Motor peak torque [Nm]*)
+END_VAR
+(*Units parameters*)
+VAR
+	AxisPeriod : UDINT; (*Axis period*)
+	AxisFactor : UDINT; (*PLC open factor*)
+	MasterGearIn : DINT; (*Gear in with master*)
+	MasterGearOut : DINT; (*Gear out with master*)
+END_VAR
+(*Setup parameters*)
+VAR
+	NoPhase : BOOL; (*Axis doesn't need rephasing (recovery)*)
+	DisableLagErr : BOOL; (*Disable lag error monitoring when torque limit is active*)
+END_VAR
+(*Var*)
+VAR
+	Parameters : REFERENCE TO t_AxisParameters; (*Parameters*)
+	Values : REFERENCE TO t_AxisValues; (*Actual values*)
+	Stats : REFERENCE TO t_AxisStats; (*Statistics*)
+	MotorData : REFERENCE TO t_MotorData; (*Motor Data*)
+	StCyclic : UINT; (*Main state machine*)
+	StHome : UINT; (*Home sequencer state*)
+	StAuto : UINT;
+	StControl : UINT; (*Control sequencer state*)
+	RestartMode : USINT;
+	RestartReq : BOOL; (*Request module restart*)
+	Endless : UDINT; (*Pointer to endless position data structure*)
+	ReadParID : MC_BR_ReadParID; (*Function to read ParID*)
+	WriteParID : MC_BR_WriteParID; (*Function to write ParID*)
+	StandStillWindow : REAL; (*Speed window used for stand still detection (PLCOpen units/s)*)
+	LagFilter : MTFilterMovingAverage; (*Moving average filter for lag error*)
+	TorqueFilter : MTFilterMovingAverage; (*Moving average filter for actual torque*)
+	HomeRequired : BOOL; (*Home command is required before entering automatic cycle*)
+	MasterRequired : BOOL; (*Master axis not configured*)
+	ErrorBasic : UINT; (*MpAxisBasic error*)
+	ErrorCam : UINT; (*MpAxisCamSequencer error*)
+	ErrorConfig : UINT; (*MpAxisBasicConfig error*)
+	TaskInfo : RTInfo; (*Task information*)
+	CycleTime : UDINT; (*Task cycle time in us*)
+	pAxis : REFERENCE TO ACP10AXIS_typ; (*Pointer to axis*)
+	TON_TransferPar : TON; (*Timeout for parameter transfer at boot*)
+	TorqueLimitVal : REAL; (*Torque limit value [Nm]*)
+END_VAR
+(*MpAxis objects*)
+VAR
+	AxisCam : MpAxisCamSequencer;
+	AxisCamPar : MpAxisCamSequencerParType;
+	AxisBasic : MpAxisBasic;
+	AxisBasicPar : MpAxisBasicParType;
+	AxisConfig : MpAxisBasicConfig;
+	AxisConfigPar : MpAxisBasicConfigType;
+	MpLinkMaster : {REDUND_UNREPLICABLE} UDINT; (*Pointer to master axis mplink*)
+END_VAR
+(*Automat*)
+VAR
+	IdStartState : USINT; (*Automat id for start state*)
+	MasterFactor : DINT; (*Master cam factor*)
+	SlaveFactor : DINT; (*Slave cam factor*)
+END_VAR
+(*Phasing*)
+VAR
+	Phase : REAL; (*Cumulative phasing value required*)
+	PhaseStatic : REAL; (*Phasing value applied during rephasing*)
+	PhaseDynamic : REAL; (*Phasing value applied dynamically*)
+	PhaseRev : UINT; (*Number of "axis period" added to phasing*)
+END_VAR
+(*Offset*)
+VAR
+	Offset : REAL; (*Cumulative offset value required*)
+	OffsetStatic : REAL; (*Offset value applied during rephasing*)
+	OffsetDynamic : REAL; (*Offset value applied dynamically*)
+END_VAR
+(*Parameters*)
+VAR
+	BaseType : MpAxisBaseTypeEnum;
+	MeasurementUnit : MpAxisMeasurementUnitEnum;
+	MeasurementResolution : LREAL;
+	Period : LREAL;
+	RecoveryMode : MpAxisRecoveryModeEnum; (*Recovery mode*)
+	RecoveryWindow : USINT; (*Recovery tolerance window for shortest path*)
+	ReferenceDistance : LREAL;
+	ParOld : t_Par; (*Old parameters*)
+	TorqueLimit : REAL; (*Permanent torque limit [Nm]*)
+	PosErrorLimit : LREAL; (*Lag error limit [mm]*)
+END_VAR
+(*Statistic*)
+VAR
+	TON_StatMin : TON; (*One minute timer*)
+END_VAR
+(*Lag error monitoring*)
+VAR
+	StLagError : UINT := 0; (*State machine - lag error monitoring*)
+	OldLagPar : UINT; (*Original source for actual position*)
+	NewLagPar : UINT; (*New source for actual position*)
+	LagMonitoring : BOOL; (*Lag error monitoring is active*)
+END_VAR
+(*I/O*)
+VAR
+	diOperational : BOOL := TRUE; (*Safety - Drive is in operational mode*)
+	diNotErrEnc : BOOL := TRUE; (*Safety - Encoder OK*)
+END_VAR
+(*Motor Data*)
+VAR
+	StMotorData : UINT; (*State machine - Motor Data*)
+	StReadParID : UINT; (*State machine - ReadParID*)
+	HardwareInfo : MC_BR_GetHardwareInfo; (*Driver hardware informations*)
+	TorqueStat : MTDataStatistics; (*Torque statistical data function*)
+	LagErrorStat : MTDataStatistics; (*Lag error statistical data function*)
+	TON_ReadParID : TON; (*Delay between subsequent ParId reads*)
+	MovingWindowLen : INT := 3000; (*Moving window length for RMS values*)
+	EncTemp : REAL; (*Encoder temperature [°C]*)
+	JuncTemp : REAL; (*Junction temperature [°C]*)
+	OutputPower : REAL; (*Output power [W]*)
+	ActualSpeed : REAL; (*Rotation speed [1/s]*)
+END_VAR

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Domains>
+	<Domain SafetyDomain="21" DomainType="Project">
+		<SL2SLCRC Algorithm="Type2"/>
+		<ProductCode ChangeTo="NoChange"/>
+	</Domain>
+	<Domain SafetyDomain="22" DomainType="Source">
+		<SL2SLCRC Algorithm="Type2"/>
+		<ProductCode ChangeTo="NoChange"/>
+	</Domain>
+	<Domain SafetyDomain="23" DomainType="Source">
+		<SL2SLCRC Algorithm="Type2"/>
+		<ProductCode ChangeTo="NoChange"/>
+	</Domain>
+	<CRC Value="0xABDF8468"/>
+</Domains>

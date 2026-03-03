@@ -1,0 +1,352 @@
+(*
+T: FUNCTION_BLOCK SF_ModeSelector_V1_00
+FW: YES	NO_VARIANT SF_ModeSelector_V1_00 SKIP_NOTHING	
+CI#: 86
+QSL: 0
+QVE: 57
+QVPC: 57
+QPar: 26
+QFBI: 3
+*)
+
+Activate	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+
+S_Mode0	2	VAR_INPUT	@TYP:43
+		     
+
+;
+
+
+S_Mode1	3	VAR_INPUT	@TYP:43
+		     
+
+;
+
+
+S_Mode2	4	VAR_INPUT	@TYP:43
+		     
+
+;
+
+
+S_Mode3	5	VAR_INPUT	@TYP:43
+		     
+
+;
+
+
+S_Mode4	6	VAR_INPUT	@TYP:43
+		     
+
+;
+
+
+S_Mode5	7	VAR_INPUT	@TYP:43
+		     
+
+;
+
+
+S_Mode6	8	VAR_INPUT	@TYP:43
+		     
+
+;
+
+
+S_Mode7	9	VAR_INPUT	@TYP:43
+		     
+
+;
+
+
+S_Unlock	10	VAR_INPUT	@TYP:43
+		     
+
+;
+
+
+S_SetMode	11	VAR_INPUT	@TYP:43
+		     
+
+;
+
+
+AutoSetMode	12	VAR_INPUT	@TYP:1
+		     
+
+;
+PFW: CONST
+
+ModeMonitorTime	13	VAR_INPUT	@TYP:12
+		     
+
+;
+PFW: CONST
+
+Reset	14	VAR_INPUT	@TYP:1
+		     
+
+;
+PFW: VAR
+
+Ready	15	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+
+S_Mode0Sel	16	VAR_OUTPUT	@TYP:43
+		     
+
+;
+
+
+S_Mode1Sel	17	VAR_OUTPUT	@TYP:43
+		     
+
+;
+
+
+S_Mode2Sel	18	VAR_OUTPUT	@TYP:43
+		     
+
+;
+
+
+S_Mode3Sel	19	VAR_OUTPUT	@TYP:43
+		     
+
+;
+
+
+S_Mode4Sel	20	VAR_OUTPUT	@TYP:43
+		     
+
+;
+
+
+S_Mode5Sel	21	VAR_OUTPUT	@TYP:43
+		     
+
+;
+
+
+S_Mode6Sel	22	VAR_OUTPUT	@TYP:43
+		     
+
+;
+
+
+S_Mode7Sel	23	VAR_OUTPUT	@TYP:43
+		     
+
+;
+
+
+S_AnyModeSel	24	VAR_OUTPUT	@TYP:43
+		     
+
+;
+
+
+Error	25	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+
+DiagCode	26	VAR_OUTPUT	@TYP:18
+		     
+
+;
+PFW: DIA
+
+InternalMode0	27	VAR	@TYP:1
+		     
+
+;
+
+
+InternalMode1	28	VAR	@TYP:1
+		     
+
+;
+
+
+InternalMode2	29	VAR	@TYP:1
+		     
+
+;
+
+
+InternalMode3	30	VAR	@TYP:1
+		     
+
+;
+
+
+InternalMode4	31	VAR	@TYP:1
+		     
+
+;
+
+
+InternalMode5	32	VAR	@TYP:1
+		     
+
+;
+
+
+InternalMode6	33	VAR	@TYP:1
+		     
+
+;
+
+
+InternalMode7	34	VAR	@TYP:1
+		     
+
+;
+
+
+InternalUnlock	35	VAR	@TYP:1
+		     
+
+;
+
+
+InternalSetMode	36	VAR	@TYP:1
+		     
+
+;
+
+
+Q_R_TRIG_Reset	37	VAR	@TYP:1
+		     
+
+;
+
+
+Q_R_TRIG_SetMode	38	VAR	@TYP:1
+		     
+
+;
+
+
+Q_TON_Error2	39	VAR	@TYP:1
+		     
+
+;
+
+
+InternalState	40	VAR	@TYP:18
+		     
+@TYP:18# 00#0000
+;
+
+
+InternalState1	41	VAR	@TYP:18
+		     
+
+;
+
+
+InternalError1	42	VAR	@TYP:1
+		     
+
+;
+
+
+InternalMode	43	VAR	@TYP:3
+		     
+
+;
+
+
+InternalModeStore	44	VAR	@TYP:3
+		     
+
+;
+
+
+InternalState8000_8004Active	45	VAR	@TYP:1
+		     
+
+;
+
+
+R_TRIG_Reset	46	VAR	@FB:16
+		     
+
+;
+
+
+R_TRIG_SetMode	47	VAR	@FB:16
+		     
+
+;
+
+
+TON_Error2	48	VAR	@FB:21
+		     
+
+;
+
+
+__Code@0	49	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@1	50	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@2	51	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@3	52	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@4	53	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@5	54	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@6	55	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@7	56	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@8	57	VAR	@TYP:1
+		     
+
+;
+

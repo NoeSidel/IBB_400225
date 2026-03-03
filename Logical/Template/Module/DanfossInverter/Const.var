@@ -1,0 +1,5 @@
+(*Constant*)
+VAR CONSTANT
+	MIN_ANALOG : INT := 0; (*Minimum analog value - 0 %*)
+	MAX_ANALOG : INT := 16384; (*Maximum analog value - 100 %*)
+END_VAR

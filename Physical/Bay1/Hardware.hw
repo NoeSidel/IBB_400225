@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.9.3.144 FileVersion="4.9"?>
+<Hardware xmlns="http://br-automation.co.at/AS/Hardware">
+  <Module Name="EPL_Labeller" Type="X20IF1082-2" Version="1.14.0.0">
+    <Connection Connector="SS" TargetModule="X20CP3686X" TargetConnector="SS1" />
+    <Connector Name="IF1">
+      <Parameter ID="MtuSize" Value="1500" />
+      <Parameter ID="DNAConfiguration" Value="manual" />
+      <Parameter ID="CycleTime" Value="800" />
+      <Parameter ID="Mode" Value="CN" />
+      <Parameter ID="NodeDefinition" Value="Software" />
+      <Parameter ID="NodeID" Value="5" />
+      <Parameter ID="EplNatSubnet" Value="192.168.120.0" />
+      <Group ID="Channel1" />
+      <Parameter ID="ChannelID1" Value="Status" />
+      <Parameter ID="ChannelType1" Value="OCTET[96]" />
+      <Parameter ID="ChannelDirection1" Value="OUT" />
+      <Group ID="Channel2" />
+      <Parameter ID="ChannelID2" Value="Command" />
+      <Parameter ID="ChannelType2" Value="OCTET[108]" />
+      <Group ID="Channel3" />
+      <Parameter ID="ChannelID3" Value="Shift" />
+      <Parameter ID="ChannelType3" Value="OCTET[16]" />
+      <Group ID="Channel4" />
+      <Parameter ID="ChannelID4" Value="StepPos" />
+      <Parameter ID="ChannelType4" Value="OCTET[8]" />
+      <Group ID="Channel5" />
+      <Parameter ID="ChannelID5" Value="DoublePos" />
+      <Parameter ID="ChannelType5" Value="OCTET[8]" />
+      <Group ID="Channel6" />
+      <Parameter ID="ChannelID6" Value="TimeZone" />
+      <Parameter ID="ChannelType6" Value="OCTET[2]" />
+      <Group ID="Channel7" />
+      <Parameter ID="ChannelID7" Value="ShiftBay" />
+      <Parameter ID="ChannelType7" Value="OCTET[16]" />
+    </Connector>
+  </Module>
+  <Module Name="ETH_Group" Type="X20IF1082-2" Version="1.14.0.0">
+    <Connection Connector="SS" TargetModule="X20CP3686X" TargetConnector="SS3" />
+    <Connector Name="IF1">
+      <Parameter ID="Operation" Value="EthOnly" />
+      <Parameter ID="EplEthInterfaceRedundant" Value="0" />
+      <Parameter ID="EthernetMode" Value="Manual" />
+    </Connector>
+  </Module>
+  <Module Name="X20CP3686X" Type="X20CP3686X" Version="1.4.0.0">
+    <Connector Name="IF2">
+      <Parameter ID="ActivateDevice" Value="1" />
+    </Connector>
+    <Connector Name="IF3">
+      <Parameter ID="CycleTime" Value="2000" />
+    </Connector>
+    <Parameter ID="ConfigurationID" Value="Centrale_Bay1" />
+  </Module>
+</Hardware>

@@ -1,0 +1,63 @@
+(*Constant*)
+VAR CONSTANT
+	REJ_ENC_PERIOD : DINT := 32767; (*Reject encoder period*)
+END_VAR
+(*Sidel reject*)
+VAR
+	RejectSidelAuto : BOOL; (*Sidel reject valve automatic command*)
+	RejectSidelForward : BOOL; (*Sidel reject valve forward command*)
+	RejectSidelPres : BOOL; (*Bottle is present in this shift position for reject*)
+	RejBottleDia : DINT; (*Bottle diameter [units]*)
+END_VAR
+(*Rephasing photocell*)
+VAR
+	R_RejectFtc : R_TRIG; (*Rephasing photocell rising pulse*)
+END_VAR
+(*Pusher*)
+VAR
+	RejConvSpeed : REAL; (*Reject conveyor speed [units/s]*)
+	PusherCompDelay : DINT; (*Reject pusher compensation - delay of pneumatic [units]*)
+	PusherCompMove : DINT; (*Reject pusher compensation [units]*)
+	PusherFwPos : DINT; (*Pusher forward position [units]*)
+	R_RejectPres : R_TRIG; (*Reject presence - rising pulse*)
+	RejConveyorPosFw : DINT; (*Position of conveyor for pusher forward [units]*)
+	RejConveyorPosBw : DINT; (*Position of conveyor for pusher backward [units]*)
+	RejConvSpeedCalc : MTBasicsDT1; (*Conveyor speed evaluation*)
+END_VAR
+(*Test*)
+VAR
+	BottleReject : BOOL; (*Bottle is present in this shift position for reject*)
+END_VAR
+(*Encoder*)
+VAR
+	RejCountDir : SINT; (*Encoder counting direction (1 = CW, -1 = CCW)*)
+	ConvFactMmUnits : REAL; (*Conversion from mm to units [units/mm]*)
+	EncResolution : UDINT; (*Encoder resolution [units/rev]*)
+	EncRollerDiameter : REAL; (*Encoder roller diameter [mm]*)
+	RejEncoderPos : UDINT; (*Encoder positive*)
+	RejConveyorPos : DINT; (*Position of conveyor*)
+	OldRejConveyorPos : DINT; (*Position of conveyor in the previous cycle*)
+END_VAR
+(*Conveyor array*)
+VAR
+	ConvArray : ARRAY[0..REJ_ENC_PERIOD] OF BYTE; (*Conveyor array*)
+	RejStarFtcDist : DINT; (*Distance between star and photocell [units]*)
+	RejFtcPusherDist : DINT; (*Distance between photocell and pusher [units]*)
+	RejFtcPos : DINT; (*Photocell position on array [units]*)
+	RejPusherPos : DINT; (*Pusher position on array [units]*)
+	ConvSample : BYTE; (*Sampled value from conveyor array*)
+	ConvSampleFtc : BYTE; (*Sampled value from conveyor array*)
+	RejLoopCount : INT; (*Reject loop counter*)
+END_VAR
+(*Reject detection*)
+VAR
+	R_RejectPusherCmd : R_TRIG; (*Pusher command pulse*)
+	R_RejectDetect : R_TRIG; (*Reject detection pulse*)
+	TOF_RejectDetect : TOF; (*Reject detection window*)
+	F_TOFRejectDetect : F_TRIG; (*End of reject detection window - pulse*)
+	RejectDetected : BOOL; (*Reject detected*)
+END_VAR
+(*Bottle stuck in reject area*)
+VAR
+	TON_RejectStuck : TON; (*Bottle stuck in reject area delay*)
+END_VAR

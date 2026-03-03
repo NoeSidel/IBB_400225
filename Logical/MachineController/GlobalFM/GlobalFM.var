@@ -1,0 +1,48 @@
+(********************************************************************
+ * COPYRIGHT -- Sidel
+ ********************************************************************
+ * Program: GlobalFM
+ * File: GlobalFM.var
+ * Author: 109399
+ ********************************************************************
+ * Local variables of program GlobalFM
+ ********************************************************************)
+(*Var*)
+VAR
+	AtLeastOne : BOOL; (*At least one recipe found*)
+	MacroArray : ARRAY[0..MAX_MACRO] OF t_GlobalFmMacroState; (*Array used for operations on macromodules*)
+	MacroNum : USINT; (*Macromodule number to operate with*)
+	LocalMaxMacro : USINT; (*Highest macromodule number used in global file manager*)
+	RecipeRunEnable : BOOL; (*Enable recipe run pushbutton*)
+	RecipeEditEnable : BOOL; (*Enable recipe edit pushbutton*)
+	RecipeCopyEnable : BOOL; (*Enable recipe copy pushbutton*)
+	RecipeDeleteEnable : BOOL; (*Enable recipe delete pushbutton*)
+END_VAR
+(*State machine*)
+VAR
+	i : USINT; (*Iterator*)
+	StGlobal : t_GlobalFm := GLOBAL_FM_IDLE; (*Global file manager state machine - current state*)
+	StBoot : ARRAY[0..MAX_MACRO] OF USINT; (*Boot state machine - current state*)
+	StLocal : USINT; (*Local operation state machine - current state*)
+END_VAR
+(*Status*)
+VAR
+	CmdError : BOOL; (*Cumulative command error*)
+	CmdBusy : BOOL; (*Cumulative command busy*)
+	CmdDone : BOOL; (*Cumulative command done*)
+END_VAR
+(*Commands*)
+VAR
+	RecRun : BOOL; (*Run recipe*)
+	RecEdit : BOOL; (*Edit recipe*)
+END_VAR
+(*Command pulse*)
+VAR
+	R_ConfigSave : R_TRIG; (*Config save*)
+	R_RecipeLoadRun : R_TRIG; (*Recipe load run*)
+	R_RecipeLoadEdit : R_TRIG; (*Recipe load edit*)
+	R_RecipeSave : R_TRIG; (*Recipe save*)
+	R_RecipeCopy : R_TRIG; (*Recipe copy*)
+	R_RecipeDel : R_TRIG; (*Recipe del*)
+	R_EITLoadRun : R_TRIG; (*Recipe load run from EIT*)
+END_VAR

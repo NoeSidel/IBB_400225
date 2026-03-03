@@ -1,0 +1,4 @@
+(*Switchcam*)
+VAR
+	BeginOfStep : BOOL; (*Begin of step pulse*)
+END_VAR

@@ -1,0 +1,13 @@
+VAR
+	TON_DAPStopBit : TON; (*DAP - Stop bit*)
+	DAPShiftBottleHole : BOOL; (*DAP - One bottle hole in shift register*)
+	DAPShiftStopBit : BOOL; (*DAP - Shift bottle hole*)
+	DAPMachineEmpty : BOOL; (*DAP - Shift empty after reject*)
+	DAPStateCurrent : DINT; (*DAP - Current machine state*)
+	DAPAbortedReason : DINT; (*DAP - Aborted reason *)
+	DAPSuspendedReason : DINT; (*DAP - Suspended reason*)
+END_VAR
+(*Motor data*)
+VAR
+	MotorDataHandling : REFERENCE TO t_MotorDataCollection; (*Motor data - handling*)
+END_VAR

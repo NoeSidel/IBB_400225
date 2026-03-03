@@ -1,0 +1,60 @@
+(*RemotControl Command*)
+VAR CONSTANT
+	CMD_ENTER : UINT := 16#100; (*ENTER command*)
+	CMD_STATUS_SL : UINT := 16#200; (*Query status of SL*)
+END_VAR
+(*RemoteControl Data for write commands*)
+VAR CONSTANT
+	W_DATA_ACK_1 : UINT := 16#60; (*Acknowledge 1 UDID mismatch*)
+	W_DATA_ACK_2 : UINT := 16#50; (*Acknowledge 2 UDID mismatch*)
+	W_DATA_ACK_3 : UINT := 16#40; (*Acknowledge 3 UDID mismatch*)
+	W_DATA_ACK_4 : UINT := 16#30; (*Acknowledge 4 UDID mismatch*)
+	W_DATA_ACK_N : UINT := 16#20; (*Acknowledge more than 4 UDID mismatch*)
+	W_DATA_ACK_FW : UINT := 16#100; (*FW-ACKN, acknowledge a new firmware versions*)
+	W_DATA_ACK_SK : UINT := 16#200; (*SK-XCHG, acknowledge a SafeKEY exchange*)
+	W_DATA_TEST : UINT := 16#1000; (*TEST, start an LED test (5s)*)
+	W_DATA_SCAN : UINT := 16#2000; (*SCAN, start a system scan*)
+	W_DATA_SK_COPY : UINT := 16#3000; (*SK-COPY, copy SafeKEY*)
+	W_DATA_SK_PSW : UINT := 16#5000; (*Change SafeKEY password*)
+	W_DATA_SK_FORMAT : UINT := 16#6000; (*Formatting the SafeKEY*)
+END_VAR
+(*RemoteControl requests index*)
+VAR CONSTANT
+	IDX_REMOTE_CNTRL : UINT := 16#2406; (*Index - remote request*)
+	IDX_STATUS_DATA : UINT := 16#2000; (*Index - extendend status data*)
+END_VAR
+(*RemoteControl requests subindex*)
+VAR CONSTANT
+	SIDX_W_REMOTE_REQUEST : USINT := 16#1; (*Subindex - read status of the safety application*)
+	SIDX_R_REMOTE_RESPONSE : USINT := 16#2; (*Subindex - read status of the safety application*)
+	SIDX_R_CRC : USINT := 16#8; (*Subindex - read CRC of the SafeDESIGNER project*)
+	SIDX_R_DATE_TIME : USINT := 16#9; (*Subindex - read timestamp*)
+	SIDX_R_OS_STATE : USINT := 16#11; (*Subindex - read status of the safety application*)
+	SIDX_R_AUTHOR : USINT := 16#D; (*Subindex - read name of author*)
+END_VAR
+(*SafePLC state*)
+VAR CONSTANT
+	STATE_INVALID : USINT := 16#00;
+	STATE_ON : USINT := 16#0F;
+	STATE_LOADING : USINT := 16#33;
+	STATE_SAFE_STOP : USINT := 16#55;
+	STATE_SAFE_RUN : USINT := 16#66;
+	STATE_DEBUG_HALT : USINT := 16#99;
+	STATE_DEBUG_STOP : USINT := 16#AA;
+	STATE_DEBUG_RUN : USINT := 16#CC;
+	STATE_NO_EXE : USINT := 16#F0;
+END_VAR
+(*SafePLC ModuleID*)
+VAR CONSTANT
+	ID_X20SL8100 : UINT := 16#DD61;
+	ID_X20SL8101 : UINT := 16#E649;
+	ID_X20SLX910 : UINT := 16#C5B1;
+	ID_X20SLX402 : UINT := 16#E7EA;
+END_VAR
+(*Other*)
+VAR CONSTANT
+	FAIL_SAFE_OK : USINT := 16#55;
+	MAX_MODULES : USINT := 100; (*Max number of modules*)
+	PASSWORD_BLANK : ARRAY[0..15] OF USINT := [212,29,140,217,143,0,178,4,233,128,9,152,236,248,66,126]; (*Password of the SafeKey coded MD5*)
+	PASSWORD_NULL : ARRAY[0..15] OF USINT := [16(0)]; (*Password of the SafeKey coded MD5*)
+END_VAR

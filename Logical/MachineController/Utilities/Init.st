@@ -1,0 +1,4 @@
+PROGRAM _INIT
+	StGateMode 	:= 0;
+	 
+END_PROGRAM

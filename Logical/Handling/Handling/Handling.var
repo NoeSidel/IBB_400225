@@ -1,0 +1,49 @@
+(********************************************************************
+ * COPYRIGHT --  
+ ********************************************************************
+ * Program: Handling
+ * File: Handling.var
+ ********************************************************************
+ * Local variables of program Handling
+ ********************************************************************)
+VAR CONSTANT
+	ModulesNumMax : UINT := 24; (*Max number of macromodule modules*)
+	ModuleBase : UINT := 0; (*Start index of the macromodule modules*)
+END_VAR
+VAR
+	BootModuleOk : BOOL; (*All modules completed the boot procedure*)
+	RestartNotOk : BOOL; (*At least one module is not yet restarted*)
+	PowerOn : BOOL; (*All modules completed the power on procedure*)
+	SyncAct : BOOL; (*All modules are in sync with master*)
+	AutoOff : BOOL;
+	PowerOff : BOOL; (*All modules are powered off*)
+	TON_Aborting : TON; (*Timeout for aborting process*)
+	BlockingMod : UINT; (*Number of the module blocking the system*)
+END_VAR
+(*Reset command*)
+VAR
+	R_Reset : R_TRIG;
+	F_Reset : F_TRIG;
+END_VAR
+(*Statistics*)
+(*PSU*)
+VAR
+	AxisBasicPSU : MpAxisBasic;
+	AxisBasicParPSU : MpAxisBasicParType;
+END_VAR
+(*Bypass mode*)
+VAR
+	StBypass : UINT; (*Bypass mode state machine - actual state*)
+	BypassBlockingMod : UINT; (*Number of the module blocking the system*)
+	BypassTemp : BOOL; (*Bypass temporary variable*)
+END_VAR
+(*Virtual double phasing*)
+VAR
+	DoubleS1 : REAL; (*Virtual double rephasing position: 1st head*)
+	DoubleS2 : REAL; (*Virtual double rephasing position: 2nd head*)
+	DoubleS3 : REAL; (*Virtual double rephasing position: 3rd head*)
+	DeltaTmp : REAL; (*Virtual double distance - tmp*)
+	DeltaS1 : REAL; (*Virtual double distance to 1st head*)
+	DeltaS2 : REAL; (*Virtual double distance to 2nd head*)
+	DeltaS3 : REAL; (*Virtual double distance to 3rd head*)
+END_VAR

@@ -1,0 +1,9 @@
+(*
+NPOU: 6
+*)
+PG	Main
+FB	SAFE_MC_MN
+FB	F_PROG_EmgPB_FBK
+FB	F_OUT_RESET
+FB	F_Guard
+FB	_SLFB_JogPB_v00

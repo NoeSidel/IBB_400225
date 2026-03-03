@@ -1,0 +1,1059 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ISO15745ProfileContainer xmlns="http://www.ethernet-powerlink.org" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ethernet-powerlink.org Powerlink_Main.xsd">
+  <ISO15745Profile>
+    <ProfileHeader>
+      <ProfileIdentification>EPL_Device_Profile</ProfileIdentification>
+      <ProfileRevision>1</ProfileRevision>
+      <ProfileName></ProfileName>
+      <ProfileSource />
+      <ProfileClassID>Device</ProfileClassID>
+      <ISO15745Reference>
+        <ISO15745Part>1</ISO15745Part>
+        <ISO15745Edition>1</ISO15745Edition>
+        <ProfileTechnology>Powerlink</ProfileTechnology>
+      </ISO15745Reference>
+    </ProfileHeader>
+    <ProfileBody xsi:type="ProfileBody_Device_Powerlink" fileName="0x0200008d_FCD302_09.xdd" fileCreator="" fileCreationDate="2013-03-05" fileModifiedBy="" fileModificationDate="2013-03-05" fileVersion="09.00">
+      <DeviceIdentity>
+        <vendorName>Danfoss Drives</vendorName>
+        <vendorID>0x0200008D</vendorID>
+        <deviceFamily>
+          <label lang="en">Frequency Converters</label>
+          <description lang="en"></description>
+        </deviceFamily>
+        <productFamily></productFamily>
+        <productName>FCD-302</productName>
+        <productText>
+			<label lang="en">Danfoss Drives VLT® Decentral FCD 302</label>
+        </productText>
+        <version versionType="HW">08.00</version>
+        <version versionType="FW">1.00</version>
+        <version versionType="SW">1.00</version>
+      </DeviceIdentity>
+      <DeviceManager></DeviceManager>
+      <DeviceFunction>
+        <capabilities>
+          <!-- The characteristicsList is a list of key-value pairs.  -->
+          <characteristicsList>
+            <characteristic>
+              <characteristicName>
+                <label lang="en" />
+              </characteristicName>
+              <characteristicContent>
+                <label lang="en" />
+              </characteristicContent>
+            </characteristic>
+          </characteristicsList>
+        </capabilities>
+      </DeviceFunction>
+    </ProfileBody>
+  </ISO15745Profile>
+  <ISO15745Profile>
+    <ProfileHeader>
+      <ProfileIdentification>EPL comm net profile</ProfileIdentification>
+      <ProfileRevision>1</ProfileRevision>
+      <ProfileName />
+      <ProfileSource />
+      <ProfileClassID>CommunicationNetwork</ProfileClassID>
+      <ISO15745Reference>
+        <ISO15745Part>1</ISO15745Part>
+        <ISO15745Edition>1</ISO15745Edition>
+        <ProfileTechnology>Powerlink</ProfileTechnology>
+      </ISO15745Reference>
+    </ProfileHeader>
+    <ProfileBody xsi:type="ProfileBody_CommunicationNetwork_Powerlink" fileName="0x0200008d_FCD302_09.xdd" fileCreator="" fileCreationDate="2013-03-05" fileModifiedBy="" fileModificationDate="2013-03-05" fileVersion="09.00">
+      <ApplicationLayers>
+        <identity>
+          <vendorID>0x0200008D</vendorID>
+        </identity>
+        <DataTypeList>
+          <defType dataType="0001">
+            <Boolean />
+          </defType>
+          <defType dataType="0002">
+            <Integer8 />
+          </defType>
+          <defType dataType="0003">
+            <Integer16 />
+          </defType>
+          <defType dataType="0004">
+            <Integer32 />
+          </defType>
+          <defType dataType="0005">
+            <Unsigned8 />
+          </defType>
+          <defType dataType="0006">
+            <Unsigned16 />
+          </defType>
+          <defType dataType="0007">
+            <Unsigned32 />
+          </defType>
+          <defType dataType="0008">
+            <Real32 />
+          </defType>
+          <defType dataType="0009">
+            <Visible_String />
+          </defType>
+          <defType dataType="0010">
+            <Integer24 />
+          </defType>
+          <defType dataType="0011">
+            <Real64 />
+          </defType>
+          <defType dataType="0012">
+            <Integer40 />
+          </defType>
+          <defType dataType="0013">
+            <Integer48 />
+          </defType>
+          <defType dataType="0014">
+            <Integer56 />
+          </defType>
+          <defType dataType="0015">
+            <Integer64 />
+          </defType>
+          <defType dataType="000A">
+            <Octet_String />
+          </defType>
+          <defType dataType="000B">
+            <Unicode_String />
+          </defType>
+          <defType dataType="000C">
+            <Time_of_Day />
+          </defType>
+          <defType dataType="000D">
+            <Time_Diff />
+          </defType>
+          <defType dataType="000F">
+            <Domain />
+          </defType>
+          <defType dataType="0016">
+            <Unsigned24 />
+          </defType>
+          <defType dataType="0018">
+            <Unsigned40 />
+          </defType>
+          <defType dataType="0019">
+            <Unsigned48 />
+          </defType>
+          <defType dataType="001A">
+            <Unsigned56 />
+          </defType>
+          <defType dataType="001B">
+            <Unsigned64 />
+          </defType>
+          <defType dataType="0401">
+            <MAC_ADDRESS />
+          </defType>
+          <defType dataType="0402">
+            <IP_ADDRESS />
+          </defType>
+          <defType dataType="0403">
+            <NETTIME />
+          </defType>
+        </DataTypeList>
+        <ObjectList>
+          <Object index="1000" name="NMT_DeviceType_U32" objectType="7" PDOmapping="no" accessType="const" dataType="0007" defaultValue="0x0" />
+          <Object index="1001" name="ERR_ErrorRegister_U8" objectType="7" PDOmapping="optional" accessType="ro" dataType="0005" defaultValue="0x0" />
+          <Object index="1006" name="NMT_CycleLen_U32" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" lowLimit="400" highLimit="10000" defaultValue="0x190" objFlags="0004" />
+          <Object index="1008" name="NMT_ManufactDevName_VS" objectType="7" PDOmapping="no" accessType="const" dataType="0009" />
+          <Object index="1009" name="NMT_ManufactHwVers_VS" objectType="7" PDOmapping="no" accessType="const" dataType="0009" />
+          <Object index="100A" name="NMT_ManufactSwVers_VS" objectType="7" PDOmapping="no" accessType="const" dataType="0009" />
+          <Object index="1010" name="NMT_StoreParam_REC" objectType="9" subNumber="2">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x1" PDOmapping="no" />
+            <SubObject subIndex="01" name="AllParam_U32" objectType="7" dataType="0007" accessType="rw" defaultValue="1" PDOmapping="no" />
+          </Object>
+          <Object index="1011" name="NMT_RestoreDefParam_REC" objectType="9" subNumber="2">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x1" PDOmapping="no" />
+            <SubObject subIndex="01" name="AllParam_U32" objectType="7" dataType="0007" accessType="rw" defaultValue="1" PDOmapping="no" />
+          </Object>
+          <Object index="1018" name="NMT_IdentityObject_REC" objectType="9" subNumber="5">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x4" PDOmapping="no" />
+            <SubObject subIndex="01" name="VendorId_U32" objectType="7" dataType="0007" accessType="const" defaultValue="0x0200008D" PDOmapping="no" />
+            <SubObject subIndex="02" name="ProductCode_U32" objectType="7" dataType="0007" accessType="const" defaultValue="0x64" PDOmapping="no" />
+            <SubObject subIndex="03" name="RevisionNo_U32" objectType="7" dataType="0007" accessType="const" defaultValue="0x10001" PDOmapping="no" />
+            <SubObject subIndex="04" name="SerialNo_U32" objectType="7" dataType="0007" accessType="const" defaultValue="0x0" PDOmapping="no" />
+          </Object>
+          <Object index="1020" name="CFM_VerifyConfiguration_REC" objectType="9" subNumber="3">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x2" PDOmapping="no" />
+            <SubObject subIndex="01" name="ConfDate_U32" objectType="7" dataType="0007" highLimit="0xFFFFFFFF" lowLimit="0" accessType="rw" defaultValue="0x0" PDOmapping="no" objFlags="0004" />
+            <SubObject subIndex="02" name="ConfTime_U32" objectType="7" dataType="0007" highLimit="0xFFFFFFFF" lowLimit="0" accessType="rw" defaultValue="0x0" PDOmapping="no" objFlags="0004" />
+          </Object>
+          <Object index="1030" name="NMT_InterfaceGroup_0h_REC" objectType="9" subNumber="10">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x9" PDOmapping="no" />
+            <SubObject subIndex="01" name="InterfaceIndex_U16" objectType="7" dataType="0006" accessType="ro" defaultValue="0x1" PDOmapping="no" />
+            <SubObject subIndex="02" name="InterfaceDescription_VSTR" objectType="7" dataType="0009" accessType="const" defaultValue="Ethernet POWERLINK Interface" PDOmapping="no" />
+            <SubObject subIndex="03" name="InterfaceType_U8" objectType="7" dataType="0005" accessType="const" defaultValue="0x6" PDOmapping="no" />
+            <SubObject subIndex="04" name="InterfaceMtu_U16" objectType="7" dataType="0006" accessType="const" defaultValue="0x5DC" PDOmapping="no" />
+            <SubObject subIndex="05" name="InterfacePhysAddress_OSTR" objectType="7" dataType="000A" accessType="const" defaultValue="0" PDOmapping="no" />
+            <SubObject subIndex="06" name="InterfaceName_VSTR" objectType="7" dataType="0009" accessType="ro" defaultValue="P1" PDOmapping="no" />
+            <SubObject subIndex="07" name="InterfaceOperStatus_U8" objectType="7" dataType="0005" accessType="ro" PDOmapping="no" />
+            <SubObject subIndex="08" name="InterfaceAdminState_U8" objectType="7" dataType="0005" accessType="rw" defaultValue="0x1" PDOmapping="no" />
+            <SubObject subIndex="09" name="Valid_BOOL" objectType="7" dataType="0001" accessType="rw" defaultValue="false" PDOmapping="no" />
+          </Object>
+          <Object index="1031" name="NMT_InterfaceGroup_1h_REC" objectType="9" subNumber="10">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x9" PDOmapping="no" />
+            <SubObject subIndex="01" name="InterfaceIndex_U16" objectType="7" dataType="0006" accessType="ro" defaultValue="0x2" PDOmapping="no" />
+            <SubObject subIndex="02" name="InterfaceDescription_VSTR" objectType="7" dataType="0009" accessType="const" defaultValue="Ethernet POWERLINK Interface" PDOmapping="no" />
+            <SubObject subIndex="03" name="InterfaceType_U8" objectType="7" dataType="0005" accessType="const" defaultValue="0x6" PDOmapping="no" />
+            <SubObject subIndex="04" name="InterfaceMtu_U16" objectType="7" dataType="0006" accessType="const" defaultValue="0x5DC" PDOmapping="no" />
+            <SubObject subIndex="05" name="InterfacePhysAddress_OSTR" objectType="7" dataType="000A" accessType="const" defaultValue="0" PDOmapping="no" />
+            <SubObject subIndex="06" name="InterfaceName_VSTR" objectType="7" dataType="0009" accessType="ro" defaultValue="P2" PDOmapping="no" />
+            <SubObject subIndex="07" name="InterfaceOperStatus_U8" objectType="7" dataType="0005" accessType="ro" PDOmapping="no" />
+            <SubObject subIndex="08" name="InterfaceAdminState_U8" objectType="7" dataType="0005" accessType="rw" defaultValue="0x1" PDOmapping="no" />
+            <SubObject subIndex="09" name="Valid_BOOL" objectType="7" dataType="0001" accessType="rw" defaultValue="false" PDOmapping="no" />
+          </Object>
+          <Object index="1300" name="SDO_SequLayerTimeout_U32" objectType="7" PDOmapping="no" accessType="rw" lowLimit="0" highLimit="2000000" dataType="0007" defaultValue="30000" objFlags="0004" />
+          <Object index="1400" name="PDO_RxCommParam_00h_REC" objectType="9" subNumber="3">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x2" PDOmapping="no" />
+            <SubObject subIndex="01" name="NodeID_U8" objectType="7" dataType="0005" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="02" name="MappingVersion_U8" objectType="7" dataType="0005" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+          </Object>
+          <Object index="1600" name="PDO_RxMappParam_00h_AU64" objectType="8" subNumber="11">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="rw" defaultValue="0x0A" PDOmapping="no" />
+            <SubObject subIndex="01" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="02" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="03" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="04" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="05" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="06" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="07" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="08" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="09" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="0A" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+          </Object>
+          <Object index="1800" name="PDO_TxCommParam_00h_REC" objectType="9" subNumber="3">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x2" PDOmapping="no" />
+            <SubObject subIndex="01" name="NodeID_U8" objectType="7" dataType="0005" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="02" name="MappingVersion_U8" objectType="7" dataType="0005" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+          </Object>
+          <Object index="1A00" name="PDO_TxMappParam_00h_AU64" objectType="8" subNumber="11">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="rw" defaultValue="0x0A" PDOmapping="no" />
+            <SubObject subIndex="01" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="02" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="03" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="04" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="05" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="06" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="07" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="08" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="09" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="0A" name="ObjectMapping" objectType="7" dataType="001B" accessType="rw" defaultValue="0x0" PDOmapping="no" />
+          </Object>
+          <Object index="1C0A" name="DLL_CNCollision_REC" objectType="9" subNumber="4">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x3" PDOmapping="no" />
+            <SubObject subIndex="01" name="CumulativeCnt_U32" objectType="7" dataType="0007" accessType="rw" lowLimit="0" highLimit="2000000000" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="02" name="ThresholdCnt_U32" objectType="7" dataType="0007" accessType="ro" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="03" name="Threshold_U32" objectType="7" dataType="0007" accessType="rw" lowLimit="0" highLimit="2000000000" defaultValue="0xF" PDOmapping="no" />
+          </Object>
+          <Object index="1C0B" name="DLL_CNLossSoC_REC" objectType="9" subNumber="4">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x3" PDOmapping="no" />
+            <SubObject subIndex="01" name="CumulativeCnt_U32" objectType="7" dataType="0007" accessType="rw" lowLimit="0" highLimit="2000000000" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="02" name="ThresholdCnt_U32" objectType="7" dataType="0007" accessType="ro" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="03" name="Threshold_U32" objectType="7" dataType="0007" accessType="rw" lowLimit="0" highLimit="2000000000" defaultValue="0xF" PDOmapping="no" />
+          </Object>
+          <Object index="1C0F" name="DLL_CNCRCError_REC" objectType="9" subNumber="4">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x3" PDOmapping="no" />
+            <SubObject subIndex="01" name="CumulativeCnt_U32" objectType="7" dataType="0007" accessType="rw" lowLimit="0" highLimit="2000000000" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="02" name="ThresholdCnt_U32" objectType="7" dataType="0007" accessType="ro" defaultValue="0x0" PDOmapping="no" />
+            <SubObject subIndex="03" name="Threshold_U32" objectType="7" dataType="0007" accessType="rw" lowLimit="0" highLimit="2000000000" defaultValue="0xF" PDOmapping="no" />
+          </Object>
+          <Object index="1C14" name="DLL_CNLossOfSocTolerance_U32" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" highLimit="0xFFFFFFFF" lowLimit="0" defaultValue="100000" />
+          <Object index="1E40" name="NWL_IpAddrTable_0h_REC" objectType="9" subNumber="6">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x5" PDOmapping="no" />
+            <SubObject subIndex="01" name="IfIndex_U16" objectType="7" dataType="0006" accessType="ro" defaultValue="0x1" PDOmapping="no" />
+            <SubObject subIndex="02" name="Addr_IPAD" objectType="7" dataType="0402" accessType="ro" defaultValue="192.168.100.1" PDOmapping="no" />
+            <SubObject subIndex="03" name="NetMask_IPAD" objectType="7" dataType="0402" accessType="ro" defaultValue="255.255.255.0" PDOmapping="no" />
+            <SubObject subIndex="04" name="ReasmMaxSize_U16" objectType="7" dataType="0006" accessType="ro" defaultValue="1500" PDOmapping="no" />
+            <SubObject subIndex="05" name="DefaultGateway_IPAD" objectType="7" dataType="0402" accessType="rw" defaultValue="192.168.100.254" PDOmapping="no" />
+          </Object>
+          <Object index="1E4A" name="NWL_IpGroup_REC" objectType="9" subNumber="4">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x3" PDOmapping="no" />
+            <SubObject subIndex="01" name="Forwarding_BOOL" objectType="7" dataType="0001" accessType="ro" defaultValue="false" PDOmapping="no" />
+            <SubObject subIndex="02" name="DefaultTTL_U16" objectType="7" dataType="0006" accessType="rw" defaultValue="0x40" PDOmapping="no"></SubObject>
+            <SubObject subIndex="03" name="ForwardDatagrams_U32" objectType="7" dataType="0007" accessType="ro" defaultValue="0x00" PDOmapping="no" />
+          </Object>
+          <Object index="1F81" name="NMT_NodeAssignment_AU32" objectType="8" dataType="0007">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="254" />
+            <SubObject subIndex="01" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="02" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="03" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="04" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="05" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="06" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="07" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="08" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="09" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="0A" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="0B" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="0C" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="0D" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="0E" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="0F" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="10" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="11" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="12" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="13" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="14" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="15" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="16" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="17" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="18" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="19" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="1A" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="1B" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="1C" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="1D" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="1E" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="1F" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="20" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="21" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="22" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="23" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="24" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="25" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="26" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="27" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="28" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="29" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="2A" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="2B" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="2C" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="2D" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="2E" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="2F" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="30" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="31" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="32" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="33" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="34" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="35" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="36" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="37" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="38" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="39" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="3A" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="3B" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="3C" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="3D" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="3E" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="3F" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="40" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="41" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="42" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="43" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="44" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="45" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="46" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="47" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="48" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="49" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="4A" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="4B" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="4C" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="4D" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="4E" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="4F" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="50" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="51" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="52" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="53" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="54" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="55" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="56" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="57" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="58" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="59" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="5A" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="5B" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="5C" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="5D" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="5E" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="5F" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="60" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="61" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="62" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="63" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="64" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="65" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="66" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="67" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="68" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="69" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="6A" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="6B" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="6C" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="6D" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="6E" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="6F" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="70" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="71" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="72" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="73" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="74" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="75" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="76" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="77" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="78" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="79" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="7A" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="7B" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="7C" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="7D" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="7E" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="7F" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="80" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="81" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="82" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="83" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="84" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="85" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="86" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="87" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="88" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="89" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="8A" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="8B" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="8C" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="8D" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="8E" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="8F" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="90" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="91" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="92" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="93" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="94" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="95" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="96" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="97" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="98" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="99" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="9A" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="9B" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="9C" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="9D" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="9E" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="9F" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A0" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A1" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A2" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A3" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A4" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A5" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A6" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A7" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A8" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A9" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="AA" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="AB" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="AC" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="AD" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="AE" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="AF" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B0" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B1" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B2" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B3" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B4" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B5" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B6" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B7" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B8" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B9" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="BA" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="BB" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="BC" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="BD" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="BE" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="BF" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C0" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C1" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C2" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C3" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C4" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C5" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C6" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C7" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C8" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C9" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="CA" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="CB" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="CC" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="CD" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="CE" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="CF" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D0" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D1" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D2" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D3" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D4" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D5" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D6" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D7" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D8" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D9" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="DA" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="DB" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="DC" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="DD" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="DE" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="DF" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E0" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E1" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E2" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E3" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E4" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E5" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E6" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E7" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E8" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E9" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="EA" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="EB" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="EC" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="ED" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="EE" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="EF" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F0" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F1" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F2" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F3" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F4" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F5" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F6" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F7" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F8" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F9" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="FA" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="FB" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="FC" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="FD" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="FE" name="NodeAssignment" objectType="7" dataType="0007" accessType="rw" PDOmapping="no" defaultValue="0" />
+          </Object>
+          <Object index="1F82" name="NMT_FeatureFlags_U32" objectType="7" PDOmapping="no" accessType="const" dataType="0007" defaultValue="0x00000245"></Object>
+          <Object index="1F83" name="NMT_EPLVersion_U8" objectType="7" PDOmapping="no" accessType="const" dataType="0005" defaultValue="0x20" />
+          <Object index="1F8C" name="NMT_CurrNMTState_U8" objectType="7" PDOmapping="optional" accessType="ro" dataType="0005" defaultValue="0x1B" />
+          <Object index="1F93" name="NMT_EPLNodeID_REC" objectType="9" subNumber="3">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x2" PDOmapping="no" />
+            <SubObject subIndex="01" name="NodeID_U8" objectType="7" dataType="0005" accessType="ro" defaultValue="0x1" PDOmapping="no" />
+            <SubObject subIndex="02" name="NodeIDByHW_BOOL" objectType="7" dataType="0001" accessType="ro" defaultValue="true" PDOmapping="no" />
+          </Object>
+          <Object index="1F98" name="NMT_CycleTiming_REC" objectType="9" subNumber="9">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="const" defaultValue="0x8" PDOmapping="no" />
+            <SubObject subIndex="01" name="IsochrTxMaxPayload_U16" objectType="7" dataType="0006" accessType="const" defaultValue="0x28" PDOmapping="no" />
+            <SubObject subIndex="02" name="IsochrRxMaxPayload_U16" objectType="7" dataType="0006" accessType="const" defaultValue="0x28" PDOmapping="no" />
+            <SubObject subIndex="03" name="PResMaxLatency_U32" objectType="7" dataType="0007" accessType="const" defaultValue="0x1388" PDOmapping="no" />
+            <SubObject subIndex="04" name="PReqActPayloadLimit_U16" objectType="7" dataType="0006" accessType="rw" lowLimit="36" highLimit="40" defaultValue="0x28" PDOmapping="no" objFlags="0004" />
+            <SubObject subIndex="05" name="PResActPayloadLimit_U16" objectType="7" dataType="0006" lowLimit="36" highLimit="40" accessType="rw" defaultValue="0x28" PDOmapping="no" objFlags="0004" />
+            <SubObject subIndex="06" name="ASndMaxLatency_U32" objectType="7" dataType="0007" accessType="const" defaultValue="0xA" PDOmapping="no" />
+            <SubObject subIndex="07" name="MultiplCycleCnt_U8" objectType="7" dataType="0005" accessType="rw" defaultValue="0x0" PDOmapping="no" objFlags="0004" />
+            <SubObject subIndex="08" name="AsyncMTU_U16" objectType="7" dataType="0006" accessType="rw" defaultValue="0x5DC" PDOmapping="no" objFlags="0004" />
+          </Object>
+          <Object index="1F99" name="NMT_CNBasicEthernetTimeout_U32" objectType="7" PDOmapping="no" accessType="rw" lowLimit="0" highLimit="2100000" dataType="0007" defaultValue="0x4C4B40" objFlags="0004" />
+          <Object index="1F9A" name="NMT_HostName_VSTR" objectType="7" dataType="0009" accessType="rw" PDOmapping="no" />
+          <Object index="1F9B" name="NMT_MultiplCycleAssign_AU8" objectType="8">
+            <SubObject subIndex="00" name="NumberOfEntries" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="254" />
+            <SubObject subIndex="01" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="02" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="03" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="04" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="05" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="06" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="07" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="08" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="09" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="0A" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="0B" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="0C" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="0D" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="0E" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="0F" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="10" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="11" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="12" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="13" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="14" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="15" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="16" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="17" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="18" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="19" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="1A" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="1B" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="1C" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="1D" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="1E" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="1F" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="20" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="21" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="22" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="23" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="24" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="25" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="26" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="27" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="28" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="29" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="2A" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="2B" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="2C" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="2D" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="2E" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="2F" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="30" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="31" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="32" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="33" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="34" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="35" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="36" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="37" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="38" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="39" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="3A" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="3B" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="3C" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="3D" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="3E" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="3F" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="40" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="41" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="42" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="43" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="44" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="45" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="46" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="47" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="48" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="49" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="4A" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="4B" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="4C" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="4D" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="4E" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="4F" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="50" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="51" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="52" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="53" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="54" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="55" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="56" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="57" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="58" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="59" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="5A" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="5B" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="5C" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="5D" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="5E" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="5F" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="60" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="61" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="62" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="63" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="64" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="65" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="66" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="67" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="68" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="69" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="6A" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="6B" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="6C" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="6D" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="6E" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="6F" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="70" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="71" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="72" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="73" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="74" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="75" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="76" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="77" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="78" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="79" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="7A" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="7B" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="7C" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="7D" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="7E" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="7F" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="80" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="81" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="82" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="83" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="84" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="85" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="86" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="87" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="88" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="89" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="8A" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="8B" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="8C" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="8D" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="8E" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="8F" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="90" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="91" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="92" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="93" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="94" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="95" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="96" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="97" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="98" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="99" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="9A" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="9B" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="9C" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="9D" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="9E" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="9F" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A0" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A1" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A2" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A3" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A4" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A5" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A6" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A7" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A8" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="A9" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="AA" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="AB" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="AC" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="AD" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="AE" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="AF" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B0" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B1" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B2" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B3" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B4" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B5" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B6" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B7" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B8" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="B9" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="BA" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="BB" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="BC" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="BD" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="BE" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="BF" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C0" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C1" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C2" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C3" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C4" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C5" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C6" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C7" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C8" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="C9" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="CA" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="CB" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="CC" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="CD" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="CE" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="CF" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D0" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D1" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D2" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D3" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D4" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D5" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D6" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D7" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D8" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="D9" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="DA" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="DB" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="DC" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="DD" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="DE" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="DF" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E0" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E1" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E2" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E3" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E4" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E5" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E6" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E7" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E8" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="E9" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="EA" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="EB" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="EC" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="ED" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="EE" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="EF" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F0" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F1" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F2" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F3" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F4" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F5" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F6" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F7" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F8" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="F9" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="FA" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="FB" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="FC" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="FD" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+            <SubObject subIndex="FE" name="CycleNo" objectType="7" dataType="0005" accessType="rw" PDOmapping="no" defaultValue="0" />
+          </Object>
+          <Object index="1F9E" name="NMT_ResetCmd_U8" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="0xFF" />
+          <Object index="2001" name="P001_Language" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="2002" name="P002_Motor_Speed_Unit" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="200E" name="P014_Readout_Edit_Set_ups_Channel" objectType="7" PDOmapping="no" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="200F" name="P015_Readout_actual_setup" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0005" defaultValue=""></Object>
+          <Object index="2016" name="P022_Display_Line_1.3_Small " objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue=""></Object>
+          <Object index="2017" name="P023_Display_Line_2_Large " objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue=""></Object>
+          <Object index="2018" name="P024_Display_Line_3_Large " objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue=""></Object>
+          <Object index="2067" name="P0103_Torque_Characteristics" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue=""></Object>
+          <Object index="2068" name="P0104_Overload_Mode" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue=""></Object>
+          <Object index="206A" name="P0106_Clockwise_Direction" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue=""></Object>
+		  <Object index="2078" name="P0120_Motor_Power[kW]" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue=""></Object>
+		  <Object index="2079" name="P0121_Motor_Power[HP]" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue=""></Object>
+          <Object index="207C" name="P0124_Motor_Current" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue=""></Object>
+          <Object index="207D" name="P0125_Motor_Nominal_Speed" objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue=""></Object>
+          <Object index="2082" name="P0130_Stator_Resistance(Rs)" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue=""></Object>
+          <Object index="2083" name="P0131_Rotor_Resistance(Rr)" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue=""></Object>
+          <Object index="2085" name="P0133_Stator_Leakage_Reactance(X1)" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue=""></Object>
+          <Object index="2086" name="P0134_Rotor_Leakage_Reactance(X2)" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue=""></Object>
+          <Object index="2087" name="P0135_Main_Reactance(Xh)" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue=""></Object>
+          <Object index="2088" name="P0136_Iron_Loss_Resistance(Rfe)" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue=""></Object>
+          <Object index="208B" name="P0139_Motor_Poles" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue=""></Object>
+          <Object index="2097" name="P0151_Min_Speed_Normal_Magnetising[RPM]" objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue=""></Object>
+          <Object index="2099" name="P0153_Model_Shift_Frequency" objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue=""></Object>
+          <Object index="20A2" name="P0162_Slip_Compensation" objectType="7" PDOmapping="no" accessType="rw" dataType="0003" defaultValue=""></Object>
+          <Object index="20A3" name="P0163_Slip_Compensation_Time_Constant" objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue=""></Object>
+          <Object index="20A4" name="P0164_Resonance_Dampening" objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue=""></Object>
+          <Object index="20A5" name="P0165_Resonance_Dampening_Time_Constant" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="20A8" name="P0168_Minimum_Inertia" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue="" />
+          <Object index="20A9" name="P0169_Maximum_Inertia" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue="" />
+          <Object index="20AC" name="P0172_Start_Function" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="20B5" name="P0181_Min_Speed_for_Function_at_Stop[RPM]" objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue="" />
+          <Object index="20B9" name="P0185_Precise_Stop_Speed_Compensation_Delay" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="20BE" name="P0190_Motor_Thermal_Protection" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="20C1" name="P0193_Thermistor_Resource" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="20C8" name="P0200_DC_Hold_Current" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="20D2" name="P0210_Brake_Function" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="20D3" name="P0211_Brake_Resistor(ohm)" objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue="" />
+          <Object index="20D4" name="P0212_Brake_Power_Limit(kW)" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue="" />
+          <Object index="20D5" name="P0213_Brake_Power_Monitoring" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="20D7" name="P0215_Brake_Check" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="20D9" name="P0217_Over_voltage_Control" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="20DC" name="P0220_Release_Brake_Current" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue="" />
+          <Object index="20DD" name="P0221_Activate_Brake_Speed[RPM]" objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue="" />
+          <Object index="212C" name="P0300_Reference_Range" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="212D" name="P0301_Reference_Unit_Feedback_Unit" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="212E" name="P0302_Minimum_Reference" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0004" defaultValue="" />
+          <Object index="212F" name="P0303_Maximum_Reference" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0004" defaultValue="" />
+          <Object index="2137" name="P0311_Jog_Speed[Hz]" objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue="" />
+          <Object index="2138" name="P0312_Catch_ up_or_slow_Down_ Value" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0003" defaultValue=""></Object>
+          <Object index="213F" name="P0319_Jog_Speed[RPM]" objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue="" />
+          <Object index="2154" name="P0340_Ramp_1_Type" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="2155" name="P0341_Ramp_1_ Ramp_ up_Time" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0007" defaultValue="" />
+          <Object index="2156" name="P0342_Ramp_1_ Ramp_ Down_Time" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0007" defaultValue="" />
+          <Object index="215F" name="P0351_Ramp_2_Ramp_up_Time" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0007" defaultValue="" />
+          <Object index="2160" name="P0352_Ramp_2_Ramp_down_ Time" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0007" defaultValue="" />
+          <Object index="217C" name="P0380_Jog_Ramp_Time" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0007" defaultValue="" />
+          <Object index="217D" name="P0381_Quick_Stop_Ramp_Time" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0007" defaultValue="" />
+          <Object index="219A" name="P0410_Motor_Speed_Direction" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue=""></Object>
+          <Object index="219B" name="P0411_Motor_Speed_Low_Limit_RPM" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="219C" name="P0412_Motor_Speed_Low_Limit_Hz" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="219D" name="P0413_Motor_Speed_High_Limit_RPM" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="219E" name="P0414_Motor_Speed_High_Limit_Hz" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="21A0" name="P0416_Torque_Limit_Motor_Mode" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="21A1" name="P0417_Torque_Limit_Generator_Mode" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="21A2" name="P0418_Current_Limit" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue="" />
+		  <Object index="21A3" name="P0419_Max_Output_Frequency" objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue="" />
+          <Object index="21AE" name="P0430_Motor_Feedback_Loss_Function" objectType="7" PDOmapping="no" accessType="wo" dataType="0005" defaultValue="" />
+          <Object index="21C3" name="P0451_Warning_Current_High" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue="" />
+          <Object index="21C5" name="P0453_Warning_Speed_High" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue="" />
+          <Object index="21F5" name="P0501_Terminal_27_Mode" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+		  <Object index="2200" name="P0512_Terminal_27_Digital_Input" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="2212" name="P0530_Terminal_27_Digital_Output" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="221C" name="P0540_Function_Relay" objectType="9" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="2229" name="P0553_Term_29_High_Ref/Feedb_Value" objectType="7" PDOmapping="no" accessType="rw" dataType="0004" defaultValue="" />
+          <Object index="222E" name="P0558_Term_33_High_Ref/Feedb_Value" objectType="7" PDOmapping="no" accessType="rw" dataType="0004" defaultValue="" />
+          <Object index="224E" name="P0590_Digital_Relay_Bus_Control" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0007" defaultValue="" />
+          <Object index="2251" name="P0593_Pulse_ Out_27_ Bus_Control" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0003" defaultValue="" />
+          <Object index="2253" name="P0595_Pulse_Out_29_Bus_Control" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="2255" name="P0597_Pulse_Out_X30_6_Bus_Control" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0003" defaultValue="" />
+          <Object index="2267" name="P0615_Terminal_53_High_Ref/Feedb_Value" objectType="7" PDOmapping="no" accessType="rw" dataType="0004" defaultValue="" />
+          <Object index="2271" name="P0625_Terminal_54_High_Ref/Feedb_Value" objectType="7" PDOmapping="no" accessType="rw" dataType="0004" defaultValue="" />
+          <Object index="228D" name="P0653_Term_42_Output_Bus_Ctrl" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0003" defaultValue="" />
+          <Object index="2297" name="P0663_Terminal_X30_8_Bus_Control" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0003" defaultValue="" />
+          <Object index="22A1" name="P0673_Terminal_ X45_1_Bus_Control" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0003" defaultValue=""></Object>
+          <Object index="22AB" name="P0683_Terminal_ X45_3_Bus_Control" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0003" defaultValue="" />
+          <Object index="22EC" name="P0748_PCD_Feed_Forward" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="2321" name="P0801_Control_Site" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="2324" name="P0804_Control_Word_Timeout_Function" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="237A" name="P0890_Bus_Jog_1_Speed" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="237B" name="P0891_Bus_Jog_2_Speed" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="257B" name="P1403_Overmodulation" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+		  <Object index="257C" name="P1404_PWM_Random" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+		  <Object index="258C" name="P1420_Reset_Mode" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+		  <Object index="258D" name="P1421_Automatic_Restart_Time" objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue="" />
+          <Object index="25A3" name="P1443_Motor_Cosphi" objectType="7" PDOmapping="no" accessType="rw" dataType="0006" defaultValue="" />
+          <Object index="25C0" name="P1472_Legacy_Alarm_Word" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+          <Object index="25C1" name="P1473_Legacy_Warning_Word" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+          <Object index="25C2" name="P1474_Leg_Ext_Status_Word." objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+		  <Object index="25D2" name="P1490_Fault_Level." objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+          <Object index="25DC" name="P1500_Operating_Hours" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+          <Object index="25DD" name="P1501_Running_Hours" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+          <Object index="25DE" name="P1502_kWh_Counter" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+          <Object index="25E8" name="P1512_Trigger_Event" objectType="7" PDOmapping="no" accessType="rw" dataType="0005" defaultValue="" />
+		  <Object index="2640" name="P1600_Control_Word" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2641" name="P1601_Reference_Unit" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2642" name="P1602_Reference" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="2643" name="P1603_Status_Word" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2645" name="P1605_Main_Actual_Value" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="2649" name="P1609_Custom_Readout" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="264A" name="P1610_Power_kW" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="264B" name="P1611_Power_HP" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="264C" name="P1612_Motor_Voltage" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="264D" name="P1613_Frequency" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="264E" name="P1614_Motor_Current" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="264F" name="P1615_Frequency" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="2650" name="P1616_Torque _Nm" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="2651" name="P1617_Speed_RPM" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2652" name="P1618_Motor_Thermal" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0005" defaultValue="" />
+          <Object index="2653" name="P1619_KTY_sensor_temperature" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="2654" name="P1620_Motor_Angle" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2655" name="P1621_Torque_High_Res" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="2656" name="P1622_Torque" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="2659" name="P1625_Torque_Nm_High" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="265E" name="P1630_DC_Link_Voltage" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2660" name="P1632_Brake_Energy _s" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+          <Object index="2661" name="P1633_Brake_Energy_2_ min" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+          <Object index="2662" name="P1634_Heatsink_Temp." objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0005" defaultValue="" />
+          <Object index="2663" name="P1635_Inverter_Thermal" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0005" defaultValue="" />
+          <Object index="2666" name="P1638_SL_Controller_State" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0005" defaultValue="" />
+          <Object index="2667" name="P1639_Control_Card_Temp." objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0005" defaultValue=""></Object>
+          <Object index="2670" name="P1648_Speed_Ref_After_Ramp" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue=""></Object>
+          <Object index="2672" name="P1650_External_Reference" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="2673" name="P1651_Pulse_Reference" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="2674" name="P1652_Feedback_Unit" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2675" name="P1653_Digi_ Pot_Reference" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="2679" name="P1657_Feedback_RPM" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="267C" name="P1660_Digital_Input" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="267D" name="P1661_Terminal_53_ Switch_Setting" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0005" defaultValue="" />
+          <Object index="267E" name="P1662_Analog_Input_ 53" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="267F" name="P1663_Terminal_54_Switch_Setting" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0005" defaultValue="" />
+          <Object index="2680" name="P1664_Analog_Input_54" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2681" name="P1665_Analog_Output_ 42_mA" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="2682" name="P1666_Digital_Output_bin" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="2683" name="P1667_Freq_Input_29_Hz" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2684" name="P1668_Freq_Input_33_Hz" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2685" name="P1669_Pulse_Output_27_Hz" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2686" name="P1670_Pulse_Output_29_Hz" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2687" name="P1671_Relay_Output_bin" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="2688" name="P1672_Counter_A" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2689" name="P1673_Counter_B" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="268A" name="P1674_Prec_Stop_Counter" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+          <Object index="268B" name="P1675_Analog_In_ X30_11" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="268C" name="P1676_Analog_In_X30_12" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="268D" name="P1677_Analog_Out_ X30_8_mA" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="268E" name="P1678_Analog_Out_ X45_1_mA" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="268F" name="P1679_Analog_Out_ X45_3_mA" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue="" />
+          <Object index="2690" name="P1680_Fieldbus_CTW_1" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="2692" name="P1682_Fieldbus_ REF_1" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0003" defaultValue="" />
+          <Object index="2694" name="P1684_Comm_Option_STW" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2695" name="P1685_FC_Port_CTW_1" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="2696" name="P1686_FC_Port_REF_1" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0003" defaultValue="" />
+          <Object index="2697" name="P1687_Bus Readout Alarm/Warning" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue=""></Object>
+          <Object index="269A" name="P1690_Alarm_Word" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+          <Object index="269B" name="P1691_Alarm_Word_2" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue=""></Object>
+          <Object index="269C" name="P1692_Warning_Word" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+          <Object index="269D" name="P1693_Warning_Word_2" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+          <Object index="269E" name="P1694_Ext_Status_Word" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+          <Object index="2744" name="P1860_Digital_ Input_2" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2C09" name="P3081_Brake_Resistor(ohm)" objectType="7" PDOmapping="no" accessType="rw" dataType="0007" defaultValue="" />
+          <Object index="2CEE" name="P3310_Sync_Factor_Master" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0004" defaultValue="" />
+          <Object index="2CEF" name="P3311_Sync_Factor_Slave" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0004" defaultValue="" />
+          <Object index="2D49" name="P3401_PCD_1_Write_to_MCO" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="2D4A" name="P3402_PCD_2_Write_to_MCO" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="2D4B" name="P3403_PCD_3_Write_to_MCO" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="2D4C" name="P3404_PCD_4_Write_to_MCO" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="2D4D" name="P3405_PCD_ 5_ Write_to_MCO" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="2D4E" name="P3406_PCD_6_Write_to_MCO" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="2D4F" name="P3407_PCD_7_Write_to_MCO" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="2D50" name="P3408_PCD_8_Write_to_MCO" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="2D51" name="P3409_PCD_ 9_Write_to_MCO" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="2D52" name="P3410_PCD_10_Write_to_MCO" objectType="7" PDOmapping="RPDO" accessType="wo" dataType="0006" defaultValue="" />
+          <Object index="2D5D" name="P3421_PCD_1_Read_from_MCO" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2D5E" name="P3422_PCD_2_Read_from_MCO" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2D5F" name="P3423_PCD_3_Read_from_MCO" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2D60" name="P3424_PCD_4_Read_from_MCO" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2D61" name="P3425_PCD_5_Read_from_MCO" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2D62" name="P3426_PCD_6_Read_from_MCO" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2D63" name="P3427_PCD_7_Read_from_MCO" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2D64" name="P3428_PCD_8_Read_from_MCO" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2D65" name="P3429_PCD_9_Read_from_MCO" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2D66" name="P3430_PCD_10_Read_from_MCO" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2D70" name="P3440_Digital_Inputs" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2D71" name="P3441_Digital_Outputs" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2D7A" name="P3450_Actual_Position" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2D7B" name="P3451_Commanded_Position" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2D7C" name="P3452_Actual_Master_Position" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2D7D" name="P3453_Slave_Index_Position" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2D7E" name="P3454_Master_Index_Position" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2D7F" name="P3455_Curve_Position" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2D80" name="P3456_Track_Error" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2D81" name="P3457_Synchronizing_Error" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2D82" name="P3458_Actual_Velocity" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2D83" name="P3459_Actual_Master_Velocity" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2D84" name="P3460_Synchronizing_Status" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2D85" name="P3461_Axis_Status" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2D86" name="P3462_Program_Status" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0004" defaultValue="" />
+          <Object index="2D88" name="P3464_MCO_302_Status" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2D89" name="P3465_MCO_302_Control" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="2D8E" name="P3470_MCO_ Alarm_Word_1" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+          <Object index="2D8F" name="P3471_MCO_ Alarm_Word_2" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue=""></Object>
+		  <Object index="30B8" name="P4280_Safe_Option_Status" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0007" defaultValue="" />
+          <Object index="30BD" name="P4285_Active_Safe_Func" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0005" defaultValue=""></Object> 
+          <Object index="6040" name="controlword" objectType="7" PDOmapping="RPDO" accessType="rw" dataType="0006" defaultValue="" />
+          <Object index="6041" name="statusword" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0006" defaultValue=""></Object>
+          <Object index="6042" name="vl_target_velocity" objectType="7" PDOmapping="RPDO" accessType="rw" dataType="0003" defaultValue=""></Object>
+          <Object index="6043" name="vl_velocity_demand" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue=""></Object>
+          <Object index="6044" name="vl_velocity_actual_value" objectType="7" PDOmapping="TPDO" accessType="ro" dataType="0003" defaultValue=""></Object>
+          <Object index="6046" name="vl_velocity_min_max_amount" objectType="9" subNumber="3">
+            <SubObject subIndex="00" name="number of entries" objectType="7" dataType="0005" accessType="const" defaultValue="0x2" PDOmapping="no" />
+            <SubObject subIndex="01" name="vl_velocity_min_amount" objectType="7" dataType="0007" accessType="rw" defaultValue="" PDOmapping="RPDO" />
+            <SubObject subIndex="02" name="vl_velocity_max_amount" objectType="7" dataType="0007" accessType="rw" defaultValue="" PDOmapping="RPDO" />
+          </Object>
+          <Object index="6048" name="vl_velocity_acceleration" objectType="9" subNumber="3">
+            <SubObject subIndex="00" name="number of entries" objectType="7" dataType="0005" accessType="const" defaultValue="0x2" PDOmapping="no" />
+            <SubObject subIndex="01" name="Delta_speed" objectType="7" dataType="0007" accessType="rw" defaultValue="" PDOmapping="no" />
+            <SubObject subIndex="02" name="Delta_time" objectType="7" dataType="0006" accessType="rw" defaultValue="" PDOmapping="no" />
+          </Object>
+          <Object index="6049" name="vl_velocity_deceleration" objectType="9" subNumber="3">
+            <SubObject subIndex="00" name="number of entries" objectType="7" dataType="0005" accessType="const" defaultValue="0x2" PDOmapping="no" />
+            <SubObject subIndex="01" name="Delta_speed" objectType="7" dataType="0007" accessType="rw" defaultValue="" PDOmapping="no" />
+            <SubObject subIndex="02" name="Delta_time" objectType="7" dataType="0006" accessType="rw" defaultValue="" PDOmapping="no" />
+          </Object>
+          <Object index="603F" name="Error Code" objectType="7" PDOmapping="no" accessType="ro" dataType="0006" defaultValue="" />
+          <Object index="6060" name="Modes of operation" objectType="7" PDOmapping="no" accessType="rw" dataType="0002" defaultValue=""></Object>
+          <Object index="6061" name="Modes of operation display" objectType="7" PDOmapping="no" accessType="ro" dataType="0002" defaultValue=""></Object>
+          <Object index="6502" name="Supported drive modes" objectType="7" PDOmapping="no" accessType="ro" dataType="0007" defaultValue=""></Object>
+          <Object index="6504" name="Drive manufacturer" objectType="7" PDOmapping="no" accessType="ro" dataType="0009" defaultValue=""></Object>
+        </ObjectList>
+      </ApplicationLayers>
+      <TransportLayers />
+      <NetworkManagement>
+        <GeneralFeatures CFMConfigManager="false" DLLErrBadPhysMode="false" DLLErrMacBuffer="true" NMTCycleTimeGranularity="100" NMTBootTimeNotActive="30000000" DLLFeatureCN="true" DLLFeatureMN="false" NMTCycleTimeMax="100000" NMTCycleTimeMin="400" NMTEmergencyQueueSize="0" NMTErrorEntries="0" NMTMaxCNNodeID="239" NMTMaxCNNumber="239" NMTMaxHeartbeats="0" NMTNodeIDByHW="true" NMTProductCode="100" NMTRevisionNo="0" NMTPublishActiveNodes="false" NMTPublishConfigNodes="false" NMTPublishEmergencyNew="false" NMTPublishNodeState="false" NMTPublishOperational="false" NMTPublishPreOp1="false" NMTPublishPreOp2="false" NMTPublishReadyToOp="false" NMTPublishStopped="false" NMTPublishTime="false" NWLForward="false" NWLICMPSupport="false" NWLIPSupport="true" PDOGranularity="8" PDOMaxDescrMem="164" PDORPDOChannelObjects="10" PDORPDOChannels="1" PDORPDOCycleDataLim="40" PDORPDOOverallObjects="10" PDOSelfReceipt="false" PDOTPDOChannelObjects="10" PDOTPDOCycleDataLim="40" PDOTPDOOverallObjects="10" PHYExtEPLPorts="2" SDOMaxConnections="1" PHYHubIntegrated="false" RT1RT1SecuritySupport="false" RT1RT1Support="false" RT2RT2Support="false" SDOClient="false" SDOCmdFileRead="false" SDOCmdFileWrite="false" SDOCmdLinkName="false" SDOCmdReadAllByIndex="false" SDOCmdReadByName="false" SDOCmdReadMultParam="false" SDOCmdWriteAllByIndex="false" SDOCmdWriteByName="false" SDOCmdWriteMultParam="false" SDOMaxParallelConnections="1" SDOSeqLayerTxHistorySize="5" SDOServer="true" />
+        <CNFeatures DLLCNFeatureMultiplex="true" NMTCNSoC2PReq="5000" />
+        <Diagnostic></Diagnostic>
+      </NetworkManagement>
+    </ProfileBody>
+  </ISO15745Profile>
+</ISO15745ProfileContainer>

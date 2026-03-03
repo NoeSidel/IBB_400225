@@ -1,0 +1,4 @@
+VAR CONSTANT
+	ANALOG_LOW_LIMIT : INT := 0; (*Value for 4 mA*)
+	ANALOG_HIGH_LIMIT : INT := 32767; (*Value for 20 mA*)
+END_VAR

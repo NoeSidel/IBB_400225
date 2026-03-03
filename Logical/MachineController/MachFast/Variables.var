@@ -1,0 +1,6 @@
+(*Clock generator*)
+VAR
+	CycleOkRemote : BOOL; (*Powerlink cycle ok*)
+	NetTimeLocal : DINT; (*Local NetTimeSoc used for clock generation*)
+	NetTimeRemote : DINT; (*Remote NetTimeSoc used for clock generation*)
+END_VAR

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.2.7.54 SP?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="Package">Brushless</Object>
+    <Object Type="Package">Virtual</Object>
+    <Object Type="Package">PSU</Object>
+    <Object Type="Package">Coder</Object>
+  </Objects>
+</Package>

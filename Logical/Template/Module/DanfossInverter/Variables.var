@@ -1,0 +1,45 @@
+(********************************************************************
+ * COPYRIGHT -- Sidel
+ ********************************************************************
+ * Program: DanfossInverter
+ * File: Variables.var
+ ********************************************************************
+ * Local variables of program DanfossInverter
+ ********************************************************************)
+(*Module parameters*)
+VAR
+	ModNum : USINT; (*My own module number*)
+	ExtBreaker : BOOL; (*Circuit breaker type (0 = internal; 1 = external)*)
+END_VAR
+(*Movement parameters*)
+VAR
+	MoveSpeed : REAL; (*Move (jog) speed*)
+	StandStillWindow : REAL; (*Speed window used for stand still detection (%)*)
+END_VAR
+(*Var*)
+VAR
+	Parameters : REFERENCE TO t_InverterParameters; (*Pointer to parameters*)
+	Values : REFERENCE TO t_InverterValues; (*Pointer to actual values*)
+	Stats : REFERENCE TO t_InverterStats; (*Statistics*)
+	StCyclic : UINT; (*Main state machine*)
+	StControl : UINT; (*Control sequencer state*)
+	RestartReq : BOOL; (*Request module restart*)
+	SpeedSetpoint : REAL; (*Setpoint speed [%]*)
+	TimeoutPower : BOOL; (*Timeout during poweron*)
+	NoBusControl : BOOL; (*No bus control*)
+	TON_TimeoutPower : TON; (*Timeout during poweron*)
+END_VAR
+(*Command and status word*)
+VAR
+	Control : t_DanfossCTW;
+	Status : t_DanfossSTW;
+END_VAR
+(*Input Output*)
+VAR
+	ModuleOk : BOOL; (*Module ok*)
+	diSTW : UINT; (*Status word*)
+	diMAV : INT; (*Main actual value*)
+	doCTW : UINT; (*Control word*)
+	doMRV : INT; (*Main reference value*)
+	diBreaker : BOOL; (*Circuit breaker feedback*)
+END_VAR

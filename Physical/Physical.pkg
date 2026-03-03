@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.2.12.129 SP?>
+<Physical xmlns="http://br-automation.co.at/AS/Physical">
+  <Objects>
+    <Object Type="Configuration">Centrale</Object>
+    <Object Type="Configuration">Bay1</Object>
+    <Object Type="Configuration">Bay2</Object>
+    <Object Type="Configuration">Bay3</Object>
+    <Object Type="Configuration">Bay4</Object>
+    <Object Type="Configuration">Bay5</Object>
+    <Object Type="Configuration">HotMeltAux</Object>
+    <Object Type="Configuration">PslPeninsula</Object>
+    <Object Type="Configuration">Gateway</Object>
+    <Object Type="Configuration">TestVisu</Object>
+  </Objects>
+</Physical>

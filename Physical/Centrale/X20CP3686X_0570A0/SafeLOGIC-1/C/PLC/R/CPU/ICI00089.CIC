@@ -1,0 +1,14 @@
+(*
+T: FUNCTION_BLOCK SF_SafeMC_Speed_BR_V1_01
+FW: YES
+CI#: 89
+QSL: 0
+QJM: 0
+QJ: 0
+QR: 0
+*)
+		PARV	@IV 1
+		PARA	@IV 2
+		PARA	@IV 3
+		PARA	@IV 4
+		CAL	@SFB 129

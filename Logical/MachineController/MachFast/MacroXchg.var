@@ -1,0 +1,39 @@
+VAR
+	i : UINT; (*Iterator*)
+	j : USINT; (*Iterator*)
+	k : DINT; (*Iterator*)
+	GroupNum : USINT; (*Group number*)
+	BayNum : USINT; (*Bay number*)
+	DimHtoM : UDINT; (*Size of HandlingToMacro*)
+	DimMtoH : UDINT; (*Size of MacroToHandling*)
+	BayModuleOk : ARRAY[1..MAX_BAY] OF BOOL; (*Bay module ok*)
+	F_BayModuleOk : ARRAY[1..MAX_BAY] OF F_TRIG; (*Bay module ok - falling pulse*)
+	HotMeltAuxModuleOk : BOOL; (*Hot melt reinforcement module ok*)
+	F_HotMeltAuxModuleOk : F_TRIG; (*Hot melt reinforcement module ok - falling pulse*)
+	PslPeninsulaModuleOk : BOOL; (*Psl peninsula module ok*)
+	F_PslPeninsulaModuleOk : ARRAY[1..MAX_BAY] OF F_TRIG; (*Psl peninsula module ok - falling pulse*)
+	MacroTypeBitMask : BYTE := 2#00011100; (*Bit mask for macromodule type*)
+END_VAR
+(*Shift register*)
+VAR
+	ShiftRegister : ARRAY[0..15] OF BYTE; (*Packed shift register*)
+	ShiftBay1 : ARRAY[0..15] OF BYTE; (*Packed shift register for bay 1*)
+	ShiftBay2 : ARRAY[0..15] OF BYTE; (*Packed shift register for bay 2*)
+	ShiftBay3 : ARRAY[0..15] OF BYTE; (*Packed shift register for bay 3*)
+	ShiftBay4 : ARRAY[0..15] OF BYTE; (*Packed shift register for bay 4*)
+	ShiftBay5 : ARRAY[0..15] OF BYTE; (*Packed shift register for bay 5*)
+END_VAR
+(*Data exchange with group*)
+VAR
+	HandlingToMacro : ARRAY[1..MAX_BAY] OF t_HandlingToMacro;
+	MacroToHandling : ARRAY[1..MAX_BAY] OF t_MacroToHandling;
+END_VAR
+(*Data exchange with hotmelt reinforcement*)
+VAR
+	HandlingToHotMeltAux : t_HandlingToMacro := (0);
+	HotMeltAuxToHandling : t_MacroToHandling := (0);
+END_VAR
+(*Data exchange with peninsula group*)
+VAR
+	MacroToHandlingPeninsula : ARRAY[1..5] OF t_MacroToHandling := [5((0))];
+END_VAR

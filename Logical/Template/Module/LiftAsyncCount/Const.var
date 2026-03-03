@@ -1,0 +1,6 @@
+VAR CONSTANT
+	VOLTAGE_LOW_LIMIT : INT := 0; (*Value for analog lower limit*)
+	VOLTAGE_HIGH_LIMIT : INT := 10; (*Value for analog upper limit*)
+	ANALOG_LOW_LIMIT : INT := 0; (*Minimum analog value*)
+	ANALOG_HIGH_LIMIT : INT := 32767; (*Maximum analog value*)
+END_VAR

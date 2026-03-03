@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?AutomationStudio FileVersion="4.9"?>
+<BR.AS.HardwareTopology>
+  <TimeStamps>
+    <TimeStamp LogicalPath="PslPeninsula.Hardware.hw" LastWriteTime="06/27/2023 16:07:31" />
+  </TimeStamps>
+  <Modules>
+    <Module Name="X20CP3586" Type="X20CP3586" X="100" Y="100" />
+    <Module Name="EPL_Labeller" Type="X20IF1082-2" X="212" Y="100" />
+    <Module Name="X20SL8100_0390A6" Type="X20SL8100" X="300" Y="249" />
+    <Module Name="X20TB52" Type="X20TB52" X="347" Y="276" />
+    <Module Name="X20MK0211" Type="X20MK0211" X="303" Y="319" />
+  </Modules>
+  <Links>
+    <Link From="X20CP3586" To="X20SL8100_0390A6" FromPort="IF3" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="156" Y="187" />
+      <Point X="156" Y="187" />
+      <Point X="156" Y="200" />
+      <Point X="156" Y="355" />
+      <Point X="322" Y="355" />
+      <Point X="322" Y="350" />
+      <Point X="322" Y="323" />
+      <Point X="337" Y="323" />
+    </Link>
+  </Links>
+  <InfoElements />
+</BR.AS.HardwareTopology>

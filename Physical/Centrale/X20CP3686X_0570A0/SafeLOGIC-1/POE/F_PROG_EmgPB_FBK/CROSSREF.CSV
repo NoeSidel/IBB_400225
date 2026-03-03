@@ -1,0 +1,35 @@
+ACK,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,2,,33,62,,,,,,VAR,FB,,Emergency ACK Feed-Back control
+ACK_Control,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,0,,90,53,,,,,,VAR,FB,,Emergency ACK Feed-Back control ON
+ACK_ControlON,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,2,OUT,84,79,Write,,SAFEBOOL,,,VAR,LOCAL,,Emergency ACK Feed-Back control ON
+ACK_ControlON,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,3,IN,97,35,Read,,SAFEBOOL,,,VAR,LOCAL,,Emergency ACK Feed-Back control ON
+Al_Reset,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,1,IN,78,43,Read,,BOOL,,,VAR_INPUT,LOCAL,,Alarm Reset Push Button
+Al_Reset,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,3,IN,67,49,Read,,BOOL,,,VAR_INPUT,LOCAL,,Alarm Reset Push Button
+Button,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,0,,75,56,,,,,,VAR,FB,,Emergency Push Button -Button
+ButtonPushed,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,1,IN,10,13,Read,,SAFEBOOL,,,VAR,LOCAL,,Emergency Push Button -Button Pushed
+ButtonPushed,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,2,OUT,2,79,Write,,SAFEBOOL,,,VAR,LOCAL,,Emergency Push Button -Button Pushed
+ButtonPushed,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,5,IN,6,13,Read,,SAFEBOOL,,,VAR,LOCAL,,Emergency Push Button -Button Pushed
+DiagCode,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,3,OUT,80,0,Write,,WORD,,,VAR,LOCAL,,Emergency ACK Feed-Back Diag
+DM_EmergencyReady,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,6,OUT,42,79,Write,,SAFEBOOL,,,VAR_OUTPUT,LOCAL,,To Destination Machine: Emergency Ready Feed-Back
+DM_EmergencyReadyIn,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,3,IN,94,13,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,From Destination Machine: Emergency Ready Feed-Back
+DM_EmergencyReadyIn,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,3,IN,54,35,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,From Destination Machine: Emergency Ready Feed-Back
+DM_EmergencyReadyIn,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,3,IN,53,35,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,From Destination Machine: Emergency Ready Feed-Back
+DM_NoEmergency,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,3,OUT,55,0,Write,,SAFEBOOL,,,VAR_OUTPUT,LOCAL,,To Destination Machine: No Emergency
+DM_NoEmergencyIn,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,1,IN,1,13,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,From Destination Machine: No Emergency Input
+DM_NoEmergencyIn,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,5,IN,43,13,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,From Destination Machine: No Emergency Input
+DM_NoEmergencyIn_OK,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,1,IN,14,13,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,From Destination Machine: No Emergency Input Short Circuit 
+EmergencyFault,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,4,OUT,60,79,Write,,SAFEBOOL,,,VAR,LOCAL,,Destination Machine Emergency Ready Feed-Back Fault
+EmergencyFault,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,5,IN,58,34,Read,,SAFEBOOL,,,VAR,LOCAL,,Destination Machine Emergency Ready Feed-Back Fault
+EmergencyPressed,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,2,OUT,11,79,Write,,BOOL,,,VAR_OUTPUT,LOCAL,,Destination Machine Push Button Pressed
+EmergencyReadyFault,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,3,IN,59,13,Read,,BOOL,,,VAR_OUTPUT,LOCAL,,Destination Machine Emergency Ready Feed-Back Fault
+EmergencyReadyFault,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,3,OUT,39,0,Write,,BOOL,,,VAR_OUTPUT,LOCAL,,Destination Machine Emergency Ready Feed-Back Fault
+EmergencyShc,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,2,OUT,15,79,Write,,BOOL,,,VAR_OUTPUT,LOCAL,,Destination Machine Push Button Short Circuit (Hardware Con
+NoEmergency,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,6,OUT,7,79,Write,,SAFEBOOL,,,VAR_OUTPUT,LOCAL,,Destination Machine No Emergency
+Present,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,1,IN,3,34,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Configuration Present = SAFETRUE
+Present,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,1,IN,56,34,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Configuration Present = SAFETRUE
+Present,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,3,IN,37,2,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Configuration Present = SAFETRUE
+Present,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,5,IN,45,55,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Configuration Present = SAFETRUE
+Ready,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,3,OUT,81,0,Write,,BOOL,,,VAR,LOCAL,,Emergency ACK Feed-Back Ready
+SM_EmergencyPB,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,1,IN,83,13,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,From Source Machine: Emergency Push Button
+SM_EmergencyPB,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,3,IN,98,14,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,From Source Machine: Emergency Push Button
+SM_EmergencyStopped,POE\F_PROG_EmgPB_FBK\EmergencyExternal.GB,5,IN,44,34,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,From Source Machine: Emergency Stopped
+TimeEmergencyReadyFault,POE\F_PROG_EmgPB_FBK\Variables.VBB,0,,7,0,,,TIME,,,VAR_INPUT,NOT USED,,From Destination Machine: Emergency Ready Feed-Back Monitor

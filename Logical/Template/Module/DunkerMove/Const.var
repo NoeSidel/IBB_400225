@@ -1,0 +1,4 @@
+VAR CONSTANT
+	MIN_ANALOG : INT := 0; (*Minimum analog value - 0 V*)
+	MAX_ANALOG : INT := 32767; (*Maximum analog value - 10V*)
+END_VAR

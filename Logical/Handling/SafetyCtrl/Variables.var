@@ -1,0 +1,5 @@
+VAR
+	SafetyControlHmi : t_HMISafetyRemoteControl; (*Safety cpu remote control*)
+	SafetyControl : SafetyRemoteControl; (*Safe PLC remote control*)
+	TOF_RemoteControlPage : TOF; (*Delay after leaving remote control page on hmi*)
+END_VAR

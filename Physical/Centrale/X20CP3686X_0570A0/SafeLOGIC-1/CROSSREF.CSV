@@ -1,0 +1,459 @@
+gAllGuardsOk,POE\Main\ExchangeOut.GB,9,OUT,84,32,Write,,BOOL,NSQX2.3,,VAR_GLOBAL,GLOBAL,,All guards are locked or bypassed
+gAxBelt,POE\Main\Motion.GB,7,IN,5,53,Read,,SAFEINT,SAFEINT#1,,VAR_GLOBAL,GLOBAL,,
+gAxBeltErr,POE\Main\ExchangeOut.GB,11,OUT,66,37,Write,,BOOL,NSQX3.4,,VAR_GLOBAL,GLOBAL,,Axis belt error
+gAxCarousel,POE\Main\Motion.GB,4,IN,55,48,Read,,SAFEINT,SAFEINT#0,,VAR_GLOBAL,GLOBAL,,
+gAxCarouselErr,POE\Main\ExchangeOut.GB,11,OUT,60,37,Write,,BOOL,NSQX3.3,,VAR_GLOBAL,GLOBAL,,Axis carousel error
+gAxStar1In,POE\Main\Motion.GB,16,IN,15,55,Read,,SAFEINT,SAFEINT#3,,VAR_GLOBAL,GLOBAL,,
+gAxStar1InErr,POE\Main\ExchangeOut.GB,11,OUT,71,37,Write,,BOOL,NSQX3.5,,VAR_GLOBAL,GLOBAL,,Axis star 1 in error
+gAxStar1Out,POE\Main\Motion.GB,19,IN,34,56,Read,,SAFEINT,SAFEINT#4,,VAR_GLOBAL,GLOBAL,,
+gAxStar1OutErr,POE\Main\ExchangeOut.GB,13,OUT,81,37,Write,,BOOL,NSQX3.7,,VAR_GLOBAL,GLOBAL,,Axis star 1 out error
+gAxStar2In,POE\Main\Motion.GB,16,IN,24,55,Read,,SAFEINT,SAFEINT#2,,VAR_GLOBAL,GLOBAL,,
+gAxStar2InErr,POE\Main\ExchangeOut.GB,11,OUT,76,37,Write,,BOOL,NSQX3.6,,VAR_GLOBAL,GLOBAL,,Axis star 2 in error
+gAxStar2Out,POE\Main\Motion.GB,22,IN,239,52,Read,,SAFEINT,SAFEINT#5,,VAR_GLOBAL,GLOBAL,,
+gAxStar2OutErr,POE\Main\ExchangeOut.GB,13,OUT,91,37,Write,,BOOL,NSQX4.0,,VAR_GLOBAL,GLOBAL,,Axis star 2 out error
+gAxWorm,POE\Main\Motion.GB,7,IN,353,50,Read,,SAFEINT,SAFEINT#6,,VAR_GLOBAL,GLOBAL,,
+gAxWorm2,POE\Main\Motion.GB,10,IN,362,57,Read,,SAFEINT,SAFEINT#7,,VAR_GLOBAL,GLOBAL,,
+gAxWorm2Err,POE\Main\ExchangeOut.GB,13,OUT,322,37,Write,,BOOL,NSQX4.2,,VAR_GLOBAL,GLOBAL,,Axis worm opposite error
+gAxWormErr,POE\Main\ExchangeOut.GB,13,OUT,320,37,Write,,BOOL,NSQX4.1,,VAR_GLOBAL,GLOBAL,,Axis worm error
+gAxWormOut,POE\Main\Motion.GB,13,IN,570,57,Read,,SAFEINT,SAFEINT#8,,VAR_GLOBAL,GLOBAL,,
+gAxWormOutErr,POE\Main\ExchangeOut.GB,13,OUT,435,37,Write,,BOOL,NSQX4.3,,VAR_GLOBAL,GLOBAL,,Axis worm out error
+gBayEmgy,POE\Main\ExchangeOut.GB,9,OUT,459,13,Write,,BOOL,NSQX2.4,,VAR_GLOBAL,GLOBAL,,Emergency not pressed - bay
+gEmergency,POE\Main\ExchangeOut.GB,9,OUT,41,30,Write,,BOOL,NSQX0.2,,VAR_GLOBAL,GLOBAL,,Global emergency ok
+gEnableModeChange,POE\Main\Code.GB,11,IN,84,5,Read,,BOOL,NSIX0.3,,VAR_GLOBAL,GLOBAL,,Enable mode change
+gEnableMotion,POE\Main\Motion.GB,4,IN,88,5,Read,,BOOL,NSIX0.1,,VAR_GLOBAL,GLOBAL,,Enable motion
+gErrManyJog,POE\Main\ExchangeOut.GB,11,OUT,310,32,Write,,BOOL,NSQX1.1,,VAR_GLOBAL,GLOBAL,,Too many jog connected
+gGuard10UnlockReady,POE\Main\Doors.GB,13,OUT,138,0,Write,,BOOL,NSQX5.6,,VAR_GLOBAL,GLOBAL,,Guard 10 - unlock ready
+gGuard11UnlockReady,POE\Main\Doors.GB,13,OUT,139,0,Write,,BOOL,NSQX5.7,,VAR_GLOBAL,GLOBAL,,Guard 11 - unlock ready
+gGuard1UnlockReady,POE\Main\Doors.GB,1,OUT,44,0,Write,,BOOL,NSQX1.3,,VAR_GLOBAL,GLOBAL,,Guard 1 - unlock ready
+gGuard2UnlockReady,POE\Main\Doors.GB,1,OUT,45,0,Write,,BOOL,NSQX1.4,,VAR_GLOBAL,GLOBAL,,Guard 2 - unlock ready
+gGuard3UnlockReady,POE\Main\Doors.GB,4,OUT,46,0,Write,,BOOL,NSQX1.5,,VAR_GLOBAL,GLOBAL,,Guard 3 - unlock ready
+gGuard5UnlockReady,POE\Main\Doors.GB,4,OUT,454,0,Write,,BOOL,NSQX1.7,,VAR_GLOBAL,GLOBAL,,Guard 5 - unlock ready
+gGuard6UnlockReady,POE\Main\Doors.GB,7,OUT,480,0,Write,,BOOL,NSQX2.0,,VAR_GLOBAL,GLOBAL,,Guard 6 - unlock ready
+gGuard7UnlockReady,POE\Main\Doors.GB,10,OUT,47,0,Write,,BOOL,NSQX2.1,,VAR_GLOBAL,GLOBAL,,Guard 7 - unlock ready
+gGuard9UnlockReady,POE\Main\Doors.GB,13,OUT,137,0,Write,,BOOL,NSQX5.5,,VAR_GLOBAL,GLOBAL,,Guard 9 - unlock ready
+gHotmeltSafeCommOk,POE\Main\ExchangeOut.GB,13,OUT,425,22,Write,,BOOL,NSQX5.0,,VAR_GLOBAL,GLOBAL,,Safety communication with hotmelt reinforcement is ok
+gJogCmd,POE\Main\ExchangeOut.GB,11,OUT,54,34,Write,,BOOL,NSQX1.0,,VAR_GLOBAL,GLOBAL,,Jog command
+gJogDoorClosed,POE\Main\Doors.GB,16,IN,392,15,Read,,BOOL,NSIX1.4,,VAR_GLOBAL,GLOBAL,,Jog command only with doors closed
+gMotionIsEnabled,POE\Main\ExchangeOut.GB,9,OUT,51,24,Write,,BOOL,NSQX0.4,,VAR_GLOBAL,GLOBAL,,Motion is enabled
+gMotionIsSafe,POE\Main\ExchangeOut.GB,9,OUT,46,27,Write,,BOOL,NSQX0.3,,VAR_GLOBAL,GLOBAL,,Motion is in a safe condition
+gPeninsulaGuardsOk,POE\Main\ExchangeOut.GB,15,OUT,450,37,Write,,BOOL,NSQX4.5,,VAR_GLOBAL,GLOBAL,,All guards are closed - peninsula
+gPeninsulaSafeCommOk,POE\Main\ExchangeOut.GB,15,OUT,443,13,Write,,BOOL,NSQX4.6,,VAR_GLOBAL,GLOBAL,,Safety communication with peninsula is ok
+gResetSafety,POE\Main\Code.GB,11,IN,353,7,Read,,BOOL,NSIX0.0,,VAR_GLOBAL,GLOBAL,,
+gSafeAir,POE\Main\ExchangeOut.GB,9,OUT,36,34,Write,,BOOL,NSQX0.1,,VAR_GLOBAL,GLOBAL,,Air valve close command
+gSafetyRunning,POE\Main\ExchangeOut.GB,9,OUT,33,39,Write,,BOOL,NSQX0.0,,VAR_GLOBAL,GLOBAL,,Safety is running
+HanHm_01,POE\Main\NetworkOut.GB,1,OUT,3,45,Write,,SAFEBOOL,SQX68.0,,VAR_GLOBAL,GLOBAL,,Handling to hotmelt reinforcement - 01
+HanHm_02,POE\Main\NetworkOut.GB,1,OUT,6,45,Write,,SAFEBOOL,SQX68.1,,VAR_GLOBAL,GLOBAL,,Handling to hotmelt reinforcement - 02
+HanHm_03,C\PLC\R\CPU\global_variables.vbb,0,,231,0,,,SAFEBOOL,SQX68.2,,VAR_GLOBAL,NOT USED,,Handling to hotmelt reinforcement - 03
+HanHm_04,C\PLC\R\CPU\global_variables.vbb,0,,232,0,,,SAFEBOOL,SQX68.3,,VAR_GLOBAL,NOT USED,,Handling to hotmelt reinforcement - 04
+HanHm_05,C\PLC\R\CPU\global_variables.vbb,0,,233,0,,,SAFEBOOL,SQX68.4,,VAR_GLOBAL,NOT USED,,Handling to hotmelt reinforcement - 05
+HanHm_06,C\PLC\R\CPU\global_variables.vbb,0,,234,0,,,SAFEBOOL,SQX68.5,,VAR_GLOBAL,NOT USED,,Handling to hotmelt reinforcement - 06
+HanHm_07,C\PLC\R\CPU\global_variables.vbb,0,,235,0,,,SAFEBOOL,SQX68.6,,VAR_GLOBAL,NOT USED,,Handling to hotmelt reinforcement - 07
+HanHm_08,C\PLC\R\CPU\global_variables.vbb,0,,236,0,,,SAFEBOOL,SQX68.7,,VAR_GLOBAL,NOT USED,,Handling to hotmelt reinforcement - 08
+HanPen_01,POE\Main\NetworkOut.GB,1,OUT,16,44,Write,,SAFEBOOL,SQX76.0,,VAR_GLOBAL,GLOBAL,,Handling to penisola - 01
+HanPen_02,POE\Main\NetworkOut.GB,1,OUT,19,44,Write,,SAFEBOOL,SQX76.1,,VAR_GLOBAL,GLOBAL,,Handling to penisola - 02
+HanPen_03,POE\Main\NetworkOut.GB,1,OUT,21,44,Write,,SAFEBOOL,SQX76.2,,VAR_GLOBAL,GLOBAL,,Handling to penisola - 03
+HanPen_04,POE\Main\NetworkOut.GB,1,OUT,23,44,Write,,SAFEBOOL,SQX76.3,,VAR_GLOBAL,GLOBAL,,Handling to penisola - 04
+HanPen_05,POE\Main\NetworkOut.GB,1,OUT,25,44,Write,,SAFEBOOL,SQX76.4,,VAR_GLOBAL,GLOBAL,,Handling to penisola - 05
+HanPen_06,POE\Main\NetworkOut.GB,1,OUT,27,44,Write,,SAFEBOOL,SQX76.5,,VAR_GLOBAL,GLOBAL,,Handling to penisola - 06
+HanPen_07,POE\Main\NetworkOut.GB,1,OUT,29,44,Write,,SAFEBOOL,SQX76.6,,VAR_GLOBAL,GLOBAL,,Handling to penisola - 07
+HanPen_08,POE\Main\NetworkOut.GB,1,OUT,31,44,Write,,SAFEBOOL,SQX76.7,,VAR_GLOBAL,GLOBAL,,Handling to penisola - 08
+OPT_Bay1,POE\Main\Code.GB,3,IN,197,31,Read,,SAFEBOOL,SIX0.1,,VAR_GLOBAL,GLOBAL,,Option - bay 1 present
+OPT_Bay1,POE\Main\Code.GB,3,IN,200,31,Read,,SAFEBOOL,SIX0.1,,VAR_GLOBAL,GLOBAL,,Option - bay 1 present
+OPT_Bay1,POE\Main\Doors.GB,25,IN,341,18,Read,,SAFEBOOL,SIX0.1,,VAR_GLOBAL,GLOBAL,,Option - bay 1 present
+OPT_Bay1,POE\Main\Emergency.GB,1,IN,173,18,Read,,SAFEBOOL,SIX0.1,,VAR_GLOBAL,GLOBAL,,Option - bay 1 present
+OPT_Bay1,POE\Main\Emergency.GB,1,IN,168,18,Read,,SAFEBOOL,SIX0.1,,VAR_GLOBAL,GLOBAL,,Option - bay 1 present
+OPT_Bay1,POE\Main\Emergency.GB,5,IN,242,36,Read,,SAFEBOOL,SIX0.1,,VAR_GLOBAL,GLOBAL,,Option - bay 1 present
+OPT_Bay1,POE\Main\Emergency.GB,5,IN,239,36,Read,,SAFEBOOL,SIX0.1,,VAR_GLOBAL,GLOBAL,,Option - bay 1 present
+OPT_Bay1,POE\Main\Emergency.GB,7,IN,268,36,Read,,SAFEBOOL,SIX0.1,,VAR_GLOBAL,GLOBAL,,Option - bay 1 present
+OPT_Bay1,POE\Main\Emergency.GB,7,IN,245,36,Read,,SAFEBOOL,SIX0.1,,VAR_GLOBAL,GLOBAL,,Option - bay 1 present
+OPT_Bay2,POE\Main\Code.GB,5,IN,211,31,Read,,SAFEBOOL,SIX0.2,,VAR_GLOBAL,GLOBAL,,Option - bay 2 present
+OPT_Bay2,POE\Main\Code.GB,5,IN,212,31,Read,,SAFEBOOL,SIX0.2,,VAR_GLOBAL,GLOBAL,,Option - bay 2 present
+OPT_Bay2,POE\Main\Doors.GB,25,IN,356,18,Read,,SAFEBOOL,SIX0.2,,VAR_GLOBAL,GLOBAL,,Option - bay 2 present
+OPT_Bay2,POE\Main\Emergency.GB,1,IN,176,18,Read,,SAFEBOOL,SIX0.2,,VAR_GLOBAL,GLOBAL,,Option - bay 2 present
+OPT_Bay2,POE\Main\Emergency.GB,1,IN,169,18,Read,,SAFEBOOL,SIX0.2,,VAR_GLOBAL,GLOBAL,,Option - bay 2 present
+OPT_Bay2,POE\Main\Emergency.GB,5,IN,262,62,Read,,SAFEBOOL,SIX0.2,,VAR_GLOBAL,GLOBAL,,Option - bay 2 present
+OPT_Bay2,POE\Main\Emergency.GB,5,IN,92,62,Read,,SAFEBOOL,SIX0.2,,VAR_GLOBAL,GLOBAL,,Option - bay 2 present
+OPT_Bay2,POE\Main\Emergency.GB,7,IN,271,62,Read,,SAFEBOOL,SIX0.2,,VAR_GLOBAL,GLOBAL,,Option - bay 2 present
+OPT_Bay2,POE\Main\Emergency.GB,7,IN,265,62,Read,,SAFEBOOL,SIX0.2,,VAR_GLOBAL,GLOBAL,,Option - bay 2 present
+OPT_Bay3,POE\Main\Code.GB,5,IN,220,31,Read,,SAFEBOOL,SIX0.3,,VAR_GLOBAL,GLOBAL,,Option - bay 3 present
+OPT_Bay3,POE\Main\Code.GB,5,IN,221,31,Read,,SAFEBOOL,SIX0.3,,VAR_GLOBAL,GLOBAL,,Option - bay 3 present
+OPT_Bay3,POE\Main\Doors.GB,28,IN,368,18,Read,,SAFEBOOL,SIX0.3,,VAR_GLOBAL,GLOBAL,,Option - bay 3 present
+OPT_Bay3,POE\Main\Emergency.GB,1,IN,181,18,Read,,SAFEBOOL,SIX0.3,,VAR_GLOBAL,GLOBAL,,Option - bay 3 present
+OPT_Bay3,POE\Main\Emergency.GB,1,IN,170,18,Read,,SAFEBOOL,SIX0.3,,VAR_GLOBAL,GLOBAL,,Option - bay 3 present
+OPT_Bay3,POE\Main\Emergency.GB,5,IN,96,87,Read,,SAFEBOOL,SIX0.3,,VAR_GLOBAL,GLOBAL,,Option - bay 3 present
+OPT_Bay3,POE\Main\Emergency.GB,5,IN,93,87,Read,,SAFEBOOL,SIX0.3,,VAR_GLOBAL,GLOBAL,,Option - bay 3 present
+OPT_Bay3,POE\Main\Emergency.GB,7,IN,248,87,Read,,SAFEBOOL,SIX0.3,,VAR_GLOBAL,GLOBAL,,Option - bay 3 present
+OPT_Bay3,POE\Main\Emergency.GB,7,IN,274,87,Read,,SAFEBOOL,SIX0.3,,VAR_GLOBAL,GLOBAL,,Option - bay 3 present
+OPT_Bay4,POE\Main\Code.GB,5,IN,260,28,Read,,SAFEBOOL,SIX0.4,,VAR_GLOBAL,GLOBAL,,Option - bay 4 present
+OPT_Bay4,POE\Main\Code.GB,5,IN,235,28,Read,,SAFEBOOL,SIX0.4,,VAR_GLOBAL,GLOBAL,,Option - bay 4 present
+OPT_Bay4,POE\Main\Code.GB,5,IN,236,28,Read,,SAFEBOOL,SIX0.4,,VAR_GLOBAL,GLOBAL,,Option - bay 4 present
+OPT_Bay4,POE\Main\Code.GB,5,IN,261,28,Read,,SAFEBOOL,SIX0.4,,VAR_GLOBAL,GLOBAL,,Option - bay 4 present
+OPT_Bay4,POE\Main\Emergency.GB,1,IN,180,18,Read,,SAFEBOOL,SIX0.4,,VAR_GLOBAL,GLOBAL,,Option - bay 4 present
+OPT_Bay4,POE\Main\Emergency.GB,1,IN,171,18,Read,,SAFEBOOL,SIX0.4,,VAR_GLOBAL,GLOBAL,,Option - bay 4 present
+OPT_Bay4,POE\Main\Emergency.GB,6,IN,94,12,Read,,SAFEBOOL,SIX0.4,,VAR_GLOBAL,GLOBAL,,Option - bay 4 present
+OPT_Bay4,POE\Main\Emergency.GB,6,IN,99,12,Read,,SAFEBOOL,SIX0.4,,VAR_GLOBAL,GLOBAL,,Option - bay 4 present
+OPT_Bay4,POE\Main\Emergency.GB,6,IN,97,12,Read,,SAFEBOOL,SIX0.4,,VAR_GLOBAL,GLOBAL,,Option - bay 4 present
+OPT_Bay4,POE\Main\Emergency.GB,8,IN,277,12,Read,,SAFEBOOL,SIX0.4,,VAR_GLOBAL,GLOBAL,,Option - bay 4 present
+OPT_Bay5,POE\Main\Code.GB,5,IN,239,28,Read,,SAFEBOOL,SIX0.5,,VAR_GLOBAL,GLOBAL,,Option - bay 5 present
+OPT_Bay5,POE\Main\Code.GB,5,IN,240,28,Read,,SAFEBOOL,SIX0.5,,VAR_GLOBAL,GLOBAL,,Option - bay 5 present
+OPT_Bay5,POE\Main\Emergency.GB,1,IN,182,18,Read,,SAFEBOOL,SIX0.5,,VAR_GLOBAL,GLOBAL,,Option - bay 5 present
+OPT_Bay5,POE\Main\Emergency.GB,3,IN,172,18,Read,,SAFEBOOL,SIX0.5,,VAR_GLOBAL,GLOBAL,,Option - bay 5 present
+OPT_Bay5,POE\Main\Emergency.GB,6,IN,100,37,Read,,SAFEBOOL,SIX0.5,,VAR_GLOBAL,GLOBAL,,Option - bay 5 present
+OPT_Bay5,POE\Main\Emergency.GB,6,IN,95,37,Read,,SAFEBOOL,SIX0.5,,VAR_GLOBAL,GLOBAL,,Option - bay 5 present
+OPT_Bay5,POE\Main\Emergency.GB,6,IN,98,37,Read,,SAFEBOOL,SIX0.5,,VAR_GLOBAL,GLOBAL,,Option - bay 5 present
+OPT_Bay5,POE\Main\Emergency.GB,8,IN,101,37,Read,,SAFEBOOL,SIX0.5,,VAR_GLOBAL,GLOBAL,,Option - bay 5 present
+OPT_Belt,POE\Main\Code.GB,1,IN,100,20,Read,,SAFEBOOL,SIX2.1,,VAR_GLOBAL,GLOBAL,,Option - belt present
+OPT_Belt,POE\Main\Motion.GB,1,IN,445,15,Read,,SAFEBOOL,SIX2.1,,VAR_GLOBAL,GLOBAL,,Option - belt present
+OPT_Belt,POE\Main\Motion.GB,7,IN,3,53,Read,,SAFEBOOL,SIX2.1,,VAR_GLOBAL,GLOBAL,,Option - belt present
+OPT_Belt,POE\Main\Motion.GB,22,IN,521,38,Read,,SAFEBOOL,SIX2.1,,VAR_GLOBAL,GLOBAL,,Option - belt present
+OPT_Belt,POE\Main\Motion.GB,25,IN,522,38,Read,,SAFEBOOL,SIX2.1,,VAR_GLOBAL,GLOBAL,,Option - belt present
+OPT_Belt,POE\Main\Motion.GB,25,IN,651,38,Read,,SAFEBOOL,SIX2.1,,VAR_GLOBAL,GLOBAL,,Option - belt present
+OPT_Cat3PLd,POE\Main\Line.GB,1,IN,203,96,Read,,SAFEBOOL,SIX0.7,,VAR_GLOBAL,GLOBAL,,Option - Category 3 - PLd
+OPT_Cat3PLd,POE\Main\Line.GB,4,IN,204,0,Read,,SAFEBOOL,SIX0.7,,VAR_GLOBAL,GLOBAL,,Option - Category 3 - PLd
+OPT_Flex1,POE\Main\Code.GB,9,IN,166,23,Read,,SAFEBOOL,SIX3.3,,VAR_GLOBAL,GLOBAL,,Option - bay 1 flexible
+OPT_Flex1,POE\Main\Code.GB,9,IN,162,23,Read,,SAFEBOOL,SIX3.3,,VAR_GLOBAL,GLOBAL,,Option - bay 1 flexible
+OPT_Flex1,POE\Main\Doors.GB,25,IN,354,18,Read,,SAFEBOOL,SIX3.3,,VAR_GLOBAL,GLOBAL,,Option - bay 1 flexible
+OPT_Flex2,POE\Main\Code.GB,9,IN,363,23,Read,,SAFEBOOL,SIX3.4,,VAR_GLOBAL,GLOBAL,,Option - bay 2 flexible
+OPT_Flex2,POE\Main\Code.GB,9,IN,163,44,Read,,SAFEBOOL,SIX3.4,,VAR_GLOBAL,GLOBAL,,Option - bay 2 flexible
+OPT_Flex2,POE\Main\Doors.GB,25,IN,359,18,Read,,SAFEBOOL,SIX3.4,,VAR_GLOBAL,GLOBAL,,Option - bay 2 flexible
+OPT_Flex3,POE\Main\Code.GB,9,IN,165,23,Read,,SAFEBOOL,SIX3.5,,VAR_GLOBAL,GLOBAL,,Option - bay 3 flexible
+OPT_Flex3,POE\Main\Code.GB,9,IN,164,23,Read,,SAFEBOOL,SIX3.5,,VAR_GLOBAL,GLOBAL,,Option - bay 3 flexible
+OPT_Flex3,POE\Main\Doors.GB,25,IN,371,18,Read,,SAFEBOOL,SIX3.5,,VAR_GLOBAL,GLOBAL,,Option - bay 3 flexible
+OPT_Flex4,C\PLC\R\CPU\global_variables.vbb,0,,306,0,,,SAFEBOOL,SIX3.6,,VAR_GLOBAL,NOT USED,,Option - bay 4 flexible
+OPT_Flex5,C\PLC\R\CPU\global_variables.vbb,0,,307,0,,,SAFEBOOL,SIX3.7,,VAR_GLOBAL,NOT USED,,Option - bay 5 flexible
+OPT_IBB,POE\Main\Code.GB,7,IN,340,28,Read,,SAFEBOOL,SIX0.6,,VAR_GLOBAL,GLOBAL,,Option - IBB
+OPT_IBB,POE\Main\Code.GB,7,IN,341,28,Read,,SAFEBOOL,SIX0.6,,VAR_GLOBAL,GLOBAL,,Option - IBB
+OPT_IBB,POE\Main\Doors.GB,28,IN,433,18,Read,,SAFEBOOL,SIX0.6,,VAR_GLOBAL,GLOBAL,,Option - IBB
+OPT_IBB,POE\Main\Doors.GB,28,IN,379,18,Read,,SAFEBOOL,SIX0.6,,VAR_GLOBAL,GLOBAL,,Option - IBB
+OPT_IBB,POE\Main\Doors.GB,28,IN,377,18,Read,,SAFEBOOL,SIX0.6,,VAR_GLOBAL,GLOBAL,,Option - IBB
+OPT_IBB,POE\Main\Doors.GB,28,IN,372,18,Read,,SAFEBOOL,SIX0.6,,VAR_GLOBAL,GLOBAL,,Option - IBB
+OPT_OP4_5,POE\Main\Code.GB,7,IN,302,28,Read,,SAFEBOOL,SIX1.1,,VAR_GLOBAL,GLOBAL,,Option - OP 4 -5 present
+OPT_OP4_5,POE\Main\Code.GB,7,IN,298,28,Read,,SAFEBOOL,SIX1.1,,VAR_GLOBAL,GLOBAL,,Option - OP 4 -5 present
+OPT_OP4_5,POE\Main\Code.GB,7,IN,306,28,Read,,SAFEBOOL,SIX1.1,,VAR_GLOBAL,GLOBAL,,Option - OP 4 -5 present
+OPT_OP4_5,POE\Main\Code.GB,7,IN,303,28,Read,,SAFEBOOL,SIX1.1,,VAR_GLOBAL,GLOBAL,,Option - OP 4 -5 present
+OPT_OP4_5,POE\Main\Code.GB,7,IN,299,28,Read,,SAFEBOOL,SIX1.1,,VAR_GLOBAL,GLOBAL,,Option - OP 4 -5 present
+OPT_OP4_5,POE\Main\Code.GB,7,IN,307,28,Read,,SAFEBOOL,SIX1.1,,VAR_GLOBAL,GLOBAL,,Option - OP 4 -5 present
+OPT_OP4_5,POE\Main\Doors.GB,19,IN,537,20,Read,,SAFEBOOL,SIX1.1,,VAR_GLOBAL,GLOBAL,,Option - OP 4 -5 present
+OPT_OP4_5,POE\Main\Doors.GB,22,IN,540,20,Read,,SAFEBOOL,SIX1.1,,VAR_GLOBAL,GLOBAL,,Option - OP 4 -5 present
+OPT_OP4_5,POE\Main\Emergency.GB,1,IN,235,88,Read,,SAFEBOOL,SIX1.1,,VAR_GLOBAL,GLOBAL,,Option - OP 4 -5 present
+OPT_Peninsula,POE\Main\Doors.GB,28,IN,580,18,Read,,SAFEBOOL,SIX1.0,,VAR_GLOBAL,GLOBAL,,Option - PSL peninsula present
+OPT_Peninsula,POE\Main\Emergency.GB,3,IN,207,15,Read,,SAFEBOOL,SIX1.0,,VAR_GLOBAL,GLOBAL,,Option - PSL peninsula present
+OPT_Peninsula,POE\Main\ExchangeOut.GB,15,IN,446,20,Read,,SAFEBOOL,SIX1.0,,VAR_GLOBAL,GLOBAL,,Option - PSL peninsula present
+OPT_Star2In,POE\Main\Code.GB,1,IN,103,20,Read,,SAFEBOOL,SIX1.7,,VAR_GLOBAL,GLOBAL,,Option - star 2 in present
+OPT_Star2In,POE\Main\Motion.GB,1,IN,443,11,Read,,SAFEBOOL,SIX1.7,,VAR_GLOBAL,GLOBAL,,Option - star 2 in present
+OPT_Star2In,POE\Main\Motion.GB,16,IN,22,50,Read,,SAFEBOOL,SIX1.7,,VAR_GLOBAL,GLOBAL,,Option - star 2 in present
+OPT_Star2In,POE\Main\Motion.GB,23,IN,515,53,Read,,SAFEBOOL,SIX1.7,,VAR_GLOBAL,GLOBAL,,Option - star 2 in present
+OPT_Star2In,POE\Main\Motion.GB,26,IN,518,53,Read,,SAFEBOOL,SIX1.7,,VAR_GLOBAL,GLOBAL,,Option - star 2 in present
+OPT_Star2In,POE\Main\Motion.GB,26,IN,649,53,Read,,SAFEBOOL,SIX1.7,,VAR_GLOBAL,GLOBAL,,Option - star 2 in present
+OPT_Star2Out,POE\Main\Code.GB,1,IN,107,20,Read,,SAFEBOOL,SIX2.0,,VAR_GLOBAL,GLOBAL,,Option - star 2 out present
+OPT_Star2Out,POE\Main\Motion.GB,1,IN,444,10,Read,,SAFEBOOL,SIX2.0,,VAR_GLOBAL,GLOBAL,,Option - star 2 out present
+OPT_Star2Out,POE\Main\Motion.GB,19,IN,236,47,Read,,SAFEBOOL,SIX2.0,,VAR_GLOBAL,GLOBAL,,Option - star 2 out present
+OPT_Star2Out,POE\Main\Motion.GB,23,IN,516,95,Read,,SAFEBOOL,SIX2.0,,VAR_GLOBAL,GLOBAL,,Option - star 2 out present
+OPT_Star2Out,POE\Main\Motion.GB,26,IN,519,95,Read,,SAFEBOOL,SIX2.0,,VAR_GLOBAL,GLOBAL,,Option - star 2 out present
+OPT_Star2Out,POE\Main\Motion.GB,26,IN,650,95,Read,,SAFEBOOL,SIX2.0,,VAR_GLOBAL,GLOBAL,,Option - star 2 out present
+OPT_TwoHandJog,POE\Main\Jog.GB,7,IN,371,45,Read,,SAFEBOOL,SIX0.0,,VAR_GLOBAL,GLOBAL,,Option - Two hand jog
+OPT_TwoHandJog,POE\Main\Jog.GB,7,IN,370,45,Read,,SAFEBOOL,SIX0.0,,VAR_GLOBAL,GLOBAL,,Option - Two hand jog
+OPT_TwoHandJog,POE\Main\Jog.GB,7,IN,187,57,Read,,SAFEBOOL,SIX0.0,,VAR_GLOBAL,GLOBAL,,Option - Two hand jog
+OPT_TwoHandJog,POE\Main\Jog.GB,7,IN,355,57,Read,,SAFEBOOL,SIX0.0,,VAR_GLOBAL,GLOBAL,,Option - Two hand jog
+OPT_TwoHandJog,POE\Main\Jog.GB,8,IN,369,35,Read,,SAFEBOOL,SIX0.0,,VAR_GLOBAL,GLOBAL,,Option - Two hand jog
+OPT_TwoHandJog,POE\Main\Jog.GB,9,IN,213,45,Read,,SAFEBOOL,SIX0.0,,VAR_GLOBAL,GLOBAL,,Option - Two hand jog
+OPT_TwoHandJog,POE\Main\Jog.GB,9,IN,209,45,Read,,SAFEBOOL,SIX0.0,,VAR_GLOBAL,GLOBAL,,Option - Two hand jog
+OPT_TwoHandJog,POE\Main\Jog.GB,9,IN,208,45,Read,,SAFEBOOL,SIX0.0,,VAR_GLOBAL,GLOBAL,,Option - Two hand jog
+OPT_TwoHandJog,POE\Main\Jog.GB,9,IN,215,45,Read,,SAFEBOOL,SIX0.0,,VAR_GLOBAL,GLOBAL,,Option - Two hand jog
+OPT_TwoHandJog,POE\Main\Jog.GB,9,IN,194,57,Read,,SAFEBOOL,SIX0.0,,VAR_GLOBAL,GLOBAL,,Option - Two hand jog
+OPT_TwoHandJog,POE\Main\Jog.GB,10,IN,205,35,Read,,SAFEBOOL,SIX0.0,,VAR_GLOBAL,GLOBAL,,Option - Two hand jog
+OPT_TwoHandJog,POE\Main\Jog.GB,10,IN,207,34,Read,,SAFEBOOL,SIX0.0,,VAR_GLOBAL,GLOBAL,,Option - Two hand jog
+OPT_Worm,POE\Main\Code.GB,1,IN,268,20,Read,,SAFEBOOL,SIX1.5,,VAR_GLOBAL,GLOBAL,,Option - worm present
+OPT_Worm,POE\Main\Motion.GB,1,IN,531,14,Read,,SAFEBOOL,SIX1.5,,VAR_GLOBAL,GLOBAL,,Option - worm present
+OPT_Worm,POE\Main\Motion.GB,7,IN,351,50,Read,,SAFEBOOL,SIX1.5,,VAR_GLOBAL,GLOBAL,,Option - worm present
+OPT_Worm,POE\Main\Motion.GB,22,IN,543,62,Read,,SAFEBOOL,SIX1.5,,VAR_GLOBAL,GLOBAL,,Option - worm present
+OPT_Worm,POE\Main\Motion.GB,25,IN,548,62,Read,,SAFEBOOL,SIX1.5,,VAR_GLOBAL,GLOBAL,,Option - worm present
+OPT_Worm,POE\Main\Motion.GB,25,IN,652,62,Read,,SAFEBOOL,SIX1.5,,VAR_GLOBAL,GLOBAL,,Option - worm present
+OPT_Worm2,POE\Main\Code.GB,1,IN,113,20,Read,,SAFEBOOL,SIX1.6,,VAR_GLOBAL,GLOBAL,,Option - worm opposite present
+OPT_Worm2,POE\Main\Motion.GB,1,IN,442,12,Read,,SAFEBOOL,SIX1.6,,VAR_GLOBAL,GLOBAL,,Option - worm opposite present
+OPT_Worm2,POE\Main\Motion.GB,10,IN,360,45,Read,,SAFEBOOL,SIX1.6,,VAR_GLOBAL,GLOBAL,,Option - worm opposite present
+OPT_Worm2,POE\Main\Motion.GB,22,IN,514,85,Read,,SAFEBOOL,SIX1.6,,VAR_GLOBAL,GLOBAL,,Option - worm opposite present
+OPT_Worm2,POE\Main\Motion.GB,25,IN,517,87,Read,,SAFEBOOL,SIX1.6,,VAR_GLOBAL,GLOBAL,,Option - worm opposite present
+OPT_Worm2,POE\Main\Motion.GB,25,IN,648,85,Read,,SAFEBOOL,SIX1.6,,VAR_GLOBAL,GLOBAL,,Option - worm opposite present
+OPT_WormOut,POE\Main\Code.GB,3,IN,325,20,Read,,SAFEBOOL,SIX2.2,,VAR_GLOBAL,GLOBAL,,Option - worm out present
+OPT_WormOut,POE\Main\Motion.GB,1,IN,551,10,Read,,SAFEBOOL,SIX2.2,,VAR_GLOBAL,GLOBAL,,Option - worm out present
+OPT_WormOut,POE\Main\Motion.GB,13,IN,568,44,Read,,SAFEBOOL,SIX2.2,,VAR_GLOBAL,GLOBAL,,Option - worm out present
+OPT_WormOut,POE\Main\Motion.GB,23,IN,614,9,Read,,SAFEBOOL,SIX2.2,,VAR_GLOBAL,GLOBAL,,Option - worm out present
+OPT_WormOut,POE\Main\Motion.GB,26,IN,662,9,Read,,SAFEBOOL,SIX2.2,,VAR_GLOBAL,GLOBAL,,Option - worm out present
+OPT_WormOut,POE\Main\Motion.GB,26,IN,622,11,Read,,SAFEBOOL,SIX2.2,,VAR_GLOBAL,GLOBAL,,Option - worm out present
+PenHan_01,POE\Main\NetworkIn.GB,1,IN,8,27,Read,,SAFEBOOL,SIX284.0,,VAR_GLOBAL,GLOBAL,,Penisola to Handling  - 01
+PenHan_02,POE\Main\NetworkIn.GB,1,IN,11,27,Read,,SAFEBOOL,SIX284.1,,VAR_GLOBAL,GLOBAL,,Penisola to Handling  - 02
+PenHan_03,POE\Main\NetworkIn.GB,1,IN,13,27,Read,,SAFEBOOL,SIX284.2,,VAR_GLOBAL,GLOBAL,,Penisola to Handling  - 03
+PenHan_04,POE\Main\NetworkIn.GB,1,IN,15,27,Read,,SAFEBOOL,SIX284.3,,VAR_GLOBAL,GLOBAL,,Penisola to Handling  - 04
+PenHan_05,POE\Main\NetworkIn.GB,1,IN,17,27,Read,,SAFEBOOL,SIX284.4,,VAR_GLOBAL,GLOBAL,,Penisola to Handling  - 05
+PenHan_06,POE\Main\NetworkIn.GB,1,IN,19,27,Read,,SAFEBOOL,SIX284.5,,VAR_GLOBAL,GLOBAL,,Penisola to Handling  - 06
+PenHan_07,POE\Main\NetworkIn.GB,1,IN,21,27,Read,,SAFEBOOL,SIX284.6,,VAR_GLOBAL,GLOBAL,,Penisola to Handling  - 07
+PenHan_08,POE\Main\NetworkIn.GB,1,IN,23,27,Read,,SAFEBOOL,SIX284.7,,VAR_GLOBAL,GLOBAL,,Penisola to Handling  - 08
+roDoorsBay1Ch1,POE\Main\ExchangeOut.GB,6,OUT,13,71,Write,,BOOL,NSQX135.2,,VAR_GLOBAL,GLOBAL,,Doors release - to bay 1 - CH1
+roDoorsBay1Ch2,POE\Main\ExchangeOut.GB,6,OUT,14,72,Write,,BOOL,NSQX135.3,,VAR_GLOBAL,GLOBAL,,Doors release - to bay 1 - CH2
+roDoorsBay2Ch1,POE\Main\ExchangeOut.GB,6,OUT,22,70,Write,,BOOL,NSQX136.2,,VAR_GLOBAL,GLOBAL,,Doors release - to bay 2 - CH1
+roDoorsBay2Ch2,POE\Main\ExchangeOut.GB,6,OUT,23,71,Write,,BOOL,NSQX136.3,,VAR_GLOBAL,GLOBAL,,Doors release - to bay 2 - CH2
+roDoorsBay3Ch1,POE\Main\ExchangeOut.GB,6,OUT,135,71,Write,,BOOL,NSQX137.2,,VAR_GLOBAL,GLOBAL,,Doors release - to bay 3 - CH1
+roDoorsBay3Ch2,POE\Main\ExchangeOut.GB,6,OUT,136,70,Write,,BOOL,NSQX137.3,,VAR_GLOBAL,GLOBAL,,Doors release - to bay 3 - CH2
+roDoorsBay4Ch1,POE\Main\ExchangeOut.GB,6,OUT,134,72,Write,,BOOL,NSQX138.2,,VAR_GLOBAL,GLOBAL,,Doors release - to bay 4 - CH1
+roDoorsBay4Ch2,POE\Main\ExchangeOut.GB,6,OUT,133,71,Write,,BOOL,NSQX138.3,,VAR_GLOBAL,GLOBAL,,Doors release - to bay 4 - CH2
+roDoorsBay5Ch1,POE\Main\ExchangeOut.GB,6,OUT,178,72,Write,,BOOL,NSQX139.2,,VAR_GLOBAL,GLOBAL,,Doors release - to bay 5 - CH1
+roDoorsBay5Ch2,POE\Main\ExchangeOut.GB,6,OUT,179,73,Write,,BOOL,NSQX139.3,,VAR_GLOBAL,GLOBAL,,Doors release - to bay 5 - CH2
+roEmgyBay1Ch1,POE\Main\ExchangeOut.GB,2,OUT,227,69,Write,,BOOL,NSQX135.0,,VAR_GLOBAL,GLOBAL,,Emergency release - to bay 1 - CH1
+roEmgyBay1Ch2,POE\Main\ExchangeOut.GB,2,OUT,228,69,Write,,BOOL,NSQX135.1,,VAR_GLOBAL,GLOBAL,,Emergency release - to bay 1 - CH2
+roEmgyBay2Ch1,POE\Main\ExchangeOut.GB,2,OUT,234,69,Write,,BOOL,NSQX136.0,,VAR_GLOBAL,GLOBAL,,Emergency release - to bay 2 - CH1
+roEmgyBay2Ch2,POE\Main\ExchangeOut.GB,2,OUT,235,69,Write,,BOOL,NSQX136.1,,VAR_GLOBAL,GLOBAL,,Emergency release - to bay 2 - CH2
+roEmgyBay3Ch1,POE\Main\ExchangeOut.GB,2,OUT,241,69,Write,,BOOL,NSQX137.0,,VAR_GLOBAL,GLOBAL,,Emergency release - to bay 3 - CH1
+roEmgyBay3Ch2,POE\Main\ExchangeOut.GB,2,OUT,242,69,Write,,BOOL,NSQX137.1,,VAR_GLOBAL,GLOBAL,,Emergency release - to bay 3 - CH2
+roEmgyBay4Ch1,POE\Main\ExchangeOut.GB,4,OUT,105,72,Write,,BOOL,NSQX138.0,,VAR_GLOBAL,GLOBAL,,Emergency release - to bay 4 - CH1
+roEmgyBay4Ch2,POE\Main\ExchangeOut.GB,4,OUT,106,72,Write,,BOOL,NSQX138.1,,VAR_GLOBAL,GLOBAL,,Emergency release - to bay 4 - CH2
+roEmgyBay5Ch1,POE\Main\ExchangeOut.GB,4,OUT,163,72,Write,,BOOL,NSQX139.0,,VAR_GLOBAL,GLOBAL,,Emergency release - to bay 5 - CH1
+roEmgyBay5Ch2,POE\Main\ExchangeOut.GB,4,OUT,164,72,Write,,BOOL,NSQX139.1,,VAR_GLOBAL,GLOBAL,,Emergency release - to bay 5 - CH2
+roEnableAirCh1,POE\Main\Line.GB,3,OUT,175,0,Write,,BOOL,NSQX134.5,,VAR_GLOBAL,GLOBAL,,Main air valve - release - CH1
+roEnableAirCh2,POE\Main\Line.GB,3,OUT,191,0,Write,,BOOL,NSQX134.4,,VAR_GLOBAL,GLOBAL,,Main air valve - release - CH2
+roEnableCoderCh1,POE\Main\Line.GB,9,OUT,113,0,Write,,BOOL,NSQX132.4,,VAR_GLOBAL,GLOBAL,,Enable coder release - CH1
+roEnableCoderCh2,POE\Main\Line.GB,9,OUT,268,0,Write,,BOOL,NSQX132.5,,VAR_GLOBAL,GLOBAL,,Enable coder release - CH2
+roEnableConvIn,POE\Main\Line.GB,7,OUT,45,0,Write,,BOOL,NSQX132.0,,VAR_GLOBAL,GLOBAL,,Infeed conveyor - release enable
+roEnableConvOut,POE\Main\Line.GB,7,OUT,67,0,Write,,BOOL,NSQX132.3,,VAR_GLOBAL,GLOBAL,,Outfeed conveyor - release enable
+roEnableIBBCh1,POE\Main\Line.GB,11,OUT,236,0,Write,,BOOL,NSQX152.0,,VAR_GLOBAL,GLOBAL,,Enable IBB linear motors release - CH1
+roEnableIBBCh2,POE\Main\Line.GB,11,OUT,256,0,Write,,BOOL,NSQX152.1,,VAR_GLOBAL,GLOBAL,,Enable IBB linear motors release - CH2
+roEnablePlatesCh1,POE\Main\Line.GB,5,OUT,29,0,Write,,BOOL,NSQX134.1,,VAR_GLOBAL,GLOBAL,,Enable plates release - CH1
+roGuardUnlock1,POE\Main\Doors.GB,1,OUT,34,0,Write,,BOOL,NSQX133.0,,VAR_GLOBAL,GLOBAL,,Guard 1 - Release unlock
+roGuardUnlock10,POE\Main\Doors.GB,13,OUT,122,0,Write,,BOOL,NSQX133.5,,VAR_GLOBAL,GLOBAL,,Guard 10 - Release unlock
+roGuardUnlock11,POE\Main\Doors.GB,13,OUT,114,0,Write,,BOOL,NSQX134.0,,VAR_GLOBAL,GLOBAL,,Guard 11 - Release unlock
+roGuardUnlock2,POE\Main\Doors.GB,1,OUT,26,0,Write,,BOOL,NSQX133.1,,VAR_GLOBAL,GLOBAL,,Guard 2 - Release unlock
+roGuardUnlock3,POE\Main\Doors.GB,4,OUT,14,0,Write,,BOOL,NSQX133.2,,VAR_GLOBAL,GLOBAL,,Guard 3 - Release unlock
+roGuardUnlock5,C\PLC\R\CPU\global_variables.vbb,0,,95,0,,,BOOL,,,VAR_GLOBAL,NOT USED,,Guard 5 - Release unlock
+roGuardUnlock5_6,POE\Main\Doors.GB,8,OUT,554,58,Write,,BOOL,NSQX151.0,,VAR_GLOBAL,GLOBAL,,Guard 5, 6 - Release unlock
+roGuardUnlock6,C\PLC\R\CPU\global_variables.vbb,0,,98,0,,,BOOL,,,VAR_GLOBAL,NOT USED,,Guard 6 - Release unlock
+roGuardUnlock7,POE\Main\Doors.GB,10,OUT,3,0,Write,,BOOL,NSQX133.3,,VAR_GLOBAL,GLOBAL,,Guard 7 - Release unlock
+roGuardUnlock9,POE\Main\Doors.GB,10,OUT,130,0,Write,,BOOL,NSQX133.4,,VAR_GLOBAL,GLOBAL,,Guard 9 - Release unlock
+roHeadLiftBack,POE\Main\Line.GB,1,OUT,12,0,Write,,BOOL,NSQX132.2,,VAR_GLOBAL,GLOBAL,,Head lift - backwardrelease
+roHeadLiftFwd,POE\Main\Line.GB,1,OUT,11,0,Write,,BOOL,NSQX132.1,,VAR_GLOBAL,GLOBAL,,Head lift - forward release
+roUnlockReadyBay1Ch1,POE\Main\ExchangeOut.GB,8,OUT,372,41,Write,,BOOL,NSQX135.4,,VAR_GLOBAL,GLOBAL,,Unlock ready release - to bay 1 - CH1
+roUnlockReadyBay1Ch2,POE\Main\ExchangeOut.GB,8,OUT,373,42,Write,,BOOL,NSQX135.5,,VAR_GLOBAL,GLOBAL,,Unlock ready release - to bay 1 - CH2
+roUnlockReadyBay2Ch1,POE\Main\ExchangeOut.GB,8,OUT,380,41,Write,,BOOL,NSQX136.4,,VAR_GLOBAL,GLOBAL,,Unlock ready release - to bay 2 - CH1
+roUnlockReadyBay2Ch2,POE\Main\ExchangeOut.GB,8,OUT,381,42,Write,,BOOL,NSQX136.5,,VAR_GLOBAL,GLOBAL,,Unlock ready release - to bay 2 - CH2
+roUnlockReadyBay3Ch1,POE\Main\ExchangeOut.GB,8,OUT,382,43,Write,,BOOL,NSQX137.4,,VAR_GLOBAL,GLOBAL,,Unlock ready release - to bay 3 - CH1
+roUnlockReadyBay3Ch2,POE\Main\ExchangeOut.GB,8,OUT,391,41,Write,,BOOL,NSQX137.5,,VAR_GLOBAL,GLOBAL,,Unlock ready release - to bay 3 - CH2
+roUnlockReadyBay4Ch1,POE\Main\ExchangeOut.GB,8,OUT,392,41,Write,,BOOL,NSQX138.4,,VAR_GLOBAL,GLOBAL,,Unlock ready release - to bay 4 - CH1
+roUnlockReadyBay4Ch2,POE\Main\ExchangeOut.GB,8,OUT,393,42,Write,,BOOL,NSQX138.5,,VAR_GLOBAL,GLOBAL,,Unlock ready release - to bay 4 - CH2
+roUnlockReadyBay5Ch1,POE\Main\ExchangeOut.GB,8,OUT,394,42,Write,,BOOL,NSQX139.4,,VAR_GLOBAL,GLOBAL,,Unlock ready release - to bay 5 - CH1
+roUnlockReadyBay5Ch2,POE\Main\ExchangeOut.GB,8,OUT,395,44,Write,,BOOL,NSQX139.5,,VAR_GLOBAL,GLOBAL,,Unlock ready release - to bay 5 - CH2
+SafeModuleOk_0350U2-M1,POE\Main\Code.GB,1,IN,98,51,Read,,SAFEBOOL,SIX20.3,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0350U2_1-M1,POE\Main\Code.GB,1,IN,91,20,Read,,SAFEBOOL,SIX18.5,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0350U3-M1,POE\Main\Code.GB,1,IN,141,51,Read,,SAFEBOOL,SIX19.1,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0350U3-M2,POE\Main\Code.GB,1,IN,142,51,Read,,SAFEBOOL,SIX20.2,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0350U3_1-M1,POE\Main\Code.GB,1,IN,93,20,Read,,SAFEBOOL,SIX20.5,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0350U3_1-M2,POE\Main\Code.GB,1,IN,95,20,Read,,SAFEBOOL,SIX19.3,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0350U4-M1,POE\Main\Code.GB,1,IN,266,20,Read,,SAFEBOOL,SIX19.4,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0350U4-M2,POE\Main\Code.GB,1,IN,110,20,Read,,SAFEBOOL,SIX19.5,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0350U5_2-M1,POE\Main\Code.GB,3,IN,324,20,Read,,SAFEBOOL,SIX20.6,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0410A3,POE\Main\Code.GB,7,IN,305,49,Read,,SAFEBOOL,SIX19.2,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0410A3,POE\Main\Code.GB,7,IN,308,49,Read,,SAFEBOOL,SIX19.2,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0410A3_1,POE\Main\Code.GB,7,IN,297,49,Read,,SAFEBOOL,SIX19.6,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0410A3_1,POE\Main\Code.GB,7,IN,300,49,Read,,SAFEBOOL,SIX19.6,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0410A3_2,POE\Main\Code.GB,7,IN,301,49,Read,,SAFEBOOL,SIX20.4,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0410A3_2,POE\Main\Code.GB,7,IN,304,49,Read,,SAFEBOOL,SIX20.4,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0410A3_2,POE\Main\Doors.GB,7,IN,557,17,Read,,SAFEBOOL,SIX20.4,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0420A3_2,POE\Main\Code.GB,7,IN,339,49,Read,,SAFEBOOL,SIX20.7,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0420A3_2,POE\Main\Code.GB,7,IN,342,49,Read,,SAFEBOOL,SIX20.7,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0500A3,POE\Main\Code.GB,3,IN,0,48,Read,,SAFEBOOL,SIX17.0,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0500A3_1,POE\Main\Code.GB,3,IN,1,46,Read,,SAFEBOOL,SIX17.1,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0500A3_2,POE\Main\Code.GB,3,IN,2,46,Read,,SAFEBOOL,SIX17.2,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0500A4,POE\Main\Code.GB,3,IN,3,48,Read,,SAFEBOOL,SIX17.3,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0500A6,POE\Main\Code.GB,3,IN,75,48,Read,,SAFEBOOL,SIX17.4,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0500A6_1,POE\Main\Code.GB,3,IN,76,46,Read,,SAFEBOOL,SIX17.5,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0500A6_2,POE\Main\Code.GB,3,IN,244,46,Read,,SAFEBOOL,SIX17.6,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0500A7,POE\Main\Code.GB,3,IN,249,52,Read,,SAFEBOOL,SIX17.7,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0500A7,POE\Main\Code.GB,3,IN,204,52,Read,,SAFEBOOL,SIX17.7,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0500A7_1,POE\Main\Code.GB,5,IN,210,52,Read,,SAFEBOOL,SIX18.0,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0500A7_1,POE\Main\Code.GB,5,IN,213,52,Read,,SAFEBOOL,SIX18.0,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0500A7_2,POE\Main\Code.GB,5,IN,219,52,Read,,SAFEBOOL,SIX18.1,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0500A7_2,POE\Main\Code.GB,5,IN,222,52,Read,,SAFEBOOL,SIX18.1,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0501A2_1,POE\Main\Code.GB,5,IN,259,49,Read,,SAFEBOOL,SIX18.2,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0501A2_1,POE\Main\Code.GB,5,IN,262,49,Read,,SAFEBOOL,SIX18.2,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0501A3_1,POE\Main\Code.GB,5,IN,234,49,Read,,SAFEBOOL,SIX18.3,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0501A3_1,POE\Main\Code.GB,5,IN,237,49,Read,,SAFEBOOL,SIX18.3,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0501A3_2,POE\Main\Code.GB,5,IN,238,49,Read,,SAFEBOOL,SIX18.7,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_0501A3_2,POE\Main\Code.GB,5,IN,241,49,Read,,SAFEBOOL,SIX18.7,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_6575A1,POE\Main\Code.GB,9,IN,160,66,Read,,SAFEBOOL,SIX19.7,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_6575A1,POE\Main\Code.GB,9,IN,167,66,Read,,SAFEBOOL,SIX19.7,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_6575A3,POE\Main\Code.GB,9,IN,161,67,Read,,SAFEBOOL,SIX18.4,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_6575A3,POE\Main\Code.GB,9,IN,168,67,Read,,SAFEBOOL,SIX18.4,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_Hotmelt,POE\Main\ExchangeOut.GB,13,IN,424,20,Read,,SAFEBOOL,SIX18.6,,VAR_GLOBAL,GLOBAL,,
+SafeModuleOk_Peninsula,POE\Main\ExchangeOut.GB,15,IN,445,20,Read,,SAFEBOOL,SIX19.0,,VAR_GLOBAL,GLOBAL,,
+siDoorsBay1,POE\Main\Doors.GB,10,IN,258,21,Read,,SAFEBOOL,SIX75.3,,VAR_GLOBAL,GLOBAL,,Doors - from bay 1
+siDoorsBay1,POE\Main\Doors.GB,25,IN,342,39,Read,,SAFEBOOL,SIX75.3,,VAR_GLOBAL,GLOBAL,,Doors - from bay 1
+siDoorsBay2,POE\Main\Doors.GB,10,IN,261,48,Read,,SAFEBOOL,SIX75.4,,VAR_GLOBAL,GLOBAL,,Doors - from bay 2
+siDoorsBay2,POE\Main\Doors.GB,25,IN,357,39,Read,,SAFEBOOL,SIX75.4,,VAR_GLOBAL,GLOBAL,,Doors - from bay 2
+siDoorsBay3,POE\Main\Doors.GB,10,IN,263,73,Read,,SAFEBOOL,SIX75.5,,VAR_GLOBAL,GLOBAL,,Doors - from bay 3
+siDoorsBay3,POE\Main\Doors.GB,25,IN,369,39,Read,,SAFEBOOL,SIX75.5,,VAR_GLOBAL,GLOBAL,,Doors - from bay 3
+siDoorsBay4,POE\Main\Doors.GB,11,IN,265,0,Read,,SAFEBOOL,SIX94.6,,VAR_GLOBAL,GLOBAL,,Doors - from bay 4
+siDoorsBay5,POE\Main\Doors.GB,11,IN,267,25,Read,,SAFEBOOL,SIX94.7,,VAR_GLOBAL,GLOBAL,,Doors - from bay 5
+siEmgyBay1,POE\Main\Emergency.GB,1,IN,162,39,Read,,SAFEBOOL,SIX59.1,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 1
+siEmgyBay1,POE\Main\Emergency.GB,1,IN,174,39,Read,,SAFEBOOL,SIX59.1,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 1
+siEmgyBay1,POE\Main\Emergency.GB,5,IN,66,36,Read,,SAFEBOOL,SIX59.1,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 1
+siEmgyBay1,POE\Main\Emergency.GB,5,IN,72,36,Read,,SAFEBOOL,SIX59.1,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 1
+siEmgyBay1,POE\Main\Emergency.GB,5,IN,78,36,Read,,SAFEBOOL,SIX59.1,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 1
+siEmgyBay1,POE\Main\Emergency.GB,7,IN,84,36,Read,,SAFEBOOL,SIX59.1,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 1
+siEmgyBay2,POE\Main\Emergency.GB,1,IN,164,39,Read,,SAFEBOOL,SIX59.2,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 2
+siEmgyBay2,POE\Main\Emergency.GB,1,IN,175,39,Read,,SAFEBOOL,SIX59.2,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 2
+siEmgyBay2,POE\Main\Emergency.GB,5,IN,77,62,Read,,SAFEBOOL,SIX59.2,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 2
+siEmgyBay2,POE\Main\Emergency.GB,5,IN,71,62,Read,,SAFEBOOL,SIX59.2,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 2
+siEmgyBay2,POE\Main\Emergency.GB,5,IN,59,62,Read,,SAFEBOOL,SIX59.2,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 2
+siEmgyBay2,POE\Main\Emergency.GB,7,IN,83,62,Read,,SAFEBOOL,SIX59.2,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 2
+siEmgyBay3,POE\Main\Emergency.GB,1,IN,166,39,Read,,SAFEBOOL,SIX59.3,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 3
+siEmgyBay3,POE\Main\Emergency.GB,1,IN,178,39,Read,,SAFEBOOL,SIX59.3,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 3
+siEmgyBay3,POE\Main\Emergency.GB,5,IN,68,87,Read,,SAFEBOOL,SIX59.3,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 3
+siEmgyBay3,POE\Main\Emergency.GB,5,IN,62,87,Read,,SAFEBOOL,SIX59.3,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 3
+siEmgyBay3,POE\Main\Emergency.GB,5,IN,80,87,Read,,SAFEBOOL,SIX59.3,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 3
+siEmgyBay3,POE\Main\Emergency.GB,7,IN,86,87,Read,,SAFEBOOL,SIX59.3,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 3
+siEmgyBay4,POE\Main\Emergency.GB,1,IN,165,39,Read,,SAFEBOOL,SIX94.4,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 4
+siEmgyBay4,POE\Main\Emergency.GB,1,IN,179,39,Read,,SAFEBOOL,SIX94.4,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 4
+siEmgyBay4,POE\Main\Emergency.GB,6,IN,73,12,Read,,SAFEBOOL,SIX94.4,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 4
+siEmgyBay4,POE\Main\Emergency.GB,6,IN,67,12,Read,,SAFEBOOL,SIX94.4,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 4
+siEmgyBay4,POE\Main\Emergency.GB,6,IN,61,12,Read,,SAFEBOOL,SIX94.4,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 4
+siEmgyBay4,POE\Main\Emergency.GB,8,IN,85,12,Read,,SAFEBOOL,SIX94.4,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 4
+siEmgyBay5,POE\Main\Emergency.GB,1,IN,167,39,Read,,SAFEBOOL,SIX94.5,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 5
+siEmgyBay5,POE\Main\Emergency.GB,3,IN,177,39,Read,,SAFEBOOL,SIX94.5,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 5
+siEmgyBay5,POE\Main\Emergency.GB,6,IN,87,37,Read,,SAFEBOOL,SIX94.5,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 5
+siEmgyBay5,POE\Main\Emergency.GB,6,IN,89,37,Read,,SAFEBOOL,SIX94.5,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 5
+siEmgyBay5,POE\Main\Emergency.GB,6,IN,88,37,Read,,SAFEBOOL,SIX94.5,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 5
+siEmgyBay5,POE\Main\Emergency.GB,6,IN,90,37,Read,,SAFEBOOL,SIX94.5,,VAR_GLOBAL,GLOBAL,,Emergency - from bay 5
+siEmgyOp1,POE\Main\Emergency.GB,1,IN,230,15,Read,,SAFEBOOL,SIX58.4,,VAR_GLOBAL,GLOBAL,,Emergency - OP1
+siEmgyOp15,POE\Main\Emergency.GB,2,IN,236,62,Read,,SAFEBOOL,,,VAR_GLOBAL,GLOBAL,,Emergency - OP15
+siEmgyOp2,POE\Main\Emergency.GB,1,IN,227,36,Read,,SAFEBOOL,SIX58.5,,VAR_GLOBAL,GLOBAL,,Emergency - OP2
+siEmgyOp3,POE\Main\Emergency.GB,1,IN,229,57,Read,,SAFEBOOL,SIX58.6,,VAR_GLOBAL,GLOBAL,,Emergency - OP3
+siEmgyOp4,POE\Main\Emergency.GB,1,IN,233,78,Read,,SAFEBOOL,SIX247.2,,VAR_GLOBAL,GLOBAL,,Emergency - OP4
+siEmgyOp5,POE\Main\Emergency.GB,2,IN,234,0,Read,,SAFEBOOL,SIX247.3,,VAR_GLOBAL,GLOBAL,,Emergency - OP5
+siEmgyOp6,POE\Main\Emergency.GB,2,IN,231,20,Read,,SAFEBOOL,SIX58.7,,VAR_GLOBAL,GLOBAL,,Emergency - OP6
+siEmgyOp7,POE\Main\Emergency.GB,2,IN,232,41,Read,,SAFEBOOL,SIX59.0,,VAR_GLOBAL,GLOBAL,,Emergency - OP7
+siEnableAirFbkCh1,POE\Main\Line.GB,3,IN,147,30,Read,,SAFEBOOL,SIX82.1,,VAR_GLOBAL,GLOBAL,,Main air valve - feedback - CH1
+siEnableAirFbkCh2,POE\Main\Line.GB,3,IN,152,30,Read,,SAFEBOOL,SIX82.2,,VAR_GLOBAL,GLOBAL,,Main air valve - feedback - CH2
+siEnableCoderFbkCh1,POE\Main\Line.GB,9,IN,116,36,Read,,SAFEBOOL,SIX80.6,,VAR_GLOBAL,GLOBAL,,Enable coder feedback - CH1
+siEnableCoderFbkCh2,POE\Main\Line.GB,9,IN,261,36,Read,,SAFEBOOL,SIX80.7,,VAR_GLOBAL,GLOBAL,,Enable coder feedback - CH2
+siGuard1,POE\Main\Doors.GB,1,IN,35,38,Read,,SAFEBOOL,SIX74.4,,VAR_GLOBAL,GLOBAL,,Guard 1
+siGuard10,POE\Main\Doors.GB,13,IN,123,36,Read,,SAFEBOOL,SIX75.1,,VAR_GLOBAL,GLOBAL,,Guard 10
+siGuard11,POE\Main\Doors.GB,13,IN,115,36,Read,,SAFEBOOL,SIX75.2,,VAR_GLOBAL,GLOBAL,,Guard 11
+siGuard2,POE\Main\Doors.GB,1,IN,27,38,Read,,SAFEBOOL,SIX74.5,,VAR_GLOBAL,GLOBAL,,Guard 2
+siGuard3,POE\Main\Doors.GB,4,IN,15,38,Read,,SAFEBOOL,SIX74.6,,VAR_GLOBAL,GLOBAL,,Guard 3
+siGuard5,POE\Main\Doors.GB,4,IN,448,38,Read,,SAFEBOOL,SIX246.4,,VAR_GLOBAL,GLOBAL,,Guard 5
+siGuard6,POE\Main\Doors.GB,7,IN,474,38,Read,,SAFEBOOL,SIX246.5,,VAR_GLOBAL,GLOBAL,,Guard 6
+siGuard7,POE\Main\Doors.GB,10,IN,4,38,Read,,SAFEBOOL,SIX74.7,,VAR_GLOBAL,GLOBAL,,Guard 7
+siGuard9,POE\Main\Doors.GB,13,IN,131,38,Read,,SAFEBOOL,SIX75.0,,VAR_GLOBAL,GLOBAL,,Guard 9
+siIBBWatchDog,C\PLC\R\CPU\global_variables.vbb,0,,66,0,,,SAFEBOOL,SIX280.0,,VAR_GLOBAL,NOT USED,,IBB watchdog
+siJogEmgyBay4_5,POE\Main\Jog.GB,10,IN,206,34,Read,,SAFEBOOL,SIX95.4,,VAR_GLOBAL,GLOBAL,,Jog emergency - bay 4 - 5
+siJogEmgyOp4_5,POE\Main\Jog.GB,10,IN,204,35,Read,,SAFEBOOL,SIX247.1,,VAR_GLOBAL,GLOBAL,,Jog emergency - OP all + bay 1 - 3
+siJogEmgyOpBay1_3,POE\Main\Jog.GB,8,IN,368,35,Read,,SAFEBOOL,SIX67.4,,VAR_GLOBAL,GLOBAL,,Jog emergency - OP all + bay 1 - 3
+siJogNC1Bay4_5,POE\Main\Jog.GB,9,IN,212,66,Read,,SAFEBOOL,SIX94.0,,VAR_GLOBAL,GLOBAL,,Jog NC 1 - bay 4 - 5
+siJogNC1Op4_5,POE\Main\Jog.GB,9,IN,210,66,Read,,SAFEBOOL,SIX245.2,,VAR_GLOBAL,GLOBAL,,Jog NC 1 - OP 4 - 5
+siJogNC1OpBay1_3,POE\Main\Jog.GB,7,IN,372,66,Read,,SAFEBOOL,SIX66.0,,VAR_GLOBAL,GLOBAL,,Jog NC 1 - OP all + bay 1 - 3
+siJogNC2Bay4_5,POE\Main\Jog.GB,9,IN,214,66,Read,,SAFEBOOL,SIX94.1,,VAR_GLOBAL,GLOBAL,,Jog NC 2 - bay 4 - 5
+siJogNC2Op4_5,POE\Main\Jog.GB,9,IN,211,66,Read,,SAFEBOOL,SIX245.3,,VAR_GLOBAL,GLOBAL,,Jog NC 2 - OP 4 - 5
+siJogNC2OpBay1_3,POE\Main\Jog.GB,7,IN,373,66,Read,,SAFEBOOL,SIX66.1,,VAR_GLOBAL,GLOBAL,,Jog NC 2 - OP all + bay 1 - 3
+siJogNO1Bay4_5,POE\Main\Jog.GB,9,IN,195,60,Read,,SAFEBOOL,SIX94.2,,VAR_GLOBAL,GLOBAL,,Jog NO 1 - bay 4 - 5
+siJogNO1Op4_5,POE\Main\Jog.GB,9,IN,188,60,Read,,SAFEBOOL,SIX245.0,,VAR_GLOBAL,GLOBAL,,Jog NO 1 - OP 4 - 5
+siJogNO1OpBay1_3,POE\Main\Jog.GB,7,IN,356,58,Read,,SAFEBOOL,SIX65.6,,VAR_GLOBAL,GLOBAL,,Jog NO 1 - OP all + bay 1 - 3
+siJogNO2Bay4_5,POE\Main\Jog.GB,9,IN,196,60,Read,,SAFEBOOL,SIX94.3,,VAR_GLOBAL,GLOBAL,,Jog NO 2 - bay 4 - 5
+siJogNO2Op4_5,POE\Main\Jog.GB,9,IN,189,60,Read,,SAFEBOOL,SIX245.1,,VAR_GLOBAL,GLOBAL,,Jog NO 2 - OP 4 - 5
+siJogNO2OpBay1_3,POE\Main\Jog.GB,7,IN,357,58,Read,,SAFEBOOL,SIX65.7,,VAR_GLOBAL,GLOBAL,,Jog NO 2 - OP all + bay 1 - 3
+siJogPosBay1,POE\Main\Jog.GB,1,IN,42,15,Read,,SAFEBOOL,SIX66.4,,VAR_GLOBAL,GLOBAL,,Jog connected - bay 1
+siJogPosBay1,POE\Main\Jog.GB,5,IN,58,60,Read,,SAFEBOOL,SIX66.4,,VAR_GLOBAL,GLOBAL,,Jog connected - bay 1
+siJogPosBay2,POE\Main\Jog.GB,1,IN,43,36,Read,,SAFEBOOL,SIX66.5,,VAR_GLOBAL,GLOBAL,,Jog connected - bay 2
+siJogPosBay2,POE\Main\Jog.GB,5,IN,59,60,Read,,SAFEBOOL,SIX66.5,,VAR_GLOBAL,GLOBAL,,Jog connected - bay 2
+siJogPosBay3,POE\Main\Jog.GB,1,IN,45,57,Read,,SAFEBOOL,SIX66.6,,VAR_GLOBAL,GLOBAL,,Jog connected - bay 3
+siJogPosBay3,POE\Main\Jog.GB,5,IN,60,60,Read,,SAFEBOOL,SIX66.6,,VAR_GLOBAL,GLOBAL,,Jog connected - bay 3
+siJogPosBay4,POE\Main\Jog.GB,1,IN,44,78,Read,,SAFEBOOL,SIX95.2,,VAR_GLOBAL,GLOBAL,,Jog connected - bay 4
+siJogPosBay4,POE\Main\Jog.GB,5,IN,61,60,Read,,SAFEBOOL,SIX95.2,,VAR_GLOBAL,GLOBAL,,Jog connected - bay 4
+siJogPosBay5,POE\Main\Jog.GB,2,IN,46,0,Read,,SAFEBOOL,SIX95.3,,VAR_GLOBAL,GLOBAL,,Jog connected - bay 5
+siJogPosBay5,POE\Main\Jog.GB,5,IN,62,60,Read,,SAFEBOOL,SIX95.3,,VAR_GLOBAL,GLOBAL,,Jog connected - bay 5
+siJogPosOp2,POE\Main\Jog.GB,1,IN,38,15,Read,,SAFEBOOL,SIX66.7,,VAR_GLOBAL,GLOBAL,,Jog connected - OP2
+siJogPosOp2,POE\Main\Jog.GB,1,IN,20,56,Read,,SAFEBOOL,SIX66.7,,VAR_GLOBAL,GLOBAL,,Jog connected - OP2
+siJogPosOp3,POE\Main\Jog.GB,1,IN,40,36,Read,,SAFEBOOL,SIX67.0,,VAR_GLOBAL,GLOBAL,,Jog connected - OP3
+siJogPosOp3,POE\Main\Jog.GB,1,IN,21,56,Read,,SAFEBOOL,SIX67.0,,VAR_GLOBAL,GLOBAL,,Jog connected - OP3
+siJogPosOp4,POE\Main\Jog.GB,1,IN,258,15,Read,,SAFEBOOL,SIX246.6,,VAR_GLOBAL,GLOBAL,,Jog connected - OP4
+siJogPosOp4,POE\Main\Jog.GB,3,IN,278,57,Read,,SAFEBOOL,SIX246.6,,VAR_GLOBAL,GLOBAL,,Jog connected - OP4
+siJogPosOp5,POE\Main\Jog.GB,1,IN,260,36,Read,,SAFEBOOL,SIX246.7,,VAR_GLOBAL,GLOBAL,,Jog connected - OP5
+siJogPosOp5,POE\Main\Jog.GB,3,IN,279,57,Read,,SAFEBOOL,SIX246.7,,VAR_GLOBAL,GLOBAL,,Jog connected - OP5
+siJogPosOp6,POE\Main\Jog.GB,1,IN,66,57,Read,,SAFEBOOL,SIX67.1,,VAR_GLOBAL,GLOBAL,,Jog connected - OP6
+siJogPosOp6,POE\Main\Jog.GB,1,IN,37,56,Read,,SAFEBOOL,SIX67.1,,VAR_GLOBAL,GLOBAL,,Jog connected - OP6
+siJogPosOp7,POE\Main\Jog.GB,1,IN,252,78,Read,,SAFEBOOL,SIX67.2,,VAR_GLOBAL,GLOBAL,,Jog connected - OP7
+siJogPosOp7,POE\Main\Jog.GB,1,IN,165,56,Read,,SAFEBOOL,SIX67.2,,VAR_GLOBAL,GLOBAL,,Jog connected - OP7
+siJogPosOp8,POE\Main\Jog.GB,1,IN,254,57,Read,,SAFEBOOL,SIX67.5,,VAR_GLOBAL,GLOBAL,,Jog connected - OP8
+siJogPosOp8,POE\Main\Jog.GB,2,IN,253,0,Read,,SAFEBOOL,SIX67.5,,VAR_GLOBAL,GLOBAL,,Jog connected - OP8
+siKeyZone2,POE\Main\Doors.GB,1,IN,41,19,Read,,SAFEBOOL,SIX81.4,,VAR_GLOBAL,GLOBAL,,Zone 2 - Unlock key
+siKeyZone2,POE\Main\Doors.GB,1,IN,108,19,Read,,SAFEBOOL,SIX81.4,,VAR_GLOBAL,GLOBAL,,Zone 2 - Unlock key
+siKeyZone3,POE\Main\Doors.GB,4,IN,21,19,Read,,SAFEBOOL,SIX81.5,,VAR_GLOBAL,GLOBAL,,Zone 3 - Unlock key
+siKeyZone6,POE\Main\Doors.GB,10,IN,10,19,Read,,SAFEBOOL,SIX81.6,,VAR_GLOBAL,GLOBAL,,Zone 6 - Unlock key
+siMaintPanel,POE\Main\Code.GB,11,IN,118,20,Read,,SAFEBOOL,SIX82.3,,VAR_GLOBAL,GLOBAL,,Jog selector - panel
+siMaintPanel,POE\Main\Code.GB,11,IN,116,37,Read,,SAFEBOOL,SIX82.3,,VAR_GLOBAL,GLOBAL,,Jog selector - panel
+siPlatesFbkCh1,POE\Main\Line.GB,5,IN,92,46,Read,,SAFEBOOL,SIX81.0,,VAR_GLOBAL,GLOBAL,,Plates feedback - CH1
+siPresenceBay1,POE\Main\Doors.GB,16,IN,192,9,Read,,SAFEBOOL,SIX253.0,,VAR_GLOBAL,GLOBAL,,Presence bay 1
+siPresenceBay2,POE\Main\Doors.GB,16,IN,209,9,Read,,SAFEBOOL,SIX253.1,,VAR_GLOBAL,GLOBAL,,Presence bay 2
+siPresenceBay3,POE\Main\Doors.GB,16,IN,226,9,Read,,SAFEBOOL,SIX101.0,,VAR_GLOBAL,GLOBAL,,Presence bay 3
+siUnlockReadyBay1,POE\Main\Doors.GB,10,IN,257,21,Read,,SAFEBOOL,SIX82.4,,VAR_GLOBAL,GLOBAL,,Unlock ready - from bay 1
+siUnlockReadyBay2,POE\Main\Doors.GB,10,IN,260,48,Read,,SAFEBOOL,SIX82.5,,VAR_GLOBAL,GLOBAL,,Unlock ready - from bay 2
+siUnlockReadyBay3,POE\Main\Doors.GB,10,IN,262,73,Read,,SAFEBOOL,SIX82.6,,VAR_GLOBAL,GLOBAL,,Unlock ready - from bay 3
+siUnlockReadyBay4,POE\Main\Doors.GB,11,IN,264,0,Read,,SAFEBOOL,SIX95.0,,VAR_GLOBAL,GLOBAL,,Unlock ready - from bay 4
+siUnlockReadyBay5,POE\Main\Doors.GB,11,IN,266,25,Read,,SAFEBOOL,SIX95.1,,VAR_GLOBAL,GLOBAL,,Unlock ready - from bay 5
+soDoorsBay1Ch1,POE\Main\ExchangeOut.GB,4,OUT,15,75,Write,,SAFEBOOL,SQX16.2,,VAR_GLOBAL,GLOBAL,,Doors - to bay 1 - CH1
+soDoorsBay1Ch2,POE\Main\ExchangeOut.GB,6,OUT,16,75,Write,,SAFEBOOL,SQX16.3,,VAR_GLOBAL,GLOBAL,,Doors - to bay 1 - CH2
+soDoorsBay2Ch1,POE\Main\ExchangeOut.GB,6,OUT,20,75,Write,,SAFEBOOL,SQX17.2,,VAR_GLOBAL,GLOBAL,,Doors - to bay 2 - CH1
+soDoorsBay2Ch2,POE\Main\ExchangeOut.GB,6,OUT,21,75,Write,,SAFEBOOL,SQX17.3,,VAR_GLOBAL,GLOBAL,,Doors - to bay 2 - CH2
+soDoorsBay3Ch1,POE\Main\ExchangeOut.GB,6,OUT,120,75,Write,,SAFEBOOL,SQX18.2,,VAR_GLOBAL,GLOBAL,,Doors - to bay 3 - CH1
+soDoorsBay3Ch2,POE\Main\ExchangeOut.GB,6,OUT,121,75,Write,,SAFEBOOL,SQX18.3,,VAR_GLOBAL,GLOBAL,,Doors - to bay 3 - CH2
+soDoorsBay4Ch1,POE\Main\ExchangeOut.GB,6,OUT,122,75,Write,,SAFEBOOL,SQX19.2,,VAR_GLOBAL,GLOBAL,,Doors - to bay 4 - CH1
+soDoorsBay4Ch2,POE\Main\ExchangeOut.GB,6,OUT,123,75,Write,,SAFEBOOL,SQX19.3,,VAR_GLOBAL,GLOBAL,,Doors - to bay 4 - CH2
+soDoorsBay5Ch1,POE\Main\ExchangeOut.GB,6,OUT,186,76,Write,,SAFEBOOL,SQX28.2,,VAR_GLOBAL,GLOBAL,,Doors - to bay 5 - CH1
+soDoorsBay5Ch2,POE\Main\ExchangeOut.GB,6,OUT,185,76,Write,,SAFEBOOL,SQX28.3,,VAR_GLOBAL,GLOBAL,,Doors - to bay 5 - CH2
+soEmgyBay1Ch1,POE\Main\ExchangeOut.GB,2,OUT,229,70,Write,,SAFEBOOL,SQX16.0,,VAR_GLOBAL,GLOBAL,,Emergency - to bay 1 - CH1
+soEmgyBay1Ch2,POE\Main\ExchangeOut.GB,2,OUT,230,70,Write,,SAFEBOOL,SQX16.1,,VAR_GLOBAL,GLOBAL,,Emergency - to bay 1 - CH2
+soEmgyBay2Ch1,POE\Main\ExchangeOut.GB,2,OUT,236,70,Write,,SAFEBOOL,SQX17.0,,VAR_GLOBAL,GLOBAL,,Emergency - to bay 2 - CH1
+soEmgyBay2Ch2,POE\Main\ExchangeOut.GB,2,OUT,237,70,Write,,SAFEBOOL,SQX17.1,,VAR_GLOBAL,GLOBAL,,Emergency - to bay 2 - CH2
+soEmgyBay3Ch1,POE\Main\ExchangeOut.GB,2,OUT,243,70,Write,,SAFEBOOL,SQX18.0,,VAR_GLOBAL,GLOBAL,,Emergency - to bay 3 - CH1
+soEmgyBay3Ch2,POE\Main\ExchangeOut.GB,2,OUT,244,70,Write,,SAFEBOOL,SQX18.1,,VAR_GLOBAL,GLOBAL,,Emergency - to bay 3 - CH2
+soEmgyBay4Ch1,POE\Main\ExchangeOut.GB,4,OUT,107,73,Write,,SAFEBOOL,SQX19.0,,VAR_GLOBAL,GLOBAL,,Emergency - to bay 4 - CH1
+soEmgyBay4Ch2,POE\Main\ExchangeOut.GB,4,OUT,108,73,Write,,SAFEBOOL,SQX19.1,,VAR_GLOBAL,GLOBAL,,Emergency - to bay 4 - CH2
+soEmgyBay5Ch1,POE\Main\ExchangeOut.GB,4,OUT,165,73,Write,,SAFEBOOL,SQX28.0,,VAR_GLOBAL,GLOBAL,,Emergency - to bay 5 - CH1
+soEmgyBay5Ch2,POE\Main\ExchangeOut.GB,4,OUT,166,73,Write,,SAFEBOOL,SQX28.1,,VAR_GLOBAL,GLOBAL,,Emergency - to bay 5 - CH2
+soEnableAirCh1,POE\Main\Line.GB,3,IN,176,4,Read,,SAFEBOOL,SQX15.5,,VAR_GLOBAL,GLOBAL,,Main air valve - CH1
+soEnableAirCh1,POE\Main\Line.GB,4,OUT,208,77,Write,,SAFEBOOL,SQX15.5,,VAR_GLOBAL,GLOBAL,,Main air valve - CH1
+soEnableAirCh2,POE\Main\Line.GB,3,IN,192,4,Read,,SAFEBOOL,SQX15.4,,VAR_GLOBAL,GLOBAL,,Main air valve - CH2
+soEnableAirCh2,POE\Main\Line.GB,4,OUT,213,77,Write,,SAFEBOOL,SQX15.4,,VAR_GLOBAL,GLOBAL,,Main air valve - CH2
+soEnableCoderCh1,POE\Main\Line.GB,9,IN,114,6,Read,,SAFEBOOL,SQX13.4,,VAR_GLOBAL,GLOBAL,,Enable coder - CH1
+soEnableCoderCh1,POE\Main\Line.GB,10,OUT,262,78,Write,,SAFEBOOL,SQX13.4,,VAR_GLOBAL,GLOBAL,,Enable coder - CH1
+soEnableCoderCh2,POE\Main\Line.GB,10,OUT,265,78,Write,,SAFEBOOL,SQX13.5,,VAR_GLOBAL,GLOBAL,,Enable coder - CH2
+soEnableConvIn,POE\Main\Line.GB,7,IN,46,3,Read,,SAFEBOOL,SQX13.0,,VAR_GLOBAL,GLOBAL,,Infeed conveyor - enable
+soEnableConvIn,POE\Main\Line.GB,7,OUT,49,2,Write,,SAFEBOOL,SQX13.0,,VAR_GLOBAL,GLOBAL,,Infeed conveyor - enable
+soEnableConvOut,POE\Main\Line.GB,7,IN,68,1,Read,,SAFEBOOL,SQX13.3,,VAR_GLOBAL,GLOBAL,,Outfeed conveyor - enable
+soEnableConvOut,POE\Main\Line.GB,7,OUT,71,2,Write,,SAFEBOOL,SQX13.3,,VAR_GLOBAL,GLOBAL,,Outfeed conveyor - enable
+soEnableIBBCh1,POE\Main\Line.GB,9,OUT,240,2,Write,,SAFEBOOL,SQX64.0,,VAR_GLOBAL,GLOBAL,,Enable IBB linear motors - CH1
+soEnableIBBCh1,POE\Main\Line.GB,11,IN,237,4,Read,,SAFEBOOL,SQX64.0,,VAR_GLOBAL,GLOBAL,,Enable IBB linear motors - CH1
+soEnableIBBCh2,POE\Main\Line.GB,9,OUT,253,2,Write,,SAFEBOOL,SQX64.1,,VAR_GLOBAL,GLOBAL,,Enable IBB linear motors - CH2
+soEnablePlatesCh1,POE\Main\Line.GB,5,IN,30,4,Read,,SAFEBOOL,SQX15.1,,VAR_GLOBAL,GLOBAL,,Enable plates - CH1
+soEnablePlatesCh1,POE\Main\Line.GB,6,OUT,91,65,Write,,SAFEBOOL,SQX15.1,,VAR_GLOBAL,GLOBAL,,Enable plates - CH1
+soGuardUnlock1,POE\Main\Doors.GB,1,OUT,33,0,Write,,SAFEBOOL,SQX14.0,,VAR_GLOBAL,GLOBAL,,Guard 1 - Unlock
+soGuardUnlock10,POE\Main\Doors.GB,13,OUT,121,0,Write,,SAFEBOOL,SQX14.5,,VAR_GLOBAL,GLOBAL,,Guard 10 - Unlock
+soGuardUnlock11,POE\Main\Doors.GB,13,OUT,113,0,Write,,SAFEBOOL,SQX15.0,,VAR_GLOBAL,GLOBAL,,Guard 11 - Unlock
+soGuardUnlock2,POE\Main\Doors.GB,1,OUT,25,0,Write,,SAFEBOOL,SQX14.1,,VAR_GLOBAL,GLOBAL,,Guard 2 - Unlock
+soGuardUnlock3,POE\Main\Doors.GB,4,OUT,13,0,Write,,SAFEBOOL,SQX14.2,,VAR_GLOBAL,GLOBAL,,Guard 3 - Unlock
+soGuardUnlock5,POE\Main\Doors.GB,4,OUT,447,0,Write,,SAFEBOOL,SQX56.0,,VAR_GLOBAL,GLOBAL,,Guard 5 - Unlock
+soGuardUnlock5,POE\Main\Doors.GB,7,IN,555,17,Read,,SAFEBOOL,SQX56.0,,VAR_GLOBAL,GLOBAL,,Guard 5 - Unlock
+soGuardUnlock6,POE\Main\Doors.GB,4,OUT,473,0,Write,,SAFEBOOL,SQX56.1,,VAR_GLOBAL,GLOBAL,,Guard 6 - Unlock
+soGuardUnlock6,POE\Main\Doors.GB,7,IN,556,17,Read,,SAFEBOOL,SQX56.1,,VAR_GLOBAL,GLOBAL,,Guard 6 - Unlock
+soGuardUnlock7,POE\Main\Doors.GB,10,OUT,2,0,Write,,SAFEBOOL,SQX14.3,,VAR_GLOBAL,GLOBAL,,Guard 7 - Unlock
+soGuardUnlock9,POE\Main\Doors.GB,10,OUT,129,0,Write,,SAFEBOOL,SQX14.4,,VAR_GLOBAL,GLOBAL,,Guard 9 - Unlock
+soHeadLiftBack,POE\Main\Line.GB,1,OUT,23,2,Write,,SAFEBOOL,SQX13.2,,VAR_GLOBAL,GLOBAL,,Head lift - backward
+soHeadLiftFwd,POE\Main\Line.GB,1,IN,16,6,Read,,SAFEBOOL,SQX13.1,,VAR_GLOBAL,GLOBAL,,Head lift - forward
+soHeadLiftFwd,POE\Main\Line.GB,1,OUT,22,2,Write,,SAFEBOOL,SQX13.1,,VAR_GLOBAL,GLOBAL,,Head lift - forward
+soUnlockReadyBay1Ch1,POE\Main\ExchangeOut.GB,8,OUT,374,46,Write,,SAFEBOOL,SQX16.4,,VAR_GLOBAL,GLOBAL,,Unlock ready - to bay 1 - CH1
+soUnlockReadyBay1Ch2,POE\Main\ExchangeOut.GB,8,OUT,375,47,Write,,SAFEBOOL,SQX16.5,,VAR_GLOBAL,GLOBAL,,Unlock ready - to bay 1 - CH2
+soUnlockReadyBay2Ch1,POE\Main\ExchangeOut.GB,8,OUT,378,46,Write,,SAFEBOOL,SQX17.4,,VAR_GLOBAL,GLOBAL,,Unlock ready - to bay 2 - CH1
+soUnlockReadyBay2Ch2,POE\Main\ExchangeOut.GB,8,OUT,379,45,Write,,SAFEBOOL,SQX17.5,,VAR_GLOBAL,GLOBAL,,Unlock ready - to bay 2 - CH2
+soUnlockReadyBay3Ch1,POE\Main\ExchangeOut.GB,8,OUT,383,46,Write,,SAFEBOOL,SQX18.4,,VAR_GLOBAL,GLOBAL,,Unlock ready - to bay 3 - CH1
+soUnlockReadyBay3Ch2,POE\Main\ExchangeOut.GB,8,OUT,386,46,Write,,SAFEBOOL,SQX18.5,,VAR_GLOBAL,GLOBAL,,Unlock ready - to bay 3 - CH2
+soUnlockReadyBay4Ch1,POE\Main\ExchangeOut.GB,8,OUT,387,46,Write,,SAFEBOOL,SQX19.4,,VAR_GLOBAL,GLOBAL,,Unlock ready - to bay 4 - CH1
+soUnlockReadyBay4Ch2,POE\Main\ExchangeOut.GB,8,OUT,388,47,Write,,SAFEBOOL,SQX19.5,,VAR_GLOBAL,GLOBAL,,Unlock ready - to bay 4 - CH2
+soUnlockReadyBay5Ch1,POE\Main\ExchangeOut.GB,8,OUT,389,46,Write,,SAFEBOOL,SQX28.4,,VAR_GLOBAL,GLOBAL,,Unlock ready - to bay 5 - CH1
+soUnlockReadyBay5Ch2,POE\Main\ExchangeOut.GB,8,OUT,390,46,Write,,SAFEBOOL,SQX28.5,,VAR_GLOBAL,GLOBAL,,Unlock ready - to bay 5 - CH2

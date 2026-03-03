@@ -1,0 +1,97 @@
+(********************************************************************
+ * COPYRIGHT --  
+ ********************************************************************
+ * File: Global.var
+ ********************************************************************
+ * Global variables
+ ********************************************************************)
+(*MainShiftManager*)
+VAR
+	gMM : ARRAY[0..MAX_MACRO] OF t_MacroModule; (*MacroModules global array*)
+	gModules : ARRAY[0..29] OF t_Module; (*Handling modules*)
+END_VAR
+VAR RETAIN
+	gRecipeActive : USINT; (*Current recipe running in the machine*)
+END_VAR
+VAR
+	gPsuOk : BOOL; (*DC Bus and PSU is ok*)
+	gMachineStopped : BOOL; (*Machine is standstill*)
+	gMachineEmpty : BOOL; (*Machine is empty*)
+	gCarouselEmpty : BOOL; (*Carousel is empty*)
+	gAfterWormEmpty : BOOL; (*No bottles between worm and begin of shift register*)
+	gItemsInMachine : UINT; (*Number of bottles in the machine*)
+	gGroupAtZero : USINT; (*Group that will apply label on head at zero*)
+	gHeadOffset : USINT; (*Offset between shift register position and head at zero*)
+	gBottleCoder : BOOL; (*Signal to start coding*)
+	gStepCam : BOOL; (*Virtual step cam value*)
+	gStepPos : MC_CYCLIC_POSITION; (*Virtual step position*)
+	gStepPosValid : BOOL; (*Virtual step position valid*)
+	gBayConfig : ARRAY[0..MAX_BAY] OF t_MCBayConfig; (*Bay on the machine*)
+	gShiftBottle : ARRAY[0..SHIFT_LEN_MAX] OF BOOL; (*Bottle presence shift register (true = bottle presence)*)
+	gShiftBay1 : ARRAY[0..SHIFT_LEN_MAX] OF BOOL; (*Bottle enable shift register for bay 1 (true = enable labeling)*)
+	gShiftBay2 : ARRAY[0..SHIFT_LEN_MAX] OF BOOL; (*Bottle enable shift register for bay 2 (true = enable labeling)*)
+	gShiftBay3 : ARRAY[0..SHIFT_LEN_MAX] OF BOOL; (*Bottle enable shift register for bay 3 (true = enable labeling)*)
+	gShiftBay4 : ARRAY[0..SHIFT_LEN_MAX] OF BOOL; (*Bottle enable shift register for bay 4 (true = enable labeling)*)
+	gShiftBay5 : ARRAY[0..SHIFT_LEN_MAX] OF BOOL; (*Bottle enable shift register for bay 5 (true = enable labeling)*)
+	gShiftReject : ARRAY[0..SHIFT_LEN_MAX] OF WORD; (*Bottle reject shift register (0 = reject; 1 = rejected by reject 1; 2 = rejected by reject 2; 3 = manual request; 4 = labelling station; 5 = filler; 6 = label inspector; 7 = hole detect)*)
+	gBottleCount : UDINT; (*Bottles produced by the machine*)
+END_VAR
+(*Safety*)
+VAR
+	gResetSafety : BOOL;
+	gSafeAir : BOOL := FALSE;
+	gSafetyRunning : BOOL;
+	gEmergency : BOOL;
+	gBayEmgy : BOOL; (*Emergency not pressed - bay*)
+	gEnableModeChange : BOOL; (*Enable mode change in safety*)
+	gPeninsulaSafeCommOk : BOOL; (*Safety communication with psl peninsula ok*)
+END_VAR
+(*Safety - motion*)
+VAR
+	gEnableMotion : BOOL; (*Enable motion*)
+	gMotionIsSafe : BOOL; (*Motion is in safe condition*)
+	gMotionIsEnabled : BOOL; (*Motion is enabled*)
+	gAxCarouselErr : BOOL; (*Axis carousel - motion in safety error*)
+	gAxBeltErr : BOOL; (*Axis belt - motion in safety error*)
+	gAxStar1InErr : BOOL; (*Axis star 1 in - motion in safety error*)
+	gAxStar2InErr : BOOL; (*Axis star 2 in - motion in safety error*)
+	gAxStar1OutErr : BOOL; (*Axis star 1 out - motion in safety error*)
+	gAxStar2OutErr : BOOL; (*Axis star 2 out - motion in safety error*)
+	gAxWormErr : BOOL; (*Axis worm - motion in safety error*)
+	gAxWorm2Err : BOOL; (*Axis worm 2 - motion in safety error*)
+	gAxWormOutErr : BOOL; (*Axis worm outfeed - motion in safety error*)
+END_VAR
+(*Safety - guards*)
+VAR
+	gAllGuardsOk : BOOL; (*All guards locked or bypassed*)
+	gGuardUnlockReq : BOOL; (*Global guards unlock request*)
+	gPeninsulaGuardsOk : BOOL; (*All guards are closed - peninsula*)
+END_VAR
+(*Safety - jog*)
+VAR
+	gJogCmd : BOOL; (*Jog command*)
+	gErrManyJog : BOOL; (*Too many jog connected*)
+	gJogDoorClosed : BOOL; (*Jog command only with door closed*)
+END_VAR
+(*Transfer door unlock request*)
+VAR
+	gBayUnlockReq : ARRAY[1..MAX_BAY] OF BOOL; (*Bay door unlock request*)
+	gHotMeltAuxUnlockReq : BOOL; (*Hot melt reinforcement door unlock request*)
+END_VAR
+(*Remote interface*)
+VAR
+	gHandlingInterface : t_HandlingRemoteInterface; (*Remote interface to handling macromodule*)
+	gRollInterface : ARRAY[1..MAX_BAY] OF t_RollRemoteInterface; (*Remote interface to roll macromodules*)
+	gPSLInterface : ARRAY[1..MAX_BAY] OF t_PSLRemoteInterface; (*Remote interface to psl macromodules*)
+	gCGInterface : ARRAY[1..MAX_BAY] OF t_CGRemoteInterface; (*Remote interface to cold glue macromodules*)
+	gHotMeltInterface : ARRAY[1..MAX_BAY] OF t_HotMeltRemoteInterface; (*Remote interface to hot melt macromodules*)
+	gBayInterface : ARRAY[1..MAX_BAY] OF t_BayRemoteInterface; (*Remote interface to groups*)
+	gHotMeltAuxInterface : t_HotMeltRemoteInterface; (*Remote interface to hot melt reinforcement macromodule*)
+	gBayHotMeltAuxInterface : t_BayRemoteInterface; (*Remote interface hot melt reinforcement - general*)
+END_VAR
+(*Clock*)
+VAR
+	gClock1 : BOOL; (*Clock - 1 Hz*)
+	gClock2 : BOOL; (*Clock - 2 Hz*)
+	gClock4 : BOOL; (*Clock - 4 Hz*)
+END_VAR

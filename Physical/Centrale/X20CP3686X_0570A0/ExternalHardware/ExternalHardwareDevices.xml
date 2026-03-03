@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ExternalHardware>
+  <Modules>
+    <Module ModuleID="FBE.0x0200008d_FCD302_09" Version="1.00" OrderNumber="FCD-302">
+      <SourceFile OriginalFile="0x0200008d_FCD302_09.xdd" TranslationFile="HIL4T5JZ.ext" />
+    </Module>
+    <Module ModuleID="FBD.GSDDTM.DTMDev.RBXM" Version="5" OrderNumber="RBXM (DTM)">
+      <SourceFile OriginalFile="rbxm5032.gsi" TranslationFile="YTN959MW.ext" />
+    </Module>
+  </Modules>
+</ExternalHardware>

@@ -1,0 +1,20 @@
+(*Automat*)
+VAR CONSTANT
+	CAM_STOP : USINT := 1;
+	CAM_ENGAGE : USINT := 2;
+	CAM_RUN : USINT := 3;
+	CAM_DISENGAGE : USINT := 4;
+END_VAR
+(*Restart mode*)
+VAR CONSTANT
+	RESTART_NONE : USINT := 0; (*Don't restart module*)
+	RESTART_COMPLETE : USINT := 1; (*Complete restart - reload recipe data*)
+	RESTART_POWER_LOSS : USINT := 2; (*Restart after power loss - only reinitialize axis*)
+END_VAR
+(*Motor Data*)
+VAR CONSTANT
+	ENCODER_TEMP : UINT := 0;
+	JUNCTION_TEMP : UINT := 1;
+	OUTPUT_POWER : UINT := 2;
+	SPEED_RPS : UINT := 3;
+END_VAR

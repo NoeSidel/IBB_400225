@@ -1,0 +1,82 @@
+(*I/O - start stop*)
+VAR
+	diStart : BOOL; (*Start push button*)
+	diStop : BOOL := TRUE; (*Stop push button*)
+	diReset : BOOL; (*Reset push button*)
+	doStartLamp : BOOL; (*Start push button lamp*)
+	doResetLamp : BOOL; (*Reset push button lamp*)
+END_VAR
+(*I/O - mode*)
+VAR
+	siJogMode : BOOL; (*Jog mode requested*)
+	diAutoMode : BOOL; (*Auto mode requested*)
+	diManualMode : BOOL; (*Manual mode requested*)
+END_VAR
+(*I/O - altro*)
+VAR
+	aiAirPressure : INT; (*Air pressure at infeed*)
+	diBottleCarouselIn : BOOL; (*Bottle present at carousel infeed*)
+	diBottleCarouselOut : BOOL; (*Bottle present at carousel outfeed*)
+END_VAR
+(*I/O - Hardware line signals*)
+VAR
+	diFallenBottleUp : BOOL; (*Fallen bottle at infeed - top photocell/sensor (dark on)*)
+	diFallenBottleDown : BOOL; (*Fallen bottle at infeed - bottom photocell (dark on)*)
+	diStuckBottle : BOOL; (*Sutck bottle at infeed (dark on)*)
+	diEmergencyArea : BOOL; (*Emergency area at outfeed*)
+	diTooFullDischarge : BOOL; (*Close gate from outfeed sensor*)
+	diOpenGateInfeed : BOOL; (*Open gate from infeed sensor*)
+	diChangeSpeedMediumHigh : BOOL; (*True = photocell engaged*)
+	diChangeSpeedLowMedium : BOOL; (*True = photocell engaged*)
+	diChangeSpeedMediumLow : BOOL; (*True = photocell engaged*)
+	diChangeSpeedHighMedium : BOOL; (*True = photocell engaged*)
+END_VAR
+(*I/O - Conveyor hardware signals*)
+VAR
+	diUnlockInfeed : BOOL; (*Conveyor cabinet - authorization to unlock from infeed*)
+	diUnlockDischarge : BOOL; (*Conveyor cabinet - authorization to unlock from discharge*)
+	diConvOutReady : BOOL; (*Discharge conveyor is ready*)
+	diConvLowMedium : BOOL; (*Conveyor cabinet - low/medium from infeed*)
+	diConvMediumHigh : BOOL; (*Conveyor cabinet - medium/high from infeed*)
+	diConvMediumLow : BOOL; (*Conveyor cabinet - medium/low from discharge*)
+	diConvHighMedium : BOOL; (*Conveyor cabinet - high/medium from discharge*)
+	doInfeedUnlocked : BOOL; (*Conveyor cabinet - infeed unlocked*)
+	aiLabelerSpeedRef : INT; (*Conveyor cabinet - labeler speed reference*)
+	aoLabelerActSpeed : INT; (*Conveyor cabinet - labeler actual speed*)
+	doConvMachineCycle : BOOL; (*Conveyor cabinet - machine cycle*)
+END_VAR
+(*I/O - External reject*)
+VAR
+	diRejectExtAlarm : BOOL; (*External reject - alarm*)
+	diRejectExtConsec : BOOL; (*External reject - consecutive reject*)
+	diRejectExtSignal : BOOL; (*External reject - input reject signal*)
+	diRejectExtOv : BOOL := TRUE; (*External reject - overload*)
+	doRejectExtSignal : BOOL; (*External reject - output reject signal*)
+END_VAR
+(*I/O - Sidel reject*)
+VAR
+	diBottleRejectIn : BOOL; (*Sidel reject - ftc for rephasing*)
+	diBottleRejectOut : BOOL; (*Sidel reject - ftc for counting*)
+	doRejectSidelSignal : BOOL; (*Sidel reject - output reject signal*)
+	dcRejEncoder : DINT; (*Digital counter value of encoder*)
+	diRejBrokenWireA : BOOL; (*Encoder wire A broken*)
+	diRejBrokenWireB : BOOL; (*Encoder wire B broken*)
+	doRejBrokenWireReset : BOOL; (*Encoder broken wire reset*)
+END_VAR
+(*PowerMeter*)
+VAR
+	aiTotalActivePower : REAL; (*Total active power (W)*)
+	aiPowerMeterOutput : UDINT; (*Power meter output status*)
+	aiAverageCurrent : REAL; (*Average current (A)*)
+	aiCurrentPhase1 : REAL; (*Actual current phase 1 (A)*)
+	aiCurrentPhase2 : REAL; (*Actual current phase 2 (A)*)
+	aiCurrentPhase3 : REAL; (*Actual current phase 3 (A)*)
+	aiVoltage12 : REAL; (*Actual voltage phase 1-2 (V)*)
+	aiVoltage23 : REAL; (*Actual voltage phase 2-3 (V)*)
+	aiVoltage31 : REAL; (*Actual voltage phase 3-1 (V)*)
+END_VAR
+(*FlowMeter*)
+VAR
+	aiAirFlow : INT; (*Compressed air flow*)
+	diFlowMeterOutput : BOOL; (*Flow meter output status*)
+END_VAR

@@ -1,0 +1,190 @@
+(*
+T: FUNCTION_BLOCK SF_TwoHandControlTypeIII_V1_00
+FW: YES	NO_VARIANT SF_TwoHandControlTypeIII_V1_00 SKIP_NOTHING	
+CI#: 93
+QSL: 0
+QVE: 30
+QVPC: 30
+QPar: 7
+QFBI: 1
+*)
+
+Activate	1	VAR_INPUT	@TYP:1
+		     
+
+;
+
+
+S_Button1	2	VAR_INPUT	@TYP:43
+		     
+
+;
+PFW: VAR
+
+S_Button2	3	VAR_INPUT	@TYP:43
+		     
+
+;
+PFW: VAR
+
+Ready	4	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+
+S_TwoHandOut	5	VAR_OUTPUT	@TYP:43
+		     
+
+;
+
+
+Error	6	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+
+DiagCode	7	VAR_OUTPUT	@TYP:18
+		     
+
+;
+PFW: DIA
+
+InternalButton1	8	VAR	@TYP:1
+		     
+
+;
+
+
+InternalButton2	9	VAR	@TYP:1
+		     
+
+;
+
+
+InternalState	10	VAR	@TYP:18
+		     
+@TYP:18# 00#0000
+;
+
+
+InternalState1	11	VAR	@TYP:18
+		     
+
+;
+
+
+Q_TON_State8005_8006	12	VAR	@TYP:1
+		     
+
+;
+
+
+InternalState8005_8006Active	13	VAR	@TYP:1
+		     
+
+;
+
+
+TON_State8005_8006	14	VAR	@FB:21
+		     
+
+;
+
+
+__Code@0	15	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@1	16	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@2	17	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@3	18	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@4	19	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@5	20	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@6	21	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@7	22	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@8	23	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@9	24	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@10	25	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@11	26	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@12	27	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@13	28	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@14	29	VAR	@TYP:1
+		     
+
+;
+
+
+__Code@15	30	VAR	@TYP:1
+		     
+
+;
+

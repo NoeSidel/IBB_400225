@@ -1,0 +1,1460 @@
+<?xml version="1.0" encoding="utf-8"?>
+<osdd xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ethernet-powerlink.org/osdd osdd.xsd" xmlns:xlink="http://www.w3.org/1999/xlink" Version="1.6" xmlns="http://www.ethernet-powerlink.org/osdd">
+  <Topology SafetyDomain="21">
+    <GeneratorDescription Name="AutomationStudio" Version="4.9.3.144" LanguageID="1">
+      <Info Name="ARVersion" Value="49007" />
+      <Info Name="SafetyRelease" Value="1.10" />
+      <Info Name="Communication" Value="/IF=tcpip /LOPO=11159 /SA=8 /RT=1000 /AM=* /SDT=5 /DAIP=10.1.38.11 /REPO=11159 /ANSL=1 /PT=11169 /PORT=50000" />
+    </GeneratorDescription>
+    <SafetyConfigurationManager TransportSAddr="1">
+      <DeviceDescription Module="X20SL81XX_110.SCM" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SL8101\1.10.10.1\OSDD\X20SL81XX_SCM_R1104.xosdd]]></DeviceDescription>
+      <NodeDescription />
+    </SafetyConfigurationManager>
+    <SafetyNode SAddr="1">
+      <DeviceDescription Module="X20SL8101_110.MainSN" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SL8101\1.10.10.1\OSDD\\X20SL8101.xosdd]]></DeviceDescription>
+      <DesignConfiguration>
+        <ModuleSettings>
+          <SettingsGroup id="DataFromAs">
+            <Setting id="SafeDesigner" Value="4.4.0.0" />
+            <Setting id="EPL_PReqDataInPResMN" Value="off" />
+            <Setting id="EPL_Chained" Value="off" />
+            <Setting id="AdditionalNodeResponse1" Value="off" />
+            <Setting id="AdditionalNodeResponse2" Value="off" />
+            <Setting id="AdditionalNodeResponse3" Value="off" />
+          </SettingsGroup>
+        </ModuleSettings>
+      </DesignConfiguration>
+      <NodeDescription>
+        <Classification Type="PLC" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Info Name="Interface" Value="IF3.ST3" />
+        <Info Name="HWC_Revision" Value="1.10.10.1" />
+        <Info Name="HWC_LastEdit" Value="25/08/2020 15:30:14" />
+        <Info Name="AS_Name" Value="X20SL8101_0500A0" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.7" />
+        <Info Name="ProjectSL" Value="1" />
+        <Info Name="GatewayActive" Value="1" />
+        <Info Name="Description-de" Value="X20 SafeLOGIC, POWERLINK V2, X2X Link, 24V, univ." />
+        <Info Name="Description-en" Value="X20 SafeLOGIC, POWERLINK V2, X2X Link, 24V, univ." />
+        <Info Name="AsVariable" Value="BOOL003,gEmergency" />
+        <Info Name="AsVariable" Value="BOOL032,gAxStar1OutErr" />
+        <Info Name="AsVariable" Value="BOOL004,gMotionIsSafe" />
+        <Info Name="AsVariable" Value="BOOL104,gEnableModeChange" />
+        <Info Name="AsVariable" Value="BOOL039,gPeninsulaSafeCommOk" />
+        <Info Name="AsVariable" Value="BOOL016,Handling:Guard5.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL049,Handling:Guard12.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL015,Handling:Guard4.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL010,gErrManyJog" />
+        <Info Name="AsVariable" Value="BOOL018,Handling:Guard7.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL031,gAxStar2InErr" />
+        <Info Name="AsVariable" Value="BOOL028,gAxCarouselErr" />
+        <Info Name="AsVariable" Value="ModuleID,SafetyCtrl:SafetyControl.Par.SafePlcModuleIDSl" />
+        <Info Name="AsVariable" Value="BOOL050,Handling:Guard13.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL033,gAxStar2OutErr" />
+        <Info Name="AsVariable" Value="BOOL005,gMotionIsEnabled" />
+        <Info Name="AsVariable" Value="BOOL034,gAxWormErr" />
+        <Info Name="AsVariable" Value="BOOL021,gBayEmgy" />
+        <Info Name="AsVariable" Value="BOOL017,Handling:Guard6.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL046,Handling:Guard9.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL012,Handling:Guard1.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL019,Handling:Guard8.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL029,gAxBeltErr" />
+        <Info Name="AsVariable" Value="BOOL035,gAxWorm2Err" />
+        <Info Name="AsVariable" Value="BOOL038,gPeninsulaGuardsOk" />
+        <Info Name="AsVariable" Value="BOOL048,Handling:Guard11.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL009,gJogCmd" />
+        <Info Name="AsVariable" Value="BOOL030,gAxStar1InErr" />
+        <Info Name="AsVariable" Value="BOOL002,gSafeAir" />
+        <Info Name="AsVariable" Value="BOOL102,gEnableMotion" />
+        <Info Name="AsVariable" Value="BOOL001,gSafetyRunning" />
+        <Info Name="AsVariable" Value="BOOL101,gResetSafety" />
+        <Info Name="AsVariable" Value="BOOL036,gAxWormOutErr" />
+        <Info Name="AsVariable" Value="BOOL047,Handling:Guard10.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL013,Handling:Guard2.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL113,gJogDoorClosed" />
+        <Info Name="AsVariable" Value="BOOL014,Handling:Guard3.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL020,gAllGuardsOk" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="DataExFromCpu" Direction="Input" OctetSize="132" IsSafe="false" />
+          <GenericTransport Name="DataExToCpu" Direction="Output" OctetSize="132" IsSafe="false" />
+        </DataTransport>
+        <ChannelGroup id="ToCPU_BOOL">
+          <Channel id="BOOL0">
+            <DataValue Type="Boolean">
+              <Transport Name="DataExToCpu" Index="0x00" />
+              <SODPosition Index="0x0" SubIndex="0x00" />
+            </DataValue>
+            <Repetition RangeMax="64" NrOfDigits="2" />
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="FromCPU_BOOL">
+          <Channel id="BOOL1">
+            <DataValue Type="Boolean">
+              <Transport Name="DataExFromCpu" Index="0x00" />
+              <SODPosition Index="0x0" SubIndex="0x00" />
+            </DataValue>
+            <Repetition RangeMax="32" NrOfDigits="2" />
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="ToSafeLOGIC_SL22_C5_BOOL" Name="ToSafeLOGIC_BOOL">
+          <Channel id="C05_SL22_SafeBOOL" isSafe="true">
+            <DataValue Type="Boolean">
+              <Transport Name="DataExToSL" Index="0x00" />
+              <SODPosition Index="0x0" SubIndex="0x00" />
+            </DataValue>
+            <Repetition RangeMax="8" NrOfDigits="3" />
+            <VendorInfo>SL2SLCRC="true"</VendorInfo>
+            <VendorInfo>SL2SL="true"</VendorInfo>
+            <VendorInfo>DisplaySLId="22"</VendorInfo>
+            <VendorInfo>DisplayCId="5"</VendorInfo>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="ToSafeLOGIC_SL23_C6_BOOL" Name="ToSafeLOGIC_BOOL">
+          <Channel id="C06_SL23_SafeBOOL" isSafe="true">
+            <DataValue Type="Boolean">
+              <Transport Name="DataExToSL" Index="0x00" />
+              <SODPosition Index="0x0" SubIndex="0x00" />
+            </DataValue>
+            <Repetition RangeMax="8" NrOfDigits="3" />
+            <VendorInfo>SL2SLCRC="true"</VendorInfo>
+            <VendorInfo>SL2SL="true"</VendorInfo>
+            <VendorInfo>DisplaySLId="23"</VendorInfo>
+            <VendorInfo>DisplayCId="6"</VendorInfo>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="100">
+      <DeviceDescription Module="X20SI9100_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SI9100\1.10.9.1\OSDD\\X20SI9100_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Input" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST100.IF1.ST2" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:47:42" />
+        <Info Name="AS_Name" Value="X20SI9100_0500A3" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital In, 20xE, 24V" />
+        <Info Name="Description-en" Value="X20 Safe Digital In, 20xI, 24V" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0708,Cyclic#3.HandlingHMI.Safety.Emergency[6].ShortCircuit" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1314,Cyclic#3.siEmgyBaySafeChannelOk[2]" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1112,Cyclic#3.siEmgyBaySafeChannelOk[1]" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0506,Cyclic#3.HandlingHMI.Safety.Emergency[3].Pressed" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0102,Cyclic#3.HandlingHMI.Safety.Emergency[1].Pressed" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0910,Cyclic#3.HandlingHMI.Safety.Emergency[7].Pressed" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1314,Cyclic#3.siEmgyBay[2]" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1718,Cyclic#3.HandlingHMI.Safety.Emergency[15].ShortCircuit" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0506,Cyclic#3.HandlingHMI.Safety.Emergency[3].ShortCircuit" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0102,Cyclic#3.HandlingHMI.Safety.Emergency[1].ShortCircuit" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0708,Cyclic#3.HandlingHMI.Safety.Emergency[6].Pressed" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1516,Cyclic#3.siEmgyBaySafeChannelOk[3]" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0304,Cyclic#3.HandlingHMI.Safety.Emergency[2].Pressed" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0500A3" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0910,Cyclic#3.HandlingHMI.Safety.Emergency[7].ShortCircuit" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1112,Cyclic#3.siEmgyBay[1]" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1516,Cyclic#3.siEmgyBay[3]" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0304,Cyclic#3.HandlingHMI.Safety.Emergency[2].ShortCircuit" />
+      </NodeDescription>
+      <ChannelConfiguration />
+    </SafetyNode>
+    <SafetyNode SAddr="101">
+      <DeviceDescription Module="X20SI9100_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SI9100\1.10.9.1\OSDD\\X20SI9100_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Input" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST100.IF1.ST3" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:47:42" />
+        <Info Name="AS_Name" Value="X20SI9100_0500A3.1" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital In, 20xE, 24V" />
+        <Info Name="Description-en" Value="X20 Safe Digital In, 20xI, 24V" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0708,Cyclic#3.HandlingHMI.Safety.Jog[2].ShCircPlug" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1314,Cyclic#3.HandlingHMI.Safety.Jog[7].ShCircPlug" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1112,Cyclic#3.HandlingHMI.Safety.Jog[6].ShCircPlug" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0506,Cyclic#3.HandlingHMI.Safety.JogBay[3].Plugged" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0102,Cyclic#3.HandlingHMI.Safety.JogBay[1].Plugged" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0910,Cyclic#3.HandlingHMI.Safety.Jog[3].Plugged" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1314,Cyclic#3.HandlingHMI.Safety.Jog[7].Plugged" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1718,diJogShCircStop" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0506,Cyclic#3.HandlingHMI.Safety.JogBay[3].ShCircPlug" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1920,Cyclic#3.HandlingHMI.Safety.Jog[8].Plugged" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1920,Cyclic#3.HandlingHMI.Safety.Jog[8].ShCircPlug" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0102,Cyclic#3.HandlingHMI.Safety.JogBay[1].ShCircPlug" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0708,Cyclic#3.HandlingHMI.Safety.Jog[2].Plugged" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1718,diJogStopPressed" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0304,Cyclic#3.HandlingHMI.Safety.JogBay[2].Plugged" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0500A3_1" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0910,Cyclic#3.HandlingHMI.Safety.Jog[3].ShCircPlug" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1112,Cyclic#3.HandlingHMI.Safety.Jog[6].Plugged" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0304,Cyclic#3.HandlingHMI.Safety.JogBay[2].ShCircPlug" />
+      </NodeDescription>
+      <ChannelConfiguration />
+    </SafetyNode>
+    <SafetyNode SAddr="102">
+      <DeviceDescription Module="X20SI9100_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SI9100\1.10.9.1\OSDD\\X20SI9100_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Input" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST100.IF1.ST4" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:47:42" />
+        <Info Name="AS_Name" Value="X20SI9100_0500A3.2" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital In, 20xE, 24V" />
+        <Info Name="Description-en" Value="X20 Safe Digital In, 20xI, 24V" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1920,Handling:GuardBay[3].siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1112,Handling:Guard10.siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1314,Handling:Guard11.siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1516,Handling:GuardBay[1].siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1314,Handling:Guard11.siSafe" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0102,Handling:Guard1.siSafe" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0500A3_2" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0910,Handling:Guard9.siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0102,Handling:Guard1.siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0304,Handling:Guard2.siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0506,Handling:Guard3.siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1718,Handling:GuardBay[2].siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1920,Handling:GuardBay[3].siSafe" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0304,Handling:Guard2.siSafe" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1516,Handling:GuardBay[1].siSafe" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0708,Handling:Guard7.siSafe" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1718,Handling:GuardBay[2].siSafe" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0708,Handling:Guard7.siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1112,Handling:Guard10.siSafe" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0910,Handling:Guard9.siSafe" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0506,Handling:Guard3.siSafe" />
+      </NodeDescription>
+      <ChannelConfiguration />
+    </SafetyNode>
+    <SafetyNode SAddr="103">
+      <DeviceDescription Module="X20SI9100_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SI9100\1.10.9.1\OSDD\\X20SI9100_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Input" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST100.IF1.ST5" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:47:42" />
+        <Info Name="AS_Name" Value="X20SI9100_0500A4" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital In, 20xE, 24V" />
+        <Info Name="Description-en" Value="X20 Safe Digital In, 20xI, 24V" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0500A4" />
+        <Info Name="AsVariable" Value="SafeDigitalInput15,siDoorKey[6]" />
+        <Info Name="AsVariable" Value="SafeDigitalInput14,siDoorKey[3]" />
+        <Info Name="AsVariable" Value="SafeDigitalInput20,siJogMode" />
+        <Info Name="AsVariable" Value="SafeDigitalInput13,siDoorKey[2]" />
+      </NodeDescription>
+      <ChannelConfiguration />
+    </SafetyNode>
+    <SafetyNode SAddr="105">
+      <DeviceDescription Module="X20SO6300_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SO6300\1.10.9.1\OSDD\\X20SO6300_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Output" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST100.IF1.ST7" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:02:04" />
+        <Info Name="AS_Name" Value="X20SO6300_0500A6" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital Out, 6xA, 24 V, 0.2 A" />
+        <Info Name="Description-en" Value="X20 Safe Digital Out, 6xO, 24 V, 0.2 A" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0500A6" />
+        <Info Name="AsVariable" Value="DigitalOutput03,HeadLift:doBack" />
+        <Info Name="AsVariable" Value="PhysicalStateChannel05,soCoderSafeCh1" />
+        <Info Name="AsVariable" Value="DigitalOutput02,HeadLift:doFwd" />
+        <Info Name="AsVariable" Value="PhysicalStateChannel06,soCoderSafeCh2" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="1" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="2" IsSafe="false" />
+        </DataTransport>
+        <ChannelGroup id="General">
+          <Channel id="PhysicalStateChannel01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel03">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel04">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel05">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel06">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="106">
+      <DeviceDescription Module="X20SO6300_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SO6300\1.10.9.1\OSDD\\X20SO6300_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Output" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST100.IF1.ST8" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:02:04" />
+        <Info Name="AS_Name" Value="X20SO6300_0500A6.1" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital Out, 6xA, 24 V, 0.2 A" />
+        <Info Name="Description-en" Value="X20 Safe Digital Out, 6xO, 24 V, 0.2 A" />
+        <Info Name="AsVariable" Value="DigitalOutput02,Handling:Guard2.doUnlock" />
+        <Info Name="AsVariable" Value="DigitalOutput03,Handling:Guard3.doUnlock" />
+        <Info Name="AsVariable" Value="PhysicalStateChannel04,Handling:Guard7.soSafe" />
+        <Info Name="AsVariable" Value="DigitalOutput01,Handling:Guard1.doUnlock" />
+        <Info Name="AsVariable" Value="PhysicalStateChannel05,Handling:Guard9.soSafe" />
+        <Info Name="AsVariable" Value="PhysicalStateChannel02,Handling:Guard2.soSafe" />
+        <Info Name="AsVariable" Value="PhysicalStateChannel06,Handling:Guard10.soSafe" />
+        <Info Name="AsVariable" Value="DigitalOutput06,Handling:Guard10.doUnlock" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0500A6_1" />
+        <Info Name="AsVariable" Value="PhysicalStateChannel01,Handling:Guard1.soSafe" />
+        <Info Name="AsVariable" Value="DigitalOutput04,Handling:Guard7.doUnlock" />
+        <Info Name="AsVariable" Value="DigitalOutput05,Handling:Guard9.doUnlock" />
+        <Info Name="AsVariable" Value="PhysicalStateChannel03,Handling:Guard3.soSafe" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="1" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="2" IsSafe="false" />
+        </DataTransport>
+        <ChannelGroup id="General">
+          <Channel id="PhysicalStateChannel01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel03">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel04">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel05">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel06">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="107">
+      <DeviceDescription Module="X20SO6300_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SO6300\1.10.9.1\OSDD\\X20SO6300_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Output" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST100.IF1.ST9" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:02:04" />
+        <Info Name="AS_Name" Value="X20SO6300_0500A6.2" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital Out, 6xA, 24 V, 0.2 A" />
+        <Info Name="Description-en" Value="X20 Safe Digital Out, 6xO, 24 V, 0.2 A" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0500A6_2" />
+        <Info Name="AsVariable" Value="PhysicalStateChannel01,Handling:Guard11.soSafe" />
+        <Info Name="AsVariable" Value="DigitalOutput01,Handling:Guard11.doUnlock" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="1" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="2" IsSafe="false" />
+        </DataTransport>
+        <ChannelGroup id="General">
+          <Channel id="PhysicalStateChannel01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel03">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel04">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel05">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel06">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="108">
+      <DeviceDescription Module="X20SO6300_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SO6300\1.10.9.1\OSDD\\X20SO6300_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Output" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST100.IF1.ST10" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:02:04" />
+        <Info Name="AS_Name" Value="X20SO6300_0500A7" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital Out, 6xA, 24 V, 0.2 A" />
+        <Info Name="Description-en" Value="X20 Safe Digital Out, 6xO, 24 V, 0.2 A" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0500A7" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="1" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="2" IsSafe="false" />
+        </DataTransport>
+        <ChannelGroup id="General">
+          <Channel id="PhysicalStateChannel01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel03">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel04">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel05">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel06">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="109">
+      <DeviceDescription Module="X20SO6300_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SO6300\1.10.9.1\OSDD\\X20SO6300_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Output" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST100.IF1.ST11" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:02:04" />
+        <Info Name="AS_Name" Value="X20SO6300_0500A7.1" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital Out, 6xA, 24 V, 0.2 A" />
+        <Info Name="Description-en" Value="X20 Safe Digital Out, 6xO, 24 V, 0.2 A" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0500A7_1" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="1" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="2" IsSafe="false" />
+        </DataTransport>
+        <ChannelGroup id="General">
+          <Channel id="PhysicalStateChannel01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel03">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel04">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel05">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel06">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="110">
+      <DeviceDescription Module="X20SO6300_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SO6300\1.10.9.1\OSDD\\X20SO6300_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Output" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST100.IF1.ST12" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:02:04" />
+        <Info Name="AS_Name" Value="X20SO6300_0500A7.2" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital Out, 6xA, 24 V, 0.2 A" />
+        <Info Name="Description-en" Value="X20 Safe Digital Out, 6xO, 24 V, 0.2 A" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0500A7_2" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="1" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="2" IsSafe="false" />
+        </DataTransport>
+        <ChannelGroup id="General">
+          <Channel id="PhysicalStateChannel01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel03">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel04">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel05">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel06">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="120">
+      <DeviceDescription Module="X20SI9100_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SI9100\1.10.9.1\OSDD\\X20SI9100_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Input" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST120.IF1.ST2" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:47:42" />
+        <Info Name="AS_Name" Value="X20SI9100_0501A2.1" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital In, 20xE, 24V" />
+        <Info Name="Description-en" Value="X20 Safe Digital In, 20xI, 24V" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1314,Cyclic#3.HandlingHMI.Safety.JogBay[4].ShCircPlug" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1516,Cyclic#3.HandlingHMI.Safety.JogBay[5].ShCircPlug" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0506,Handling:GuardBay[4].siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0304,Cyclic#3.HandlingHMI.Safety.EmgyBay[5].ShortCircuit" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1718,diJogShCircStopBay4_5" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0102,Cyclic#3.HandlingHMI.Safety.EmgyBay[4].ShortCircuit" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1718,diJogStopPressedBay4_5" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1314,Cyclic#3.HandlingHMI.Safety.JogBay[4].Plugged" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0708,Handling:GuardBay[5].siSafe" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0304,Cyclic#3.HandlingHMI.Safety.EmgyBay[5].Pressed" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0501A2_1" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1516,Cyclic#3.HandlingHMI.Safety.JogBay[5].Plugged" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0708,Handling:GuardBay[5].siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0506,Handling:GuardBay[4].siSafe" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0102,Cyclic#3.HandlingHMI.Safety.EmgyBay[4].Pressed" />
+      </NodeDescription>
+      <ChannelConfiguration />
+    </SafetyNode>
+    <SafetyNode SAddr="125">
+      <DeviceDescription Module="X20SO6300_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SO6300\1.10.9.1\OSDD\\X20SO6300_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Output" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST120.IF1.ST3" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:02:04" />
+        <Info Name="AS_Name" Value="X20SO6300_0501A3.1" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital Out, 6xA, 24 V, 0.2 A" />
+        <Info Name="Description-en" Value="X20 Safe Digital Out, 6xO, 24 V, 0.2 A" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0501A3_1" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="1" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="2" IsSafe="false" />
+        </DataTransport>
+        <ChannelGroup id="General">
+          <Channel id="PhysicalStateChannel01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel03">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel04">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel05">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel06">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="126">
+      <DeviceDescription Module="X20SO6300_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SO6300\1.10.9.1\OSDD\\X20SO6300_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Output" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST120.IF1.ST4" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:02:04" />
+        <Info Name="AS_Name" Value="X20SO6300_0501A3.2" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital Out, 6xA, 24 V, 0.2 A" />
+        <Info Name="Description-en" Value="X20 Safe Digital Out, 6xO, 24 V, 0.2 A" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0501A3_2" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="1" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="2" IsSafe="false" />
+        </DataTransport>
+        <ChannelGroup id="General">
+          <Channel id="PhysicalStateChannel01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel03">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel04">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel05">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel06">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="130">
+      <DeviceDescription Module="X20SI9100_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SI9100\1.10.9.1\OSDD\\X20SI9100_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Input" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST10.IF1.ST2" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:47:42" />
+        <Info Name="AS_Name" Value="X20SI9100_0410A3" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital In, 20xE, 24V" />
+        <Info Name="Description-en" Value="X20 Safe Digital In, 20xI, 24V" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0708,Cyclic#3.HandlingHMI.Safety.Jog[5].ShCircPlug" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1516,Cyclic#3.HandlingHMI.Safety.Emergency[5].ShortCircuit" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1314,Cyclic#3.HandlingHMI.Safety.Emergency[4].ShortCircuit" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0506,Cyclic#3.HandlingHMI.Safety.Jog[4].ShCircPlug" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0304,Handling:Guard6.siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0102,Handling:Guard5.siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1314,Cyclic#3.HandlingHMI.Safety.Emergency[4].Pressed" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0708,Cyclic#3.HandlingHMI.Safety.Jog[5].Plugged" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0304,Handling:Guard6.siSafe" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0410A3" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1516,Cyclic#3.HandlingHMI.Safety.Emergency[5].Pressed" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk1112,diJogShCircStopOp4_5" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput1112,diJogStopPressedOp4_5" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0506,Cyclic#3.HandlingHMI.Safety.Jog[4].Plugged" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0102,Handling:Guard5.siSafe" />
+      </NodeDescription>
+      <ChannelConfiguration />
+    </SafetyNode>
+    <SafetyNode SAddr="131">
+      <DeviceDescription Module="X20SI4100_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SI4100\1.10.9.1\OSDD\\X20SI4100_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Input" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST10.IF1.ST3" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:47:42" />
+        <Info Name="AS_Name" Value="X20SI4100_0410A3.1" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X20 Safe Digital In, 4xE, 24V" />
+        <Info Name="Description-en" Value="X20 Safe Digital In, 4xI, 24V" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0410A3_1" />
+      </NodeDescription>
+      <ChannelConfiguration />
+    </SafetyNode>
+    <SafetyNode SAddr="135">
+      <DeviceDescription Module="X20SO6530_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SO6530\1.10.2.1\OSDD\\X20SO6530_1_10_2_1.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Output" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST10.IF1.ST4" />
+        <Info Name="HWC_Revision" Value="1.10.2.1" />
+        <Info Name="HWC_LastEdit" Value="15/09/2020 13:47:30" />
+        <Info Name="AS_Name" Value="X20SO6530_0410A3.2" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.10" />
+        <Info Name="Description-de" Value="X20 Safe Digital 6xA Relais" />
+        <Info Name="Description-en" Value="X20 Safe Digital 6xO Relay" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0410A3_2" />
+        <Info Name="AsVariable" Value="PhysicalStateOutput02,Handling:Guard6.soSafe" />
+        <Info Name="AsVariable" Value="DigitalOutput01,Handling:Guard5.doUnlock" />
+        <Info Name="AsVariable" Value="DigitalOutput02,Handling:Guard6.doUnlock" />
+        <Info Name="AsVariable" Value="PhysicalStateOutput01,Handling:Guard5.soSafe" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo1" Direction="Output" OctetSize="1" IsSafe="false" />
+          <GenericTransport Name="PDOo2" Direction="Output" OctetSize="1" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="1" IsSafe="false" />
+        </DataTransport>
+        <ChannelGroup id="Output 01-06">
+          <Channel id="PhysicalStateOutput01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateOutput02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateOutput03">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateOutput04">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateOutput05">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateOutput06">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="140">
+      <DeviceDescription Module="X20SC0806_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SC0806\1.10.9.1\OSDD\\X20SC0806_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Input" />
+        <Classification Type="Output" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST4.IF1.ST4" />
+        <Info Name="HWC_Revision" Value="1.10.9.1" />
+        <Info Name="HWC_LastEdit" Value="26/04/2019 14:40:00" />
+        <Info Name="AS_Name" Value="X20SC0806_0420A3.2" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.7" />
+        <Info Name="Description-de" Value="X20 Safe Mischmodul, 8xE 24V, 6xA 24V 0.2A" />
+        <Info Name="Description-en" Value="X20 Safe Combined Module, 8xI 24V, 6xO 24V 0.2A" />
+        <Info Name="AsVariable" Value="PhysicalStateChannel02,IBB:soPSUSafeCh2" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_0420A3_2" />
+        <Info Name="AsVariable" Value="PhysicalStateChannel01,IBB:soPSUSafeCh1" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="1" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="1" IsSafe="false" />
+        </DataTransport>
+        <ChannelGroup id="General">
+          <Channel id="PhysicalStateChannel01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel03">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel04">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel05">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+          <Channel id="PhysicalStateChannel06">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="180">
+      <DeviceDescription Module="X67SI8103_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X67SI8103\1.10.11.0\OSDD\\X67SI8103_1_10_11_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Input" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST100.IF1.ST14" />
+        <Info Name="HWC_Revision" Value="1.10.11.0" />
+        <Info Name="HWC_LastEdit" Value="21/09/2020 07:50:18" />
+        <Info Name="AS_Name" Value="X67SI8103_6575A1" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X67 Safe Digital In, 8xE, 24V" />
+        <Info Name="Description-en" Value="X67 Safe Digital In, 8xI, 24V" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0304,Handling:PresenceBay2.siChannelOk" />
+        <Info Name="AsVariable" Value="DigitalInput01,Handling:PresenceBay1.diDiag" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0102,Handling:PresenceBay1.siChannelOk" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0102,Handling:PresenceBay1.siSafe" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_6575A1" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0304,Handling:PresenceBay2.siSafe" />
+        <Info Name="AsVariable" Value="DigitalInput02,Handling:PresenceBay2.diDiag" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="2" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="2" IsSafe="false" />
+        </DataTransport>
+        <ChannelGroup id="Connector 1">
+          <Channel id="DigitalInput01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="Connector 2">
+          <Channel id="DigitalInput02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="Connector 1">
+          <Channel id="DigitalOutput01OK">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="Connector 2">
+          <Channel id="DigitalOutput02OK">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="Connector 1">
+          <Channel id="PhysicalStateOutput01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="Connector 2">
+          <Channel id="PhysicalStateOutput02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="Connector 1">
+          <Channel id="DigitalOutput01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOo" Index="0x00" />
+            </DataValue>
+            <VendorInfo>Enabled="false"</VendorInfo>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="Connector 2">
+          <Channel id="DigitalOutput02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOo" Index="0x00" />
+            </DataValue>
+            <VendorInfo>Enabled="false"</VendorInfo>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="181">
+      <DeviceDescription Module="X67SI8103_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X67SI8103\1.10.11.0\OSDD\\X67SI8103_1_10_11_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Input" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST100.IF1.ST15" />
+        <Info Name="HWC_Revision" Value="1.10.11.0" />
+        <Info Name="HWC_LastEdit" Value="21/09/2020 07:50:18" />
+        <Info Name="AS_Name" Value="X67SI8103_6575A3" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.5" />
+        <Info Name="Description-de" Value="X67 Safe Digital In, 8xE, 24V" />
+        <Info Name="Description-en" Value="X67 Safe Digital In, 8xI, 24V" />
+        <Info Name="AsVariable" Value="ModuleOk,HandHmi:ModuleOk_6575A3" />
+        <Info Name="AsVariable" Value="SafeTwoChannelInput0102,Handling:PresenceBay3.siSafe" />
+        <Info Name="AsVariable" Value="SafeTwoChannelOk0102,Handling:PresenceBay3.siChannelOk" />
+        <Info Name="AsVariable" Value="DigitalInput01,Handling:PresenceBay3.diDiag" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="2" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="2" IsSafe="false" />
+        </DataTransport>
+        <ChannelGroup id="Connector 1">
+          <Channel id="DigitalInput01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="Connector 2">
+          <Channel id="DigitalInput02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="Connector 1">
+          <Channel id="DigitalOutput01OK">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="Connector 2">
+          <Channel id="DigitalOutput02OK">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="Connector 1">
+          <Channel id="PhysicalStateOutput01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="Connector 2">
+          <Channel id="PhysicalStateOutput02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOi" Index="0x00" />
+            </DataValue>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="Connector 1">
+          <Channel id="DigitalOutput01">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOo" Index="0x00" />
+            </DataValue>
+            <VendorInfo>Enabled="false"</VendorInfo>
+          </Channel>
+        </ChannelGroup>
+        <ChannelGroup id="Connector 2">
+          <Channel id="DigitalOutput02">
+            <DataValue Type="Boolean">
+              <Transport Name="PDOo" Index="0x00" />
+            </DataValue>
+            <VendorInfo>Enabled="false"</VendorInfo>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="202">
+      <DeviceDescription Module="8BVSV2SAFE1-1_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\8BVSV2SAFE1-1\1.10.3.0\OSDD\\8BVSV2SAFE1-1.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Motion" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST202.SS1" />
+        <Info Name="HWC_Revision" Value="1.10.3.0" />
+        <Info Name="HWC_LastEdit" Value="21/09/2020 07:50:02" />
+        <Info Name="AS_Name" Value="Carousel_Safety" />
+        <Info Name="AxisName" Value="gAxCar" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.3" />
+        <Info Name="Description-de" Value="SafeMC Modul" />
+        <Info Name="Description-en" Value="SafeMC module" />
+        <Info Name="Description-fr" Value="SafeMC module" />
+        <Info Name="AsVariable" Value="Operational,Carousel:diOperational" />
+        <Info Name="AsVariable" Value="NotErrENC,Carousel:diNotErrEnc" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="0" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="0" IsSafe="false" />
+        </DataTransport>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="203">
+      <DeviceDescription Module="8BVSV2SAFE1-1_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\8BVSV2SAFE1-1\1.10.3.0\OSDD\\8BVSV2SAFE1-1.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Motion" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST203.SS1" />
+        <Info Name="HWC_Revision" Value="1.10.3.0" />
+        <Info Name="HWC_LastEdit" Value="21/09/2020 07:50:02" />
+        <Info Name="AS_Name" Value="Belt_Safety" />
+        <Info Name="AxisName" Value="gAxBelt" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.3" />
+        <Info Name="Description-de" Value="SafeMC Modul" />
+        <Info Name="Description-en" Value="SafeMC module" />
+        <Info Name="Description-fr" Value="SafeMC module" />
+        <Info Name="AsVariable" Value="Operational,Belt:diOperational" />
+        <Info Name="AsVariable" Value="NotErrENC,Belt:diNotErrEnc" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="0" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="0" IsSafe="false" />
+        </DataTransport>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="204">
+      <DeviceDescription Module="8BVSV2SAFE1-1_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\8BVSV2SAFE1-1\1.10.3.0\OSDD\\8BVSV2SAFE1-1.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Motion" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST204.SS1" />
+        <Info Name="HWC_Revision" Value="1.10.3.0" />
+        <Info Name="HWC_LastEdit" Value="21/09/2020 07:50:02" />
+        <Info Name="AS_Name" Value="Star1In_Safety" />
+        <Info Name="AxisName" Value="gAxStar1In" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.3" />
+        <Info Name="Description-de" Value="SafeMC Modul" />
+        <Info Name="Description-en" Value="SafeMC module" />
+        <Info Name="Description-fr" Value="SafeMC module" />
+        <Info Name="AsVariable" Value="Operational,Star1In:diOperational" />
+        <Info Name="AsVariable" Value="NotErrENC,Star1In:diNotErrEnc" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="0" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="0" IsSafe="false" />
+        </DataTransport>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="205">
+      <DeviceDescription Module="8BVSV2SAFE1-1_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\8BVSV2SAFE1-1\1.10.3.0\OSDD\\8BVSV2SAFE1-1.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Motion" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST204.SS2" />
+        <Info Name="HWC_Revision" Value="1.10.3.0" />
+        <Info Name="HWC_LastEdit" Value="21/09/2020 07:50:02" />
+        <Info Name="AS_Name" Value="Star1Out_Safety" />
+        <Info Name="AxisName" Value="gAxStar1Out" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.3" />
+        <Info Name="Description-de" Value="SafeMC Modul" />
+        <Info Name="Description-en" Value="SafeMC module" />
+        <Info Name="Description-fr" Value="SafeMC module" />
+        <Info Name="AsVariable" Value="Operational,Star1Out:diOperational" />
+        <Info Name="AsVariable" Value="NotErrENC,Star1Out:diNotErrEnc" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="0" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="0" IsSafe="false" />
+        </DataTransport>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="206">
+      <DeviceDescription Module="8BVSV2SAFE1-1_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\8BVSV2SAFE1-1\1.10.3.0\OSDD\\8BVSV2SAFE1-1.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Motion" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST206.SS1" />
+        <Info Name="HWC_Revision" Value="1.10.3.0" />
+        <Info Name="HWC_LastEdit" Value="21/09/2020 07:50:02" />
+        <Info Name="AS_Name" Value="Star2In_Safety" />
+        <Info Name="AxisName" Value="gAxStar2In" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.3" />
+        <Info Name="Description-de" Value="SafeMC Modul" />
+        <Info Name="Description-en" Value="SafeMC module" />
+        <Info Name="Description-fr" Value="SafeMC module" />
+        <Info Name="AsVariable" Value="Operational,Star2In:diOperational" />
+        <Info Name="AsVariable" Value="NotErrENC,Star2In:diNotErrEnc" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="0" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="0" IsSafe="false" />
+        </DataTransport>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="207">
+      <DeviceDescription Module="8BVSV2SAFE1-1_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\8BVSV2SAFE1-1\1.10.3.0\OSDD\\8BVSV2SAFE1-1.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Motion" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST206.SS2" />
+        <Info Name="HWC_Revision" Value="1.10.3.0" />
+        <Info Name="HWC_LastEdit" Value="21/09/2020 07:50:02" />
+        <Info Name="AS_Name" Value="Star2Out_Safety" />
+        <Info Name="AxisName" Value="gAxStar2Out" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.3" />
+        <Info Name="Description-de" Value="SafeMC Modul" />
+        <Info Name="Description-en" Value="SafeMC module" />
+        <Info Name="Description-fr" Value="SafeMC module" />
+        <Info Name="AsVariable" Value="Operational,Star2Out:diOperational" />
+        <Info Name="AsVariable" Value="NotErrENC,Star2Out:diNotErrEnc" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="0" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="0" IsSafe="false" />
+        </DataTransport>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="208">
+      <DeviceDescription Module="8BVSV2SAFE1-1_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\8BVSV2SAFE1-1\1.10.3.0\OSDD\\8BVSV2SAFE1-1.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Motion" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST208.SS1" />
+        <Info Name="HWC_Revision" Value="1.10.3.0" />
+        <Info Name="HWC_LastEdit" Value="21/09/2020 07:50:02" />
+        <Info Name="AS_Name" Value="Worm_Safety" />
+        <Info Name="AxisName" Value="gAxWorm" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.3" />
+        <Info Name="Description-de" Value="SafeMC Modul" />
+        <Info Name="Description-en" Value="SafeMC module" />
+        <Info Name="Description-fr" Value="SafeMC module" />
+        <Info Name="AsVariable" Value="Operational,Worm:diOperational" />
+        <Info Name="AsVariable" Value="NotErrENC,Worm:diNotErrEnc" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="0" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="0" IsSafe="false" />
+        </DataTransport>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="209">
+      <DeviceDescription Module="8BVSV2SAFE1-1_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\8BVSV2SAFE1-1\1.10.3.0\OSDD\\8BVSV2SAFE1-1.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Motion" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST209.SS1" />
+        <Info Name="HWC_Revision" Value="1.10.3.0" />
+        <Info Name="HWC_LastEdit" Value="21/09/2020 07:50:02" />
+        <Info Name="AS_Name" Value="Worm2_Safety" />
+        <Info Name="AxisName" Value="gAxWorm2" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.3" />
+        <Info Name="Description-de" Value="SafeMC Modul" />
+        <Info Name="Description-en" Value="SafeMC module" />
+        <Info Name="Description-fr" Value="SafeMC module" />
+        <Info Name="AsVariable" Value="Operational,Worm2:diOperational" />
+        <Info Name="AsVariable" Value="NotErrENC,Worm2:diNotErrEnc" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="0" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="0" IsSafe="false" />
+        </DataTransport>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="210">
+      <DeviceDescription Module="8BVSV2SAFE1-1_110" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\8BVSV2SAFE1-1\1.10.3.0\OSDD\\8BVSV2SAFE1-1.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Motion" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Info Name="Interface" Value="IF3.ST210.SS1" />
+        <Info Name="HWC_Revision" Value="1.10.3.0" />
+        <Info Name="HWC_LastEdit" Value="21/09/2020 07:50:02" />
+        <Info Name="AS_Name" Value="WormOut_Safety" />
+        <Info Name="AxisName" Value="gAxWormOut" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.3" />
+        <Info Name="Description-de" Value="SafeMC Modul" />
+        <Info Name="Description-en" Value="SafeMC module" />
+        <Info Name="Description-fr" Value="SafeMC module" />
+        <Info Name="AsVariable" Value="Operational,WormOut:diOperational" />
+        <Info Name="AsVariable" Value="NotErrENC,WormOut:diNotErrEnc" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <DataTransport>
+          <GenericTransport Name="PDOo" Direction="Output" OctetSize="0" IsSafe="false" />
+          <GenericTransport Name="PDOi" Direction="Input" OctetSize="0" IsSafe="false" />
+        </DataTransport>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="211">
+      <DeviceDescription Module="X20SLX402_110.Source_8Byte" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SLX402\1.10.9.0\OSDD\\X20SLX402_1_10_9_0.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="Digital" />
+        <Classification Type="Input" />
+        <Classification Type="Output" />
+        <Classification Type="PLC" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Classification Type="VendorSpecific">IO</Classification>
+        <Classification Type="VendorSpecific">Combined</Classification>
+        <Info Name="ExternalConfig" Value="1" />
+        <Info Name="Interface" Value="HotMeltAux.IF6.ST5" />
+        <Info Name="HWC_Revision" Value="1.10.9.0" />
+        <Info Name="HWC_LastEdit" Value="18/10/2018 08:59:34" />
+        <Info Name="AS_Name" Value="X20SLX402_0395A4.3" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.10" />
+        <Info Name="UsedAsSource" Value="1" />
+        <Info Name="ConnectionID" Value="5" />
+        <Info Name="ConnectedSL" Value="22" />
+        <Info Name="ExtendedSourceSL" Value="1" />
+        <Info Name="Description-de" Value="X20 SafeLOGIC Compact, 4xE 24V, 2xA 24V 0.2A" />
+        <Info Name="Description-en" Value="X20 SafeLOGIC Compact, 4xI 24V, 2xO 24V 0.2A" />
+        <Info Name="AsVariable" Value="BOOL003,gEmergency" />
+        <Info Name="AsVariable" Value="BOOL032,gAxStar1OutErr" />
+        <Info Name="AsVariable" Value="BOOL004,gMotionIsSafe" />
+        <Info Name="AsVariable" Value="BOOL104,gEnableModeChange" />
+        <Info Name="AsVariable" Value="BOOL039,gPeninsulaSafeCommOk" />
+        <Info Name="AsVariable" Value="BOOL016,Handling:Guard5.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL049,Handling:Guard12.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL015,Handling:Guard4.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL010,gErrManyJog" />
+        <Info Name="AsVariable" Value="BOOL018,Handling:Guard7.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL031,gAxStar2InErr" />
+        <Info Name="AsVariable" Value="BOOL028,gAxCarouselErr" />
+        <Info Name="AsVariable" Value="ModuleID,SafetyCtrl:SafetyControl.Par.SafePlcModuleIDSl" />
+        <Info Name="AsVariable" Value="BOOL050,Handling:Guard13.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL033,gAxStar2OutErr" />
+        <Info Name="AsVariable" Value="BOOL005,gMotionIsEnabled" />
+        <Info Name="AsVariable" Value="BOOL034,gAxWormErr" />
+        <Info Name="AsVariable" Value="BOOL021,gBayEmgy" />
+        <Info Name="AsVariable" Value="BOOL017,Handling:Guard6.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL046,Handling:Guard9.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL012,Handling:Guard1.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL019,Handling:Guard8.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL029,gAxBeltErr" />
+        <Info Name="AsVariable" Value="BOOL035,gAxWorm2Err" />
+        <Info Name="AsVariable" Value="BOOL038,gPeninsulaGuardsOk" />
+        <Info Name="AsVariable" Value="BOOL048,Handling:Guard11.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL009,gJogCmd" />
+        <Info Name="AsVariable" Value="BOOL030,gAxStar1InErr" />
+        <Info Name="AsVariable" Value="BOOL002,gSafeAir" />
+        <Info Name="AsVariable" Value="BOOL102,gEnableMotion" />
+        <Info Name="AsVariable" Value="BOOL001,gSafetyRunning" />
+        <Info Name="AsVariable" Value="BOOL101,gResetSafety" />
+        <Info Name="AsVariable" Value="BOOL036,gAxWormOutErr" />
+        <Info Name="AsVariable" Value="BOOL047,Handling:Guard10.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL013,Handling:Guard2.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL113,gJogDoorClosed" />
+        <Info Name="AsVariable" Value="BOOL014,Handling:Guard3.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL020,gAllGuardsOk" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <ChannelGroup id="FromSafeLOGIC_BOOL">
+          <Channel id="SL21_C05_SafeBOOL" isSafe="true">
+            <DataValue Type="Boolean">
+              <Transport Name="DataExFromSL" Index="0x00" />
+              <SODPosition Index="0x0" SubIndex="0x00" />
+            </DataValue>
+            <Repetition RangeMax="8" NrOfDigits="3" />
+            <VendorInfo>SL2SLCRC="true"</VendorInfo>
+            <VendorInfo>SL2SL="true"</VendorInfo>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+    <SafetyNode SAddr="212">
+      <DeviceDescription Module="X20SL8101_110.Source_64Byte" minOpenSafetyRelease="1.5"><![CDATA[C:\BrAutomation\AS49\AS\Hardware\Modules\X20SL8101\1.10.10.1\OSDD\\X20SL8101.xosdd]]></DeviceDescription>
+      <NodeDescription>
+        <Classification Type="PLC" />
+        <Classification Type="VendorSpecific">Safe</Classification>
+        <Info Name="ExternalConfig" Value="1" />
+        <Info Name="Interface" Value="PslPeninsula.IF3.ST189" />
+        <Info Name="HWC_Revision" Value="1.10.10.1" />
+        <Info Name="HWC_LastEdit" Value="25/08/2020 15:30:14" />
+        <Info Name="AS_Name" Value="X20SL8101_0390A6" />
+        <Info Name="FirstPublishedSafetyRelease" Value="1.7" />
+        <Info Name="UsedAsSource" Value="1" />
+        <Info Name="ConnectionID" Value="6" />
+        <Info Name="ConnectedSL" Value="23" />
+        <Info Name="ExtendedSourceSL" Value="1" />
+        <Info Name="Description-de" Value="X20 SafeLOGIC, POWERLINK V2, X2X Link, 24V, univ." />
+        <Info Name="Description-en" Value="X20 SafeLOGIC, POWERLINK V2, X2X Link, 24V, univ." />
+        <Info Name="AsVariable" Value="BOOL003,gEmergency" />
+        <Info Name="AsVariable" Value="BOOL032,gAxStar1OutErr" />
+        <Info Name="AsVariable" Value="BOOL004,gMotionIsSafe" />
+        <Info Name="AsVariable" Value="BOOL104,gEnableModeChange" />
+        <Info Name="AsVariable" Value="BOOL039,gPeninsulaSafeCommOk" />
+        <Info Name="AsVariable" Value="BOOL016,Handling:Guard5.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL049,Handling:Guard12.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL015,Handling:Guard4.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL010,gErrManyJog" />
+        <Info Name="AsVariable" Value="BOOL018,Handling:Guard7.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL031,gAxStar2InErr" />
+        <Info Name="AsVariable" Value="BOOL028,gAxCarouselErr" />
+        <Info Name="AsVariable" Value="ModuleID,SafetyCtrl:SafetyControl.Par.SafePlcModuleIDSl" />
+        <Info Name="AsVariable" Value="BOOL050,Handling:Guard13.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL033,gAxStar2OutErr" />
+        <Info Name="AsVariable" Value="BOOL005,gMotionIsEnabled" />
+        <Info Name="AsVariable" Value="BOOL034,gAxWormErr" />
+        <Info Name="AsVariable" Value="BOOL021,gBayEmgy" />
+        <Info Name="AsVariable" Value="BOOL017,Handling:Guard6.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL046,Handling:Guard9.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL012,Handling:Guard1.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL019,Handling:Guard8.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL029,gAxBeltErr" />
+        <Info Name="AsVariable" Value="BOOL035,gAxWorm2Err" />
+        <Info Name="AsVariable" Value="BOOL038,gPeninsulaGuardsOk" />
+        <Info Name="AsVariable" Value="BOOL048,Handling:Guard11.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL009,gJogCmd" />
+        <Info Name="AsVariable" Value="BOOL030,gAxStar1InErr" />
+        <Info Name="AsVariable" Value="BOOL002,gSafeAir" />
+        <Info Name="AsVariable" Value="BOOL102,gEnableMotion" />
+        <Info Name="AsVariable" Value="BOOL001,gSafetyRunning" />
+        <Info Name="AsVariable" Value="BOOL101,gResetSafety" />
+        <Info Name="AsVariable" Value="BOOL036,gAxWormOutErr" />
+        <Info Name="AsVariable" Value="BOOL047,Handling:Guard10.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL013,Handling:Guard2.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL113,gJogDoorClosed" />
+        <Info Name="AsVariable" Value="BOOL014,Handling:Guard3.diUnlockReady" />
+        <Info Name="AsVariable" Value="BOOL020,gAllGuardsOk" />
+      </NodeDescription>
+      <ChannelConfiguration>
+        <ChannelGroup id="FromSafeLOGIC_BOOL">
+          <Channel id="SL21_C06_SafeBOOL" isSafe="true">
+            <DataValue Type="Boolean">
+              <Transport Name="DataExFromSL" Index="0x00" />
+              <SODPosition Index="0x0" SubIndex="0x00" />
+            </DataValue>
+            <Repetition RangeMax="8" NrOfDigits="3" />
+            <VendorInfo>SL2SLCRC="true"</VendorInfo>
+            <VendorInfo>SL2SL="true"</VendorInfo>
+          </Channel>
+        </ChannelGroup>
+      </ChannelConfiguration>
+    </SafetyNode>
+  </Topology>
+</osdd>

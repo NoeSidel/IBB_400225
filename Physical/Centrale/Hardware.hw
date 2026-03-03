@@ -1,0 +1,1079 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.9.3.144 FileVersion="4.9"?>
+<Hardware xmlns="http://br-automation.co.at/AS/Hardware">
+  <Module Name="0AC808.9_0211A8" Type="0AC808.9" Version="1.0.0.0">
+    <Connection Connector="ETH3" TargetModule="Bay4" TargetConnector="PLK1">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="ETH4" TargetModule="Bay5" TargetConnector="PLK1">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="ETH5" TargetModule="0AC808.9_0211A9" TargetConnector="ETH8">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="ETH8" TargetModule="X20BC0083_0501A1" TargetConnector="PLK1">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+  </Module>
+  <Module Name="0AC808.9_0211A9" Type="0AC808.9" Version="1.0.0.0">
+    <Connection Connector="ETH1" TargetModule="X20BC0083_0500A2" TargetConnector="PLK2">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="ETH2" TargetModule="Bay1" TargetConnector="PLK1">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="ETH3" TargetModule="Bay2" TargetConnector="PLK1">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="ETH4" TargetModule="Bay3" TargetConnector="PLK1">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="ETH5" TargetModule="ConveyorOUT_0280U0" TargetConnector="PLK1">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="ETH6" TargetModule="PSU_0350G0" TargetConnector="PLK1">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="ETH8" TargetModule="0AC808.9_0211A8" TargetConnector="ETH5">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+  </Module>
+  <Module Name="Bay1" Type="epl_icn" Version="1.3.3.0">
+    <Connection Connector="PLK1" TargetModule="0AC808.9_0211A9" TargetConnector="ETH2" NodeNumber="5">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="RefConfiguration" Value="Bay1" />
+    <Parameter ID="RefInterface" Value="EPL_Labeller.IF1" />
+  </Module>
+  <Module Name="Bay2" Type="epl_icn" Version="1.3.3.0">
+    <Connection Connector="PLK1" TargetModule="0AC808.9_0211A9" TargetConnector="ETH3" NodeNumber="6">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="RefConfiguration" Value="Bay2" />
+    <Parameter ID="RefInterface" Value="EPL_Labeller.IF1" />
+  </Module>
+  <Module Name="Bay3" Type="epl_icn" Version="1.3.3.0">
+    <Connection Connector="PLK1" TargetModule="0AC808.9_0211A9" TargetConnector="ETH4" NodeNumber="7">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="RefConfiguration" Value="Bay3" />
+    <Parameter ID="RefInterface" Value="EPL_Labeller.IF1" />
+  </Module>
+  <Module Name="Bay4" Type="epl_icn" Version="1.3.3.0">
+    <Connection Connector="PLK1" TargetModule="0AC808.9_0211A8" TargetConnector="ETH3" NodeNumber="8">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="RefConfiguration" Value="Bay4" />
+    <Parameter ID="RefInterface" Value="EPL_Labeller.IF1" />
+  </Module>
+  <Module Name="Bay5" Type="epl_icn" Version="1.3.3.0">
+    <Connection Connector="PLK1" TargetModule="0AC808.9_0211A8" TargetConnector="ETH4" NodeNumber="9">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="RefConfiguration" Value="Bay5" />
+    <Parameter ID="RefInterface" Value="EPL_Labeller.IF1" />
+  </Module>
+  <Module Name="Belt_Safety" Type="8BVSV2SAFE1-1" Version="1.10.3.0">
+    <Connection Connector="SS" TargetModule="Motion_0350U3.1" TargetConnector="SS1" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="203" />
+  </Module>
+  <Module Name="Carousel_Safety" Type="8BVSV2SAFE1-1" Version="1.10.3.0">
+    <Connection Connector="SS" TargetModule="Motion_0350U3" TargetConnector="SS1" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="202" />
+  </Module>
+  <Module Name="ConveyorIN_0282U0" Type="FBE.0x0200008d_FCD302_09" Version="1.00" OrderNumber="FCD-302">
+    <Connection Connector="PLK1" TargetModule="ConveyorOUT_0280U0" TargetConnector="PLK2" NodeNumber="230">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="Gateway" TargetConnector="PLK1" NodeNumber="230">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="p2643_direction" Value="ro" />
+    <Parameter ID="p2645_direction" Value="ro" />
+    <Parameter ID="p2690_direction" Value="wo" />
+    <Parameter ID="p2692_direction" Value="wo" />
+    <Parameter ID="p2002_value" Value="1" />
+    <Parameter ID="p20D2_value" Value="0" />
+    <Parameter ID="p212C_value" Value="0" />
+    <Parameter ID="p2200_value" Value="0" />
+  </Module>
+  <Module Name="ConveyorOUT_0280U0" Type="FBE.0x0200008d_FCD302_09" Version="1.00" OrderNumber="FCD-302">
+    <Connection Connector="PLK1" TargetModule="0AC808.9_0211A9" TargetConnector="ETH5" NodeNumber="231">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="ConveyorIN_0282U0" TargetConnector="PLK1" NodeNumber="231">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="p2643_direction" Value="ro" />
+    <Parameter ID="p2645_direction" Value="ro" />
+    <Parameter ID="p2690_direction" Value="wo" />
+    <Parameter ID="p2692_direction" Value="wo" />
+    <Parameter ID="p2002_value" Value="1" />
+    <Parameter ID="p20D2_value" Value="0" />
+    <Parameter ID="p212C_value" Value="0" />
+    <Parameter ID="p2200_value" Value="0" />
+  </Module>
+  <Module Name="Encoder_Coder" Type="8BAC0133.000-1" Version="2.2.0.0">
+    <Connection Connector="SS" TargetModule="Motion_0350U5" TargetConnector="SS2" />
+    <Parameter ID="SCALE_ENCOD_INCR" Value="1024" Description="Value set at runtime" />
+    <Parameter ID="SCALE_LOAD_UNITS" Description="Value set at runtime" />
+    <Parameter ID="ENCOD_OUT_PARID" Description="Value set at runtime" />
+  </Module>
+  <Module Name="Encoder_LabelCheck" Type="8BAC0133.000-1" Version="2.2.0.0">
+    <Connection Connector="SS" TargetModule="Motion_0350U3" TargetConnector="SS2" />
+    <Parameter ID="SCALE_ENCOD_INCR" Value="1024" Description="Value set at runtime" />
+    <Parameter ID="SCALE_LOAD_UNITS" Description="Value set at runtime" />
+    <Parameter ID="ENCOD_OUT_PARID" Description="Value set at runtime" />
+  </Module>
+  <Module Name="Gateway" Type="epl_icn" Version="1.3.3.0">
+    <Connection Connector="PLK1" TargetModule="ConveyorIN_0282U0" TargetConnector="PLK2" NodeNumber="190">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="HotmeltReinforcement" TargetConnector="PLK1" NodeNumber="190">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="RefConfiguration" Value="Gateway" />
+    <Parameter ID="RefInterface" Value="EPL_Labeller.IF1" />
+  </Module>
+  <Module Name="HotmeltReinforcement" Type="epl_icn" Version="1.3.3.0">
+    <Connection Connector="PLK1" TargetModule="Gateway" TargetConnector="PLK2" NodeNumber="195">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="PslPeninsula" TargetConnector="PLK1" NodeNumber="195">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="RefConfiguration" Value="HotMeltAux" />
+    <Parameter ID="RefInterface" Value="X20CP1686X.IF3" />
+  </Module>
+  <Module Name="Motion_0350U3" Type="8BVI0055HWSS.000-1" Version="2.3.0.1">
+    <Connection Connector="PLK1" TargetModule="PSU_0350G0" TargetConnector="PLK2" NodeNumber="202">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="Motion_0350U3.1" TargetConnector="PLK1" NodeNumber="202">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="PowerSupply" Value="passive" />
+  </Module>
+  <Module Name="Motion_0350U3.1" Type="8BVI0110HWSS.000-1" Version="2.3.0.1">
+    <Connection Connector="PLK1" TargetModule="Motion_0350U3" TargetConnector="PLK2" NodeNumber="203">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="Motion_0350U4" TargetConnector="PLK1" NodeNumber="203">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="PowerSupply" Value="passive" />
+  </Module>
+  <Module Name="Motion_0350U4" Type="8BVI0028HWDS.000-1" Version="2.3.0.1">
+    <Connection Connector="PLK1" TargetModule="Motion_0350U3.1" TargetConnector="PLK2" NodeNumber="204">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="Motion_0350U4.1" TargetConnector="PLK1" NodeNumber="204">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="PowerSupply" Value="passive" />
+  </Module>
+  <Module Name="Motion_0350U4.1" Type="8BVI0028HWDS.000-1" Version="2.3.0.1">
+    <Connection Connector="PLK1" TargetModule="Motion_0350U4" TargetConnector="PLK2" NodeNumber="206">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="Motion_0350U5" TargetConnector="PLK1" NodeNumber="206">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="PowerSupply" Value="passive" />
+  </Module>
+  <Module Name="Motion_0350U5" Type="8BVI0055HWSS.000-1" Version="2.3.0.1">
+    <Connection Connector="PLK1" TargetModule="Motion_0350U4.1" TargetConnector="PLK2" NodeNumber="208">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="Motion_0350U5.1" TargetConnector="PLK1" NodeNumber="208">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="PowerSupply" Value="passive" />
+  </Module>
+  <Module Name="Motion_0350U5.1" Type="8BVI0055HWSS.000-1" Version="2.3.0.1">
+    <Connection Connector="PLK1" TargetModule="Motion_0350U5" TargetConnector="PLK2" NodeNumber="209">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="Motion_0350U5.2" TargetConnector="PLK1" NodeNumber="209">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="PowerSupply" Value="passive" />
+  </Module>
+  <Module Name="Motion_0350U5.2" Type="8BVI0055HWSS.000-1" Version="2.3.0.1">
+    <Connection Connector="PLK1" TargetModule="Motion_0350U5.1" TargetConnector="PLK2" NodeNumber="210">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="MotionTP" Value="Acp10Arnc0" />
+  </Module>
+  <Module Name="PSU_0350G0" Type="8B0P0440HW00.000-1" Version="2.3.0.1">
+    <Connection Connector="PLK1" TargetModule="0AC808.9_0211A9" TargetConnector="ETH6" NodeNumber="200">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="Motion_0350U3" TargetConnector="PLK1" NodeNumber="200">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="AxisIsPeriodic_r1" Value="on" />
+    <Parameter ID="BothEndSwitchesAreNormallyOpen_r1" Value="on" />
+    <Parameter ID="QuickStopIsNormallyOpen_r1" Value="on" />
+  </Module>
+  <Module Name="PowerMeter" Type="ModbusTcp_any" Version="1.0.9.0">
+    <Connection Connector="ETH1" TargetModule="X20CP3686X_0570A0" TargetConnector="IF2" NodeNumber="1">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="IpAddress" Value="192.168.20.29" />
+    <Parameter ID="UnitId" Value="1" />
+    <Group ID="Cb_1" />
+    <Parameter ID="Cb_1_FunCode" Value="3" />
+    <Parameter ID="Cb_1_RefreshTime" Value="5000" />
+    <Parameter ID="Cb_1_Addr" Value="65" />
+    <Parameter ID="Cb_1_NumItems" Value="2" />
+    <Group ID="Cb_1_C_1" />
+    <Parameter ID="Cb_1_C_1_Name" Value="TotalActivePower" />
+    <Parameter ID="Cb_1_C_1_Datatype" Value="8" />
+    <Group ID="Cb_2" />
+    <Parameter ID="Cb_2_FunCode" Value="3" />
+    <Parameter ID="Cb_2_RefreshTime" Value="1000" />
+    <Parameter ID="Cb_2_Addr" Value="207" />
+    <Parameter ID="Cb_2_NumItems" Value="2" />
+    <Group ID="Cb_2_C_1" />
+    <Parameter ID="Cb_2_C_1_Name" Value="StatusDigitalPower" />
+    <Parameter ID="Cb_2_C_1_Datatype" Value="7" />
+    <Group ID="Cb_3" />
+    <Parameter ID="Cb_3_FunCode" Value="3" />
+    <Parameter ID="Cb_3_RefreshTime" Value="5000" />
+    <Parameter ID="Cb_3_Addr" Value="61" />
+    <Parameter ID="Cb_3_NumItems" Value="2" />
+    <Group ID="Cb_3_C_1" />
+    <Parameter ID="Cb_3_C_1_Name" Value="AverageCurrent" />
+    <Parameter ID="Cb_3_C_1_Datatype" Value="8" />
+    <Group ID="Cb_4" />
+    <Parameter ID="Cb_4_FunCode" Value="3" />
+    <Parameter ID="Cb_4_RefreshTime" Value="5000" />
+    <Parameter ID="Cb_4_Addr" Value="13" />
+    <Parameter ID="Cb_4_NumItems" Value="6" />
+    <Group ID="Cb_4_C_1" />
+    <Parameter ID="Cb_4_C_1_Name" Value="Current1" />
+    <Parameter ID="Cb_4_C_1_Datatype" Value="8" />
+    <Group ID="Cb_4_C_2" />
+    <Parameter ID="Cb_4_C_2_Name" Value="Current2" />
+    <Parameter ID="Cb_4_C_2_Datatype" Value="8" />
+    <Group ID="Cb_4_C_3" />
+    <Parameter ID="Cb_4_C_3_Name" Value="Current3" />
+    <Parameter ID="Cb_4_C_3_Datatype" Value="8" />
+    <Group ID="Cb_5" />
+    <Parameter ID="Cb_5_FunCode" Value="3" />
+    <Parameter ID="Cb_5_RefreshTime" Value="5000" />
+    <Parameter ID="Cb_5_Addr" Value="7" />
+    <Parameter ID="Cb_5_NumItems" Value="6" />
+    <Group ID="Cb_5_C_1" />
+    <Parameter ID="Cb_5_C_1_Name" Value="Voltage12" />
+    <Parameter ID="Cb_5_C_1_Datatype" Value="8" />
+    <Group ID="Cb_5_C_2" />
+    <Parameter ID="Cb_5_C_2_Name" Value="Voltage23" />
+    <Parameter ID="Cb_5_C_2_Datatype" Value="8" />
+    <Group ID="Cb_5_C_3" />
+    <Parameter ID="Cb_5_C_3_Name" Value="Voltage31" />
+    <Parameter ID="Cb_5_C_3_Datatype" Value="8" />
+  </Module>
+  <Module Name="PslPeninsula" Type="epl_icn" Version="1.3.3.0">
+    <Connection Connector="PLK1" TargetModule="HotmeltReinforcement" TargetConnector="PLK2" NodeNumber="180">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="X20BC0083_0420A2" TargetConnector="PLK1" NodeNumber="180">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="RefConfiguration" Value="PslPeninsula" />
+    <Parameter ID="RefInterface" Value="EPL_Labeller.IF1" />
+  </Module>
+  <Module Name="RBXM__DTM" Type="FBD.GSDDTM.DTMDev.RBXM" Version="5" OrderNumber="RBXM (DTM)">
+    <Connection Connector="PRB1" TargetModule="X20IF1061_1_0570A21" TargetConnector="IF1" NodeNumber="21" />
+    <Parameter ID="DtmId" Value="fa794590-11b4-47a3-a832-6613c8e00954" />
+    <Parameter ID="DtmRef" Value="FBD.GSDDTM.DTMDev.RBXM.5" />
+    <Group ID="ChannelBlocks_f1350f51-57c5-4d8b-afee-399ad5f8dc0a" Description="32 Byte I/O Cor &lt;Slot 1&gt;" />
+    <Group ID="IO_InputImage_f1350f51-57c5-4d8b-afee-399ad5f8dc0a" />
+    <Group ID="IO_OutputImage_f1350f51-57c5-4d8b-afee-399ad5f8dc0a" />
+    <Group ID="ChannelBlocks_fd7c8421-be1d-411c-ad23-05dbfdacbdb1" Description="32 Byte I/O Cor &lt;Slot 2&gt;" />
+    <Group ID="IO_InputImage_fd7c8421-be1d-411c-ad23-05dbfdacbdb1" />
+    <Group ID="IO_OutputImage_fd7c8421-be1d-411c-ad23-05dbfdacbdb1" />
+    <Group ID="ChannelBlocks_b990fd09-d223-4b7c-b0bd-5b42f41574d4" Description="32 Byte I/O Cor &lt;Slot 3&gt;" />
+    <Group ID="IO_InputImage_b990fd09-d223-4b7c-b0bd-5b42f41574d4" />
+    <Group ID="IO_OutputImage_b990fd09-d223-4b7c-b0bd-5b42f41574d4" />
+    <Group ID="ChannelBlocks_4b8c9959-f265-45e7-9ecc-80819ae575cb" Description="32 Byte I/O Cor &lt;Slot 4&gt;" />
+    <Group ID="IO_InputImage_4b8c9959-f265-45e7-9ecc-80819ae575cb" />
+    <Group ID="IO_OutputImage_4b8c9959-f265-45e7-9ecc-80819ae575cb" />
+    <Group ID="ChannelBlocks_c3abcbb8-3e53-4f7b-a9e8-107ff22b5d7e" Description="32 Byte I/O Cor &lt;Slot 5&gt;" />
+    <Group ID="IO_InputImage_c3abcbb8-3e53-4f7b-a9e8-107ff22b5d7e" />
+    <Group ID="IO_OutputImage_c3abcbb8-3e53-4f7b-a9e8-107ff22b5d7e" />
+    <Group ID="ChannelBlocks_cd6c5446-cb35-4bcd-94c0-8a0e02fb978f" Description="32 Byte I/O Cor &lt;Slot 6&gt;" />
+    <Group ID="IO_InputImage_cd6c5446-cb35-4bcd-94c0-8a0e02fb978f" />
+    <Group ID="IO_OutputImage_cd6c5446-cb35-4bcd-94c0-8a0e02fb978f" />
+  </Module>
+  <Module Name="Star1In_Safety" Type="8BVSV2SAFE1-1" Version="1.10.3.0">
+    <Connection Connector="SS" TargetModule="Motion_0350U4" TargetConnector="SS1" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="204" />
+  </Module>
+  <Module Name="Star1Out_Safety" Type="8BVSV2SAFE1-1" Version="1.10.3.0">
+    <Connection Connector="SS" TargetModule="Motion_0350U4" TargetConnector="SS2" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="205" />
+  </Module>
+  <Module Name="Star2In_Safety" Type="8BVSV2SAFE1-1" Version="1.10.3.0">
+    <Connection Connector="SS" TargetModule="Motion_0350U4.1" TargetConnector="SS1" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="206" />
+  </Module>
+  <Module Name="Star2Out_Safety" Type="8BVSV2SAFE1-1" Version="1.10.3.0">
+    <Connection Connector="SS" TargetModule="Motion_0350U4.1" TargetConnector="SS2" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="207" />
+  </Module>
+  <Module Name="Worm2_Safety" Type="8BVSV2SAFE1-1" Version="1.10.3.0">
+    <Connection Connector="SS" TargetModule="Motion_0350U5.1" TargetConnector="SS1" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="209" />
+  </Module>
+  <Module Name="WormOut_Safety" Type="8BVSV2SAFE1-1" Version="1.10.3.0">
+    <Connection Connector="SS" TargetModule="Motion_0350U5.2" TargetConnector="SS1" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="210" />
+  </Module>
+  <Module Name="Worm_Safety" Type="8BVSV2SAFE1-1" Version="1.10.3.0">
+    <Connection Connector="SS" TargetModule="Motion_0350U5" TargetConnector="SS1" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="208" />
+  </Module>
+  <Module Name="X20AI4622_0571A0.3" Type="X20AI4622" Version="1.1.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12b" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11a" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="ChannelType03" Value="4 to 20mA" />
+    <Parameter ID="ChannelType04" Value="4 to 20mA" />
+  </Module>
+  <Module Name="X20AO4622_0571A1.2" Type="X20AO4622" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12d" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11c" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="ChannelType01" Value="4 to 20mA" />
+    <Parameter ID="ChannelType02" Value="4 to 20mA" />
+    <Parameter ID="ChannelType03" Value="4 to 20mA" />
+  </Module>
+  <Module Name="X20BB80_BAY4_5" Type="X20BB80" Version="1.0.2.0" />
+  <Module Name="X20BB80_IBB" Type="X20BB80" Version="1.0.2.0">
+    <Connector Name="IF1">
+      <Parameter ID="CycleTime" Value="800" />
+      <Parameter ID="Stations" Value="8" />
+    </Connector>
+  </Module>
+  <Module Name="X20BB80_OP4_5" Type="X20BB80" Version="1.0.2.0" />
+  <Module Name="X20BB80a" Type="X20BB80" Version="1.0.2.0">
+    <Connector Name="IF1">
+      <Parameter ID="CycleTime" Value="800" />
+    </Connector>
+  </Module>
+  <Module Name="X20BC0083_0410A2" Type="X20BC0083" Version="2.11.1.0">
+    <Connection Connector="PLK1" TargetModule="X20BC0083_0420A2" TargetConnector="PLK2" NodeNumber="10">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="SL" TargetModule="X20BB80_OP4_5" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20BC0083_0420A2" Type="X20BC0083" Version="2.11.1.0">
+    <Connection Connector="PLK1" TargetModule="PslPeninsula" TargetConnector="PLK2" NodeNumber="4">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="X20BC0083_0410A2" TargetConnector="PLK1" NodeNumber="4">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="SL" TargetModule="X20BB80_IBB" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20BC0083_0500A2" Type="X20BC0083" Version="2.11.1.0">
+    <Connection Connector="PLK1" TargetModule="X20SL8101_0500A0" TargetConnector="PLK2" NodeNumber="100">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="0AC808.9_0211A9" TargetConnector="ETH1" NodeNumber="100">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="SL" TargetModule="X20BB80a" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20BC0083_0501A1" Type="X20BC0083" Version="2.11.1.0">
+    <Connection Connector="PLK1" TargetModule="0AC808.9_0211A8" TargetConnector="ETH8" NodeNumber="120">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="SL" TargetModule="X20BB80_BAY4_5" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20BM01a" Type="X20BM01" Version="2.2.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM33f" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM01b" Type="X20BM01" Version="2.2.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11w" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM33c" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11a" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11e" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11aa" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11z" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11ao" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11c" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11b" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11a" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11c" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11b" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11d" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BB80_IBB" TargetConnector="IF1" />
+  </Module>
+  <Module Name="X20BM11e" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11aa" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11g" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11d" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11n" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM33m" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11o" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM33g" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11q" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM33n" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11r" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11q" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11s" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11r" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11t" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20CP3686X_0570A0" TargetConnector="IF6" />
+  </Module>
+  <Module Name="X20BM11u" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11t" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11v" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11u" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11w" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11v" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11x" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM01b" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11y" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11x" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM11z" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11y" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM33" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BB80a" TargetConnector="IF1" />
+  </Module>
+  <Module Name="X20BM33a" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BM33" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM33b" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BM33a" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM33c" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BM11g" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM33d" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BB80_OP4_5" TargetConnector="IF1" />
+  </Module>
+  <Module Name="X20BM33e" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BB80_BAY4_5" TargetConnector="IF1" />
+  </Module>
+  <Module Name="X20BM33f" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BM33b" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM33g" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BM33z" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM33h" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BM33d" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM33i" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BM33k" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM33j" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BM33r" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM33k" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BM33j" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM33l" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BM33i" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM33m" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BM33l" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM33n" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BM33h" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM33r" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BM01a" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BM33z" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20BM33e" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20BT9400_0500A9.1" Type="X20BT9400" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12q" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11n" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="StatusInfo" Value="off" />
+  </Module>
+  <Module Name="X20BT9400_0571A2" Type="X20BT9400" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12ar" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11ao" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="StatusInfo" Value="off" />
+  </Module>
+  <Module Name="X20CP3686X_0570A0" Type="X20CP3686X" Version="1.4.0.0">
+    <Connector Name="IF2">
+      <Parameter ID="ActivateDevice" Value="1" />
+      <Parameter ID="HostName" Value="handling" />
+      <Parameter ID="Mode" Value="Manual" />
+      <Parameter ID="InternetAddress" Value="192.168.20.21" />
+      <Parameter ID="SubnetMask" Value="255.255.240.0" />
+      <Parameter ID="ActivateSnmp" Value="1" />
+      <Parameter ID="ActivateModbus" Value="1" />
+      <Parameter ID="NumSlaves" Value="-1" />
+      <Parameter ID="NumAllBlocks" Value="-1" />
+      <Parameter ID="MemSizeIn" Value="-1" />
+      <Parameter ID="MemSizeOut" Value="-1" />
+    </Connector>
+    <Connector Name="IF3">
+      <Parameter ID="MtuSize" Value="1500" />
+      <Parameter ID="EplHostName" Value="handling" />
+      <Parameter ID="CycleTime" Value="800" />
+      <Parameter ID="EplNatSubnet" Value="192.168.120.0" />
+      <Group ID="Channel1" />
+      <Parameter ID="ChannelID1" Value="Shift" />
+      <Parameter ID="ChannelType1" Value="OCTET[16]" />
+      <Group ID="Channel2" />
+      <Parameter ID="ChannelID2" Value="StepPos" />
+      <Parameter ID="ChannelType2" Value="OCTET[8]" />
+      <Group ID="Channel3" />
+      <Parameter ID="ChannelID3" Value="DoublePos" />
+      <Parameter ID="ChannelType3" Value="OCTET[8]" />
+      <Group ID="Channel4" />
+      <Parameter ID="ChannelID4" Value="TimeZone" />
+      <Parameter ID="ChannelType4" Value="OCTET[2]" />
+      <Group ID="Channel5" />
+      <Parameter ID="ChannelID5" Value="ACP10_MC_BROADCAST" />
+      <Parameter ID="ChannelType5" Value="OCTET[24]" />
+      <Parameter ID="HostName" Value="handling" />
+      <Parameter ID="InternetAddress" Value="1.1.1.86" />
+      <Parameter ID="SubnetMask" Value="255.255.255.0" />
+    </Connector>
+    <Connector Name="IF6">
+      <Parameter ID="CycleTime" Value="800" />
+      <Parameter ID="Stations" Value="45" />
+    </Connector>
+    <Parameter ID="ConfigurationID" Value="Handling-400225" />
+    <Parameter ID="PermanentPvSize" Value="512" />
+    <Parameter ID="VolatileGlobalPvSize" Value="700000" />
+    <Parameter ID="TimerDeviceType" Value="EPLX2X" />
+    <Parameter ID="TimerDevice" Value="X20CP3686X_0570A0.IF3" />
+    <Parameter ID="IdleTaskClass" Value="4" />
+    <Parameter ID="TaskClassIdleTime" Value="3200" />
+    <Parameter ID="CyclicTaskClassCount" Value="5" />
+    <Parameter ID="Cyclic1Duration" Value="800" />
+    <Parameter ID="Cyclic1Tolerance" Value="0" />
+    <Parameter ID="Cyclic1Output" Value="1" />
+    <Parameter ID="Cyclic2Duration" Value="4800" />
+    <Parameter ID="Cyclic2Tolerance" Value="4800" />
+    <Parameter ID="Cyclic3Duration" Value="40000" />
+    <Parameter ID="Cyclic3Tolerance" Value="40000" />
+    <Parameter ID="Cyclic5Duration" Value="9600" />
+    <Parameter ID="Cyclic5Tolerance" Value="1996800" />
+    <Parameter ID="Cyclic8Duration" Value="9600" />
+    <Group ID="FileDevice1" />
+    <Parameter ID="FileDeviceName1" Value="&apos;RECIPE&apos;" />
+    <Parameter ID="FileDevicePath1" Value="C:\Files" />
+    <Group ID="FileDevice2" />
+    <Parameter ID="FileDeviceName2" Value="&apos;ROOT&apos;" />
+    <Parameter ID="FileDevicePath2" Value="C:\" />
+    <Group ID="FileDevice3" />
+    <Parameter ID="FileDeviceName3" Value="&apos;CAM&apos;" />
+    <Parameter ID="FileDevicePath3" Value="C:\Cam" />
+    <Parameter ID="ActivateSntpServer" Value="1" />
+    <Parameter ID="ActivateSntp" Value="1" />
+    <Parameter ID="SntpcServAddr1" Value="192.168.20.1" />
+    <Parameter ID="SntpcServAddr2" Value="192.168.20.24" />
+    <Parameter ID="EthernetHostName" Value="handling" />
+    <Parameter ID="EthernetDefaultGateway" Value="192.168.20.12" />
+    <Group ID="FtpUser1" />
+    <Parameter ID="FtpUsername1" Value="sidel" />
+    <Parameter ID="FtpUserPassword1" Value="si3tgIDPxLgfahta2lHpyubclg8NvPgUNbxXp1wjOqk=" />
+    <Parameter ID="FtpUserSalt1" Value="NFPIxSnY" />
+    <Parameter ID="FTPAccessRight1" Value="0" />
+    <Parameter ID="FTPdevice1" Value="ALL" />
+    <Group ID="FtpUser2" />
+    <Parameter ID="FtpUsername2" Value="files" />
+    <Parameter ID="FtpUserPassword2" Value="3N9ACsleL907JDKXsxdCkXKcsq+c7nj6qA+w2A4hLbE=" />
+    <Parameter ID="FtpUserSalt2" Value="Yc3W3WHv" />
+    <Parameter ID="FTPAccessRight2" Value="0" />
+    <Parameter ID="FTPMSPartition2" Value="SYSTEM" />
+    <Parameter ID="FTPMSpath2" Value="Files" />
+    <Group ID="FtpUser3" />
+    <Parameter ID="FtpUsername3" Value="cam" />
+    <Parameter ID="FtpUserPassword3" Value="+fjo2gQshJAkW6ofa81EGFzns5b6g+d8d9XwyvykH/s=" />
+    <Parameter ID="FtpUserSalt3" Value="WupIyakl" />
+    <Parameter ID="FTPAccessRight3" Value="0" />
+    <Parameter ID="FTPMSPartition3" Value="SYSTEM" />
+    <Parameter ID="FTPMSpath3" Value="Cam" />
+    <Parameter ID="ActivateOpcUa" Value="1" />
+    <Parameter ID="OpcUa_Security_SoftwareCertificates" Value="" />
+    <Parameter ID="OpcUaInformationModels_PV_Version" Value="1" />
+  </Module>
+  <Module Name="X20DC137A_0420A4" Type="X20DC137A" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12g" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="CounterStd01" Value="32Bit" />
+    <Parameter ID="BWConfigChannel03" Value="off" />
+  </Module>
+  <Module Name="X20DC137A_0571A1" Type="X20DC137A" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12c" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11b" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="CounterStd01" Value="32Bit" />
+    <Parameter ID="BrokenWireConfig" Value="off" />
+  </Module>
+  <Module Name="X20DI4371_0410A4.2" Type="X20DI4371" Version="1.1.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12w" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11q" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20DI4371_0410A4.3" Type="X20DI4371" Version="1.1.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12x" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11r" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20DI6371_0420A2.2" Type="X20DI6371" Version="1.1.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12f" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11d" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20DI6371_501A4.1" Type="X20DI6371" Version="1.1.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12r" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11o" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20DIF371_0570A3" Type="X20DIF371" Version="1.1.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB1F" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11t" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20DIF371_0570A3.1" Type="X20DIF371" Version="1.1.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB1F1" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11u" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20DIF371_0570A3.2" Type="X20DIF371" Version="1.1.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB1F2" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11v" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20DIF371_0570A4" Type="X20DIF371" Version="1.1.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB1F3" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11w" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20DO6322_0420A3" Type="X20DO6322" Version="1.1.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12j" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11g" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="StatusInfo" Value="off" />
+  </Module>
+  <Module Name="X20DO9322_0410A5" Type="X20DO9322" Version="1.3.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12y" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11s" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="StatusInfo" Value="off" />
+  </Module>
+  <Module Name="X20DOF322_0570A7" Type="X20DOF322" Version="1.4.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB1F4" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11x" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20DOF322_0570A7.1" Type="X20DOF322" Version="1.4.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB1F5" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11y" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20DOF322_0570A7.2" Type="X20DOF322" Version="1.4.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB1F6" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11z" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20DOF322_0570A7.3" Type="X20DOF322" Version="1.4.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB1F7" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11aa" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20DS4389_0570A9.3" Type="X20DS4389" Version="1.5.1.0">
+    <Connection Connector="SS1" TargetModule="X20TB12" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11e" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="Channel03Config" Value="outputPush" />
+    <Parameter ID="DirectIOControlConfig" Value="on" />
+    <Parameter ID="DirectIOInputs" Value="on" />
+    <Parameter ID="DirectOutputChannel03" Value="standard" />
+    <Parameter ID="EdgeGenerateEnable" Value="on" />
+    <Parameter ID="EdgeGenerateUnit03Enable" Value="DCS" />
+  </Module>
+  <Module Name="X20IF1061_1_0570A21" Type="X20IF1061-1" Version="1.7.0.0">
+    <Connection Connector="SS" TargetModule="X20CP3686X_0570A0" TargetConnector="SS2" />
+    <Connector Name="IF1">
+      <Parameter ID="DtmRef" Value="FBDIF.Hilscher.PBMDtmNX.NETX 100 DP/DPM" />
+      <Parameter ID="DtmId" Value="501729e6-fbf3-4030-8c1f-4d43ba439229" />
+    </Connector>
+    <Parameter ID="ConfigFile" Value="X20IF1061_1_0570A21.dtm" />
+    <Parameter ID="ConfigModule" Value="asnxdb2" />
+    <Parameter ID="CycleTime" Value="96000" />
+  </Module>
+  <Module Name="X20MK0211" Type="X20MK0211" Version="1.0.0.3">
+    <Connection Connector="SL" TargetModule="X20SL8101_0500A0" TargetConnector="SL1" />
+  </Module>
+  <Module Name="X20PS3300_0500A5.2" Type="X20PS3300" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12a" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM01a" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="StatusInfo" Value="off" />
+  </Module>
+  <Module Name="X20PS3300_0570A4.1" Type="X20PS3300" Version="1.2.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12v" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM01b" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="StatusInfo" Value="off" />
+  </Module>
+  <Module Name="X20PS9400_0410A2.1" Type="X20PS9400" Version="1.6.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12u" TargetConnector="SS" />
+    <Connection Connector="PS" TargetModule="X20BB80_OP4_5" TargetConnector="PS1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="StatusInfo" Value="off" />
+  </Module>
+  <Module Name="X20PS9400_0420A2.1" Type="X20PS9400" Version="1.6.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12e" TargetConnector="SS" />
+    <Connection Connector="PS" TargetModule="X20BB80_IBB" TargetConnector="PS1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="StatusInfo" Value="off" />
+  </Module>
+  <Module Name="X20PS9400_0500A2.1" Type="X20PS9400" Version="1.6.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12h" TargetConnector="SS" />
+    <Connection Connector="PS" TargetModule="X20BB80a" TargetConnector="PS1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="StatusInfo" Value="off" />
+  </Module>
+  <Module Name="X20PS9400_0501A2" Type="X20PS9400" Version="1.6.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12t" TargetConnector="SS" />
+    <Connection Connector="PS" TargetModule="X20BB80_BAY4_5" TargetConnector="PS1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="StatusInfo" Value="off" />
+  </Module>
+  <Module Name="X20SC0806_0420A3.2" Type="X20SC0806" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52f" TargetConnector="SS" />
+    <Connection Connector="SS2" TargetModule="X20TB52j" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33c" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="140" />
+    <Parameter ID="DigitalOutput01" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput02" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput03" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput04" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput05" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput06" Value="viaSafeLOGIC" />
+  </Module>
+  <Module Name="X20SI4100_0410A3.1" Type="X20SI4100" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52r" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33h" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="131" />
+  </Module>
+  <Module Name="X20SI9100_0410A3" Type="X20SI9100" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52p" TargetConnector="SS" />
+    <Connection Connector="SS2" TargetModule="X20TB52q" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33d" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="130" />
+  </Module>
+  <Module Name="X20SI9100_0500A3" Type="X20SI9100" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52a" TargetConnector="SS" />
+    <Connection Connector="SS2" TargetModule="X20TB52b" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="100" />
+  </Module>
+  <Module Name="X20SI9100_0500A3.1" Type="X20SI9100" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52c" TargetConnector="SS" />
+    <Connection Connector="SS2" TargetModule="X20TB52ae" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33a" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="101" />
+  </Module>
+  <Module Name="X20SI9100_0500A3.2" Type="X20SI9100" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52d" TargetConnector="SS" />
+    <Connection Connector="SS2" TargetModule="X20TB52af" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33b" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="102" />
+  </Module>
+  <Module Name="X20SI9100_0500A4" Type="X20SI9100" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52h" TargetConnector="SS" />
+    <Connection Connector="SS2" TargetModule="X20TB52e" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33f" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="103" />
+  </Module>
+  <Module Name="X20SI9100_0501A2.1" Type="X20SI9100" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52g" TargetConnector="SS" />
+    <Connection Connector="SS2" TargetModule="X20TB52ai" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33e" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="120" />
+  </Module>
+  <Module Name="X20SL8101_0500A0" Type="X20SL8101" Version="1.10.10.1">
+    <Connection Connector="PLK1" TargetModule="X20CP3686X_0570A0" TargetConnector="IF3" NodeNumber="3">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="PLK2" TargetModule="X20BC0083_0500A2" TargetConnector="PLK1" NodeNumber="3">
+      <Cable Type="PowerlinkCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Connection Connector="SS1" TargetModule="X20TB52" TargetConnector="SS" />
+    <Connector Name="IF1">
+      <Parameter ID="ActivateX2X" Value="0" />
+    </Connector>
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeProject" Value="SafeLOGIC-1" />
+    <Parameter ID="SafeDesigner" Value="4.4.0.0" />
+    <Parameter ID="UnsafeOutputBOOLs" Value="32" />
+    <Parameter ID="UnsafeInputBOOLs" Value="64" />
+    <Parameter ID="SafeLogicID_SDG5" Value="22" />
+    <Parameter ID="SafeLogicID_SDG6" Value="23" />
+    <Parameter ID="StatusInfo" Value="off" />
+  </Module>
+  <Module Name="X20SO6300_0500A6" Type="X20SO6300" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52v" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33r" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="105" />
+    <Parameter ID="DigitalOutput01" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput04" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput05" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput06" Value="viaSafeLOGIC" />
+  </Module>
+  <Module Name="X20SO6300_0500A6.1" Type="X20SO6300" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52l" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33j" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="106" />
+  </Module>
+  <Module Name="X20SO6300_0500A6.2" Type="X20SO6300" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52m" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33k" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="107" />
+    <Parameter ID="DigitalOutput02" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput03" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput04" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput05" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput06" Value="viaSafeLOGIC" />
+  </Module>
+  <Module Name="X20SO6300_0500A7" Type="X20SO6300" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52k" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33i" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="108" />
+    <Parameter ID="DigitalOutput01" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput02" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput03" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput04" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput05" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput06" Value="viaSafeLOGIC" />
+  </Module>
+  <Module Name="X20SO6300_0500A7.1" Type="X20SO6300" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52n" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33l" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="109" />
+    <Parameter ID="DigitalOutput01" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput02" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput03" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput04" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput05" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput06" Value="viaSafeLOGIC" />
+  </Module>
+  <Module Name="X20SO6300_0500A7.2" Type="X20SO6300" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52o" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33m" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="110" />
+    <Parameter ID="DigitalOutput01" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput02" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput03" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput04" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput05" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput06" Value="viaSafeLOGIC" />
+  </Module>
+  <Module Name="X20SO6300_0501A3.1" Type="X20SO6300" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52ad" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33z" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="125" />
+    <Parameter ID="DigitalOutput01" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput02" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput03" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput04" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput05" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput06" Value="viaSafeLOGIC" />
+  </Module>
+  <Module Name="X20SO6300_0501A3.2" Type="X20SO6300" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52i" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33g" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="126" />
+    <Parameter ID="DigitalOutput01" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput02" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput03" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput04" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput05" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput06" Value="viaSafeLOGIC" />
+  </Module>
+  <Module Name="X20SO6530_0410A3.2" Type="X20SO6530" Version="1.10.2.1">
+    <Connection Connector="SS1" TargetModule="X20TB72" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33n" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="135" />
+    <Parameter ID="DigitalOutput0102" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput03" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput04" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput0304" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput05" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput06" Value="viaSafeLOGIC" />
+    <Parameter ID="DigitalOutput0506" Value="viaSafeLOGIC" />
+  </Module>
+  <Module Name="X20TB12" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12a" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12ar" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12b" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12c" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12d" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12e" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12f" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12g" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12h" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12j" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12q" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12r" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12t" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12u" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12v" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12w" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12x" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12y" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB1F" Type="X20TB1F" Version="1.0.0.0" />
+  <Module Name="X20TB1F1" Type="X20TB1F" Version="1.0.0.0" />
+  <Module Name="X20TB1F2" Type="X20TB1F" Version="1.0.0.0" />
+  <Module Name="X20TB1F3" Type="X20TB1F" Version="1.0.0.0" />
+  <Module Name="X20TB1F4" Type="X20TB1F" Version="1.0.0.0" />
+  <Module Name="X20TB1F5" Type="X20TB1F" Version="1.0.0.0" />
+  <Module Name="X20TB1F6" Type="X20TB1F" Version="1.0.0.0" />
+  <Module Name="X20TB1F7" Type="X20TB1F" Version="1.0.0.0" />
+  <Module Name="X20TB52" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52a" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52ad" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52ae" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52af" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52ai" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52b" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52c" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52d" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52e" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52f" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52g" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52h" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52i" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52j" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52k" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52l" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52m" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52n" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52o" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52p" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52q" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52r" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52v" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB72" Type="X20TB72" Version="1.0.0.2" />
+  <Module Name="X67AT1322_6570A5" Type="X67AT1322" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X67DI1371_6570A3" TargetConnector="X2X2">
+      <Cable Type="X2XCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SensorType01" Value="PT100" />
+    <Parameter ID="SensorType02" Value="PT100" />
+    <Parameter ID="SensorType03" Value="off" />
+    <Parameter ID="SensorType04" Value="off" />
+  </Module>
+  <Module Name="X67DI1371_6570A1" Type="X67DI1371" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BT9400_0571A2" TargetConnector="X2X1">
+      <Cable Type="X2XCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X67DI1371_6570A3" Type="X67DI1371" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X67DI1371_6570A1" TargetConnector="X2X2">
+      <Cable Type="X2XCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X67SI8103_6575A1" Type="X67SI8103" Version="1.10.11.0">
+    <Connection Connector="X2X1" TargetModule="X20BT9400_0500A9.1" TargetConnector="X2X1">
+      <Cable Type="X2XCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="180" />
+  </Module>
+  <Module Name="X67SI8103_6575A3" Type="X67SI8103" Version="1.10.11.0">
+    <Connection Connector="X2X1" TargetModule="X67SI8103_6575A1" TargetConnector="X2X2">
+      <Cable Type="X2XCable" Length="10" Version="1.0.0.3" />
+    </Connection>
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="PLCopenInfo" Value="on" />
+    <Parameter ID="SafeLogicID" Value="21" />
+    <Parameter ID="SafeModuleID" Value="181" />
+  </Module>
+</Hardware>

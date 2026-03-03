@@ -1,0 +1,5 @@
+(*I/O - variables*)
+VAR
+	PlcInput : t_GatewayPlcInput; (*Gateway local input*)
+	PlcOutput : t_GatewayPlcOutput; (*Gateway local output*)
+END_VAR

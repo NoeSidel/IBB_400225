@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Cpu xmlns="http://br-automation.co.at/AS/Cpu">
+  <Objects>
+    <Object Type="File" Description="Software configuration">Cpu.sw</Object>
+    <Object Type="File" Description="Permanent variables">Cpu.per</Object>
+    <Object Type="File" Description="I/O mapping">IoMap.iom</Object>
+    <Object Type="File" Description="Variable mapping">PvMap.vvm</Object>
+    <Object Type="Package">mapp</Object>
+    <Object Type="Package">Connectivity</Object>
+    <Object Type="Package">TextSystem</Object>
+    <Object Type="Package">AccessAndSecurity</Object>
+  </Objects>
+  <Configuration ModuleId="X20CP3586">
+    <AutomationRuntime Version="G4.90" />
+    <Build GccVersion="4.1.2" />
+    <DefaultTargetMemory Tasks="UserROM" />
+    <Io Supervision="false" />
+    <Safety SafetyRelease="0.0" />
+    <Transfer AddToUserPart="false" AdditionalUserDir="" ExecuteInitExitProgram="false" ForceInitialTransfer="false" KeepNonVolatileMemory="false" PreserveVariableValues="true" ProjectConsistent="true" RebootDuringTransfer="false" UserFilesIgnoreDifference="false" />
+    <Vc FirmwareVersion="not used" />
+    <OnlineConfiguration Name="TestVisuCentrale" DeviceType="TCPIP" DeviceParameters="/IF=tcpip /LOPO=11159 /SA=242" ConnectionParameters="/RT=1000 /AM=* /SDT=5 /DAIP=192.168.20.21 /REPO=11159 /ANSL=1 /PT=11169" Description="" />
+  </Configuration>
+</Cpu>

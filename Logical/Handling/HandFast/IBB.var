@@ -1,0 +1,5 @@
+(*IBB*)
+VAR
+	HeadNum : DINT; (*Head number to check*)
+	Reject : BOOL; (*Bottle is to be rejected*)
+END_VAR

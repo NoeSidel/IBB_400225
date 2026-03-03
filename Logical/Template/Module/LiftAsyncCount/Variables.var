@@ -1,0 +1,62 @@
+(*Module parameters*)
+VAR
+	ModNum : USINT; (*My own module number*)
+	ExtLimitEnable : BOOL; (*Enable external limit switches*)
+END_VAR
+(*Movement parameters*)
+VAR
+	DeadBand : UINT; (*Width of the dead band to stop the motor (analog)*)
+	StandStillHyst : DINT; (*Hysteresis for stand still detection*)
+END_VAR
+(*Drive parameters*)
+VAR
+	GearIn : UINT; (*Drive gearbox gear in*)
+	GearOut : UINT; (*Drive gearbox gear out*)
+	FeedConstant : REAL; (*Distance covered in one turn of slow shaft*)
+	PulsePerRev : UINT; (*Number of pulses per motor revolution*)
+END_VAR
+(*Var*)
+VAR
+	Parameters : REFERENCE TO t_LiftParameters; (*Parameters*)
+	Values : REFERENCE TO t_LiftValues; (*Actual values*)
+	Stats : REFERENCE TO t_LiftStats; (*Statistics*)
+	StCyclic : UINT; (*Main state machine*)
+	StControl : UINT; (*Control sequencer state*)
+	RestartReq : BOOL; (*Request module restart*)
+	Movement : t_LiftMovement; (*Movement command*)
+	TOF_Timeout : TOF; (*TOF for stall detection*)
+	Timeout : BOOL; (*Timeout during movement*)
+	WrongDir : BOOL; (*Wrong direction*)
+	TOF_OnSwitch : TOF; (*TOF for on switch detection*)
+	OnSwitch : BOOL; (*Error - movement against a limit switch*)
+END_VAR
+(*Movement variables*)
+VAR
+	SetPosPts : DINT; (*Setpoint position (points)*)
+	ActPosPts : REFERENCE TO DINT; (*Actual position of the module (points)*)
+	SampleCounter : DINT; (*Counter value at beginning of movement*)
+	SamplePosPts : DINT; (*Actual position at the beginning of movement (points)*)
+	OldPulseCount : DINT; (*Old position for stand still detection (analog)*)
+END_VAR
+(*Input Output*)
+VAR
+	doFwd : BOOL; (*Output: move forward (up)*)
+	doBack : BOOL; (*Output: move backward (down)*)
+	diMaxHeight : BOOL; (*Sensor - module not at maximum height*)
+	diMinHeight : BOOL; (*Sensor - module not at minimum height*)
+	diExtMaxHeight : BOOL; (*External sensor - module not at maximum height*)
+	diExtMinHeight : BOOL; (*External sensor - module not at minimum height*)
+	dcEncoder : DINT; (*Digital counter value of encoder*)
+	diModuleOk : BOOL; (*Module ok*)
+END_VAR
+(*Movement detection*)
+VAR
+	MoveActiveFwd : BOOL; (*Module in movement - forward direction*)
+	MoveActiveBack : BOOL; (*Module in movement - backward direction*)
+	TOF_Movement : TOF; (*TOF for movement detection*)
+END_VAR
+(*Movement changement rate*)
+VAR
+	OldMovement : t_LiftMovement; (*Old movement command*)
+	TOF_MovementCmd : TOF; (*Delay between different commands*)
+END_VAR

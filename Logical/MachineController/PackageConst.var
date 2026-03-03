@@ -1,0 +1,8 @@
+(*Reject*)
+VAR CONSTANT
+	CFG_REJ_NONE : USINT := 0; (*Reject type - none*)
+	CFG_REJ_INTERN1 : USINT := 3; (*Reject type - internal with one pusher*)
+	CFG_REJ_INTERN2 : USINT := 1; (*Reject type - internal with two pusher*)
+	CFG_REJ_EXTERN : USINT := 10; (*Reject type - external*)
+	CFG_REJ_EXTERN_SIDEL : USINT := 12; (*Reject type - external Sidel*)
+END_VAR

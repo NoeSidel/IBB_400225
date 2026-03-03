@@ -1,0 +1,11 @@
+(*Power supply status*)
+VAR
+	ReadPsu : MC_BR_CyclicRead; (*Read PSU status*)
+	PsuStatus : USINT; (*PSU status word*)
+END_VAR
+(*DC Bus voltage*)
+VAR
+	EnableReadVoltage : BOOL; (*Enable read voltage function*)
+	ReadVoltage : MC_BR_CyclicRead; (*Read PSU voltage*)
+	DCBusVoltage : REAL; (*DCBusVoltage (V)*)
+END_VAR

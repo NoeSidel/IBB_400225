@@ -1,0 +1,95 @@
+(*Files*)
+VAR
+	MCRecipeEdit : t_MCRecipe; (*Recipe in edit*)
+	MCRecipeRun : t_MCRecipe; (*Recipe in run*)
+	MCRecipeTmp : t_MCRecipe; (*Recipe in temporary location*)
+	MCRecipeDefault : t_MCRecipe; (*Default recipe*)
+	MCConfig : t_MCConfig := (MachineId:=(Type:='EvoDeco')); (*Machine setup*)
+END_VAR
+VAR RETAIN
+	MCStats : t_MCStatistics; (*Macromodule statistical data*)
+END_VAR
+VAR
+	MCStatsTmp : t_MCStatistics; (*Macromodule statistical data - temporary*)
+END_VAR
+(*HMI*)
+VAR
+	MCHmi : t_HMIMc;
+	PageTest : BOOL; (*Test page is active*)
+END_VAR
+(*Gate*)
+VAR
+	GateCmdClose : BOOL; (*Gate close command from gate manager*)
+	GateManualMode : BOOL; (*Gate in manual mode*)
+	GateOffMode : BOOL; (*Gate in off mode*)
+	GateAutoMode : BOOL; (*Gate in automatic mode*)
+	GateCloseMode : BOOL; (*Gate closed*)
+END_VAR
+(*Speed manager*)
+VAR
+	VirtualSpeedBPH : UDINT; (*VirtualMaster velocity set-point (bph)*)
+	VirtualSpeed : REAL; (*VirtualMaster velocity set-point (ups)*)
+	VirtualRampAcc : REAL; (*Acceleration ramp for virtual master (units/s^2)*)
+	VirtualRampDec : REAL; (*Deceleration ramp for virtual master (units/s^2)*)
+	ErrEmergencyArea : BOOL; (*Error - emergency area at outfeed*)
+	ErrFallenBottle : BOOL; (*Error - fallen bottle at infeed*)
+	ErrGapDetect : BOOL; (*Error - bottle gap at infeed*)
+	SpeedLimited : BOOL; (*Machine speed is limited by internal condition or forced by test page*)
+	UserSpeedLimited : BOOL; (*Machine speed is limited by user*)
+END_VAR
+(*PackML mode request*)
+VAR
+	ModeAutoReq : BOOL; (*Mode auto requested - local request*)
+	ModeJogReq : BOOL; (*Mode jog requested - local request*)
+	ModeManualReq : BOOL; (*Mode manual requested - local request*)
+END_VAR
+(*Var*)
+VAR
+	MCAcousticSignalMaint : BOOL;
+	MCAcousticSignalStart : BOOL;
+	PneumaticLow : BOOL; (*Main air value low*)
+	PneumaticAlmostLow : BOOL; (*Main air value almost low*)
+	PneumaticFaulty : BOOL; (*Main air valve faulty*)
+	ProvvReadyForReset : BOOL; (*Ready to get a reset command - temporary variable*)
+	GroupModeOther : INT; (*Group type combination - other*)
+	GroupModeRoll : INT; (*Group type combination - roll*)
+	GroupModeValid : BOOL; (*Group type combination is valid*)
+	GroupModeArray : ARRAY[1..MAX_BAY] OF UINT; (*Group order*)
+	GroupNthArray : ARRAY[1..MAX_BAY] OF UINT; (*Group apply label every n'th bottle*)
+	GroupEnabled : USINT; (*Number of groups enabled*)
+	BayUnlockReq : ARRAY[1..MAX_BAY] OF BOOL; (*Request to unlock door from bay*)
+	ErrOverspeed : BOOL; (*Machine overspeed error*)
+	MCAlarmReset : BOOL; (*Alarm reset signal*)
+	AlarmBatch : BOOL; (*Alarm batch*)
+	MachPowerMeter : t_MachPowerMeter; (*Machine power meter*)
+END_VAR
+(*Forced values*)
+VAR
+	ForceAlarm : BOOL; (*Forced values - alarm*)
+	ForceIntReject : BOOL; (*Forced values - internal reject*)
+END_VAR
+(*EIT*)
+VAR
+	VAR_PackMLv30 : t_OMAC; (*EIT OMAC variables*)
+	VAR_PML : t_DapPML; (*DAP - PML variables*)
+	VAR_WS : t_Weihenstephan; (*Weihenstephan variables*)
+	VAR_EIT : t_EIT; (*EIT variables*)
+	VAR_ChangeOver : t_EITChangeOver; (*Intelli changeover - data to and from EIT*)
+	ChangeoverInProgress : BOOL; (*Intelli changeover in progress*)
+	ErrChangeoverComm : BOOL; (*Intelli changeover - communication error with EIT*)
+	EITRecipeLoadRun : BOOL; (*Recipe load and run request from EIT*)
+END_VAR
+(*Conveyor communication*)
+VAR
+	LbrConv : t_LbrConv;
+	ConvLbr : t_ConvLbr;
+	ConvError1 : BOOL; (*Communication error with conveyor partner 1*)
+	ConvError2 : BOOL; (*Communication error with conveyor partner 2*)
+END_VAR
+(*Reject*)
+VAR
+	ErrRejectDetect : BOOL; (*Reject not detected*)
+	ErrRejectStuck : BOOL; (*Bottle stuck in reject area*)
+	ErrRejectConsec : BOOL; (*Consecutive rejects threshold passed*)
+	ErrRejectBrokenWire : BOOL; (*Error reject encoder broken wire*)
+END_VAR

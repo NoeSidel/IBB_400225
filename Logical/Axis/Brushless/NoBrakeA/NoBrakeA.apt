@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.2.7.54 SP?>
+<AcoposParameterTable>
+  <Root Name="Parameters">
+    <Parameter Name="BRAKE_MODE" ID="90" Value="12" Description="Motor holding brake: Mode" />
+  </Root>
+</AcoposParameterTable>

@@ -1,0 +1,50 @@
+(*Axis*)
+VAR
+	gAxPS : ACP10AXIS_typ;
+	gAxCar : ACP10AXIS_typ;
+	gAxWorm2 : ACP10AXIS_typ;
+	gAxWorm : ACP10AXIS_typ;
+	gAxWormOut : ACP10AXIS_typ;
+	gAxBelt : ACP10AXIS_typ;
+	gAxStar1In : ACP10AXIS_typ;
+	gAxStar2In : ACP10AXIS_typ;
+	gAxStar1Out : ACP10AXIS_typ;
+	gAxStar2Out : ACP10AXIS_typ;
+	gVAxMaster : ACP10VAXIS_typ;
+	gVAxStep : ACP10VAXIS_typ;
+	gVAxDouble : ACP10VAXIS_typ;
+	gAxLabelCheck : ACP10AXIS_typ;
+	gAxCoder : ACP10AXIS_typ;
+END_VAR
+(*Endless position data - for endat encoder*)
+VAR RETAIN
+	gEndlessCar : MC_ENDLESS_POSITION;
+	gEndlessWorm : MC_ENDLESS_POSITION;
+	gEndlessWorm2 : MC_ENDLESS_POSITION;
+	gEndlessWormOut : MC_ENDLESS_POSITION;
+	gEndlessStar1In : MC_ENDLESS_POSITION;
+	gEndlessStar2In : MC_ENDLESS_POSITION;
+	gEndlessStar1Out : MC_ENDLESS_POSITION;
+	gEndlessStar2Out : MC_ENDLESS_POSITION;
+END_VAR
+(*Movement - actual position*)
+VAR RETAIN
+	gVisionVerActPosPts : DINT; (*Vision vertical movement - actual position of the module (points)*)
+	gHeadLiftActPosPts : DINT; (*Head lifting - actual position of the module (points)*)
+END_VAR
+(*Variables*)
+VAR
+	gNumberOfPlates : USINT; (*Carousel number of plates*)
+	gHeadAtZero : USINT; (*Carousel head at zero position*)
+	gPitch : REAL; (*Machine pitch [mm]*)
+	gMachineMaxSpeed : UDINT; (*Machine max speed (bph)*)
+	gConvOutSpeedVal : REAL; (*Outfeed conveyor speed*)
+	gGroupModeArray : ARRAY[1..MAX_BAY] OF UINT; (*Group order*)
+	gGroupModeRoll : INT; (*Group type combination - roll*)
+END_VAR
+(*Safety*)
+VAR
+	gHandEnableUnlock : BOOL; (*Unlock push buttons are enabled on handling*)
+	gHandUnlockState : BOOL; (*Handling guards unlock pushbutton state*)
+	gHandJogPlugged : BOOL; (*Handling - at least one jog is plugged*)
+END_VAR

@@ -1,0 +1,54 @@
+(*Module parameters*)
+VAR
+	ModNum : USINT; (*My own module number*)
+	HomeNumber : UINT; (*Number of motors used during home procedure*)
+END_VAR
+(*Var*)
+VAR
+	Parameters : REFERENCE TO t_IBBParameters; (*Parameters*)
+	Values : REFERENCE TO t_IBBValues; (*Actual values*)
+	Stats : REFERENCE TO t_IBBStats; (*Statistics*)
+	StCyclic : UINT; (*Cyclic sequencer state*)
+	StHome : UINT; (*Home sequencer state*)
+	StAuto : UINT; (*Auto sequencer state*)
+	StControl : UINT; (*Main state machine*)
+	HomeRequired : BOOL; (*Home required*)
+	MasterRequired : BOOL; (*Master required*)
+	RoboxAlarm : BOOL; (*Alarm from Robox CPU*)
+	TimeoutPower : BOOL; (*Timeout during axis poweron*)
+	MissPower : BOOL; (*Power requested but missing*)
+	TimeoutPSU : BOOL; (*Timeout during PSU poweron*)
+	PSUPreWarning : BOOL; (*PSU pre warning*)
+	MaskAllMotors : DINT; (*Mask - all motors*)
+	MaskHomeSeed : DINT; (*Mask - seed used for homing procedure*)
+	MaskHome : UDINT; (*Mask home*)
+	TON1_LifeBit : TON;
+	TON2_LifeBit : TON;
+	TON_LifeBitAlarm : TON;
+	TON_Home : TON; (*Delay between consecutive home command*)
+	TON_TimeoutPower : TON; (*Timeout during axis poweron*)
+	TON_MissPower : TON; (*Timeout to check power requested but missing*)
+	TON_TimeoutPSU : TON; (*Timeout during PSU poweron*)
+	TimeoutLifeBit : BOOL; (*Communication timeout*)
+	RestartMode : USINT;
+	RestartReq : BOOL; (*Request module restart*)
+	TON_ResetInit : TON; (*Reset during init - timer*)
+	ResetInit : BOOL; (*Reset during init*)
+	TON_HomeMaster : TON; (*Delay after home master encoder command sent*)
+END_VAR
+(*Exchange data*)
+VAR
+	RoboxIn : t_RoboxIn; (*Input data from Robox*)
+	RoboxOut : t_RoboxOut; (*Output data to Robox*)
+	IORoboxInput : ARRAY[1..96] OF UINT; (*Input raw data exchanged with Robox*)
+	IORoboxOutput : ARRAY[1..96] OF UINT; (*Output raw data exchanged with Robox*)
+END_VAR
+(*Physical I/O*)
+VAR
+	doPSUEnable : BOOL; (*DC bus PSU - enable*)
+	doPSUReset : BOOL; (*DC bus PSU - reset*)
+	diPSUReady : BOOL; (*DC bus PSU - ready*)
+	diPSUPreWarning : BOOL; (*DC bus PSU - pre warning*)
+	soPSUSafeCh1 : BOOL; (*DC bus PSU - safety enable state - CH1*)
+	soPSUSafeCh2 : BOOL; (*DC bus PSU - safety enable state - CH2*)
+END_VAR

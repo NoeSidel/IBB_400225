@@ -1,0 +1,43 @@
+(********************************************************************
+ * COPYRIGHT --  
+ ********************************************************************
+ * Program: MC
+ * File: MC.var
+ ********************************************************************
+ * Local variables of program MC
+ ********************************************************************)
+(*Insert your comment here.*)
+VAR
+	StartPb : BOOL; (*Cumulative start pushbutton*)
+	AllStart : BOOL; (*All macromodules completed the starting state*)
+	GroupReadyToRun : ARRAY[1..MAX_MACRO] OF BOOL; (*Group is ready to run*)
+	TON_GroupResetting : ARRAY[1..MAX_MACRO] OF TON;
+	R_StartCmd : R_TRIG; (*Rising edge - machine start command*)
+	F_StartCmd : F_TRIG; (*Fallung edge - machine start command*)
+END_VAR
+(*Submodules*)
+VAR
+	TON_StartTimeStop : TON; (*Time for siren in STOP*)
+	TON_StartTimeIdle : TON; (*Time for siren in IDLE*)
+	TON_StartTimeUnfreeze : TON; (*Time for siren during start after freeze*)
+	BootMacroOk : BOOL; (*All macro modules completed the boot procedure*)
+	BlockingMod : UINT; (*Number of the macromodule blocking the system*)
+	FreezeReq : BOOL; (*Freeze request for partially empty the machine*)
+	UnfreezeReq : BOOL; (*Unfreeze request after partial empty procedure*)
+	Frozen : BOOL; (*Machine frozen after partial empty procedure*)
+END_VAR
+(*Reset command*)
+VAR
+	R_Reset : R_TRIG;
+	F_Reset : F_TRIG;
+	R_SafetyReset : R_TRIG;
+	F_SafetyReset : F_TRIG;
+END_VAR
+(*Local transition*)
+VAR
+	ResettingOk : BOOL; (*Local condition for transition from resetting to idle*)
+	StartingOk : BOOL; (*Local condition for transition from starting to execute*)
+	ClearingOk : BOOL; (*Local condition for transition from clearing to stopped*)
+	AbortingOk : BOOL; (*Local condition for transition from aborting to aborted*)
+	StoppingOk : BOOL; (*Local condition for transition from stopping to stopped*)
+END_VAR

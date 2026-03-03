@@ -1,0 +1,600 @@
+AllSafeModuleOk,POE\Main\Code.GB,10,OUT,158,37,Write,,BOOL,,,VAR,LOCAL,,All safe module ok
+AllSafeModuleOk,POE\Main\Code.GB,11,IN,48,25,Read,,BOOL,,,VAR,LOCAL,,All safe module ok
+AllSafeModuleOk,POE\Main\ExchangeOut.GB,9,IN,34,14,Read,,BOOL,,,VAR,LOCAL,,All safe module ok
+AllSafeModuleOk,POE\Main\Jog.GB,1,IN,22,52,Read,,BOOL,,,VAR,LOCAL,,All safe module ok
+AllSafeModuleOk,POE\Main\Jog.GB,3,IN,280,52,Read,,BOOL,,,VAR,LOCAL,,All safe module ok
+AllSafeModuleOk,POE\Main\Jog.GB,5,IN,30,52,Read,,BOOL,,,VAR,LOCAL,,All safe module ok
+AxBelt_AxisStatus,POE\Main\Motion.GB,8,OUT,10,76,Write,,DWORD,,,VAR,LOCAL,,
+AxBelt_DiagCode,POE\Main\Motion.GB,8,OUT,9,78,Write,,WORD,,,VAR,LOCAL,,
+AxBelt_Enabled,POE\Main\Motion.GB,8,OUT,93,79,Write,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxBelt_Enabled,POE\Main\Motion.GB,22,IN,484,39,Read,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxBelt_Error,POE\Main\ExchangeOut.GB,11,IN,65,20,Read,,BOOL,,,VAR,LOCAL,,
+AxBelt_Error,POE\Main\Motion.GB,8,OUT,8,82,Write,,BOOL,,,VAR,LOCAL,,
+AxBelt_NotErrFunc,POE\Main\Motion.GB,8,OUT,11,76,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxBelt_PowerOff,POE\Main\Motion.GB,8,OUT,180,79,Write,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxBelt_PowerOff,POE\Main\Motion.GB,22,IN,489,38,Read,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxBelt_Ready,POE\Main\Motion.GB,8,OUT,12,81,Write,,BOOL,,,VAR,LOCAL,,
+AxBelt_SafeState,POE\Main\Motion.GB,8,OUT,185,78,Write,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxBelt_SafeState,POE\Main\Motion.GB,22,IN,642,38,Read,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxBelt_StandStill,POE\Main\Motion.GB,8,OUT,7,78,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxBelt_StandStill,POE\Main\Motion.GB,25,IN,498,38,Read,,SAFEBOOL,,,VAR,LOCAL,,
+AxCarousel_AxisStatus,POE\Main\Motion.GB,5,OUT,59,71,Write,,DWORD,,,VAR,LOCAL,,
+AxCarousel_DiagCode,POE\Main\Motion.GB,5,OUT,58,72,Write,,WORD,,,VAR,LOCAL,,
+AxCarousel_Enabled,POE\Main\Motion.GB,5,OUT,92,74,Write,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxCarousel_Enabled,POE\Main\Motion.GB,22,IN,482,17,Read,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxCarousel_Error,POE\Main\ExchangeOut.GB,11,IN,59,20,Read,,BOOL,,,VAR,LOCAL,,
+AxCarousel_Error,POE\Main\Motion.GB,5,OUT,57,77,Write,,BOOL,,,VAR,LOCAL,,
+AxCarousel_NotErrFunc,POE\Main\Motion.GB,5,OUT,60,71,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxCarousel_PowerOff,POE\Main\Motion.GB,5,OUT,179,73,Write,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxCarousel_PowerOff,POE\Main\Motion.GB,22,IN,490,17,Read,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxCarousel_Ready,POE\Main\Motion.GB,5,OUT,61,75,Write,,BOOL,,,VAR,LOCAL,,
+AxCarousel_SafeState,POE\Main\Motion.GB,5,OUT,184,73,Write,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxCarousel_SafeState,POE\Main\Motion.GB,22,IN,643,17,Read,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxCarousel_StandStill,POE\Main\Motion.GB,5,OUT,56,73,Write,,SAFEBOOL,,,VAR,LOCAL,,Standstill
+AxCarousel_StandStill,POE\Main\Motion.GB,25,IN,496,17,Read,,SAFEBOOL,,,VAR,LOCAL,,Standstill
+AxisSafeState,POE\Main\Motion.GB,24,OUT,625,78,Write,,SAFEBOOL,,,VAR,LOCAL,,All axis are in safe state
+AxisSafeState,POE\Main\Motion.GB,25,IN,653,39,Read,,SAFEBOOL,,,VAR,LOCAL,,All axis are in safe state
+AxStar1In_AxisStatus,POE\Main\Motion.GB,17,OUT,19,65,Write,,DWORD,,,VAR,LOCAL,,
+AxStar1In_DiagCode,POE\Main\Motion.GB,14,OUT,18,66,Write,,WORD,,,VAR,LOCAL,,
+AxStar1In_Enabled,POE\Main\Motion.GB,17,OUT,94,68,Write,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxStar1In_Enabled,POE\Main\Motion.GB,23,IN,485,31,Read,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxStar1In_Error,POE\Main\ExchangeOut.GB,11,IN,70,20,Read,,BOOL,,,VAR,LOCAL,,
+AxStar1In_Error,POE\Main\Motion.GB,14,OUT,17,71,Write,,BOOL,,,VAR,LOCAL,,
+AxStar1In_NotErrFunc,POE\Main\Motion.GB,17,OUT,20,64,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxStar1In_PowerOff,POE\Main\Motion.GB,17,OUT,181,67,Write,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxStar1In_PowerOff,POE\Main\Motion.GB,23,IN,488,32,Read,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxStar1In_Ready,POE\Main\Motion.GB,17,OUT,21,69,Write,,BOOL,,,VAR,LOCAL,,
+AxStar1In_SafeState,POE\Main\Motion.GB,17,OUT,186,66,Write,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxStar1In_SafeState,POE\Main\Motion.GB,23,IN,641,32,Read,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxStar1In_StandStill,POE\Main\Motion.GB,14,OUT,16,67,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxStar1In_StandStill,POE\Main\Motion.GB,26,IN,499,32,Read,,SAFEBOOL,,,VAR,LOCAL,,
+AxStar1Out_AxisStatus,POE\Main\Motion.GB,20,OUT,38,62,Write,,DWORD,,,VAR,LOCAL,,
+AxStar1Out_DiagCode,POE\Main\Motion.GB,20,OUT,37,63,Write,,WORD,,,VAR,LOCAL,,
+AxStar1Out_Enabled,POE\Main\Motion.GB,20,OUT,96,65,Write,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxStar1Out_Enabled,POE\Main\Motion.GB,23,IN,487,74,Read,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxStar1Out_Error,POE\Main\ExchangeOut.GB,13,IN,80,20,Read,,BOOL,,,VAR,LOCAL,,
+AxStar1Out_Error,POE\Main\Motion.GB,20,OUT,36,68,Write,,BOOL,,,VAR,LOCAL,,
+AxStar1Out_NotErrFunc,POE\Main\Motion.GB,20,OUT,39,62,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxStar1Out_PowerOff,POE\Main\Motion.GB,20,OUT,183,64,Write,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxStar1Out_PowerOff,POE\Main\Motion.GB,23,IN,492,74,Read,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxStar1Out_Ready,POE\Main\Motion.GB,20,OUT,40,67,Write,,BOOL,,,VAR,LOCAL,,
+AxStar1Out_SafeState,POE\Main\Motion.GB,20,OUT,188,64,Write,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxStar1Out_SafeState,POE\Main\Motion.GB,23,IN,644,74,Read,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxStar1Out_StandStill,POE\Main\Motion.GB,20,OUT,35,64,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxStar1Out_StandStill,POE\Main\Motion.GB,26,IN,501,74,Read,,SAFEBOOL,,,VAR,LOCAL,,
+AxStar2In_AxisStatus,POE\Main\Motion.GB,17,OUT,28,66,Write,,DWORD,,,VAR,LOCAL,,
+AxStar2In_DiagCode,POE\Main\Motion.GB,17,OUT,27,66,Write,,WORD,,,VAR,LOCAL,,
+AxStar2In_Enabled,POE\Main\Motion.GB,17,OUT,95,68,Write,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxStar2In_Enabled,POE\Main\Motion.GB,23,IN,486,53,Read,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxStar2In_Error,POE\Main\ExchangeOut.GB,11,IN,75,20,Read,,BOOL,,,VAR,LOCAL,,
+AxStar2In_Error,POE\Main\Motion.GB,17,OUT,26,71,Write,,BOOL,,,VAR,LOCAL,,
+AxStar2In_NotErrFunc,POE\Main\Motion.GB,17,OUT,29,64,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxStar2In_PowerOff,POE\Main\Motion.GB,17,OUT,182,67,Write,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxStar2In_PowerOff,POE\Main\Motion.GB,23,IN,491,53,Read,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxStar2In_Ready,POE\Main\Motion.GB,17,OUT,30,69,Write,,BOOL,,,VAR,LOCAL,,
+AxStar2In_SafeState,POE\Main\Motion.GB,17,OUT,187,66,Write,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxStar2In_SafeState,POE\Main\Motion.GB,23,IN,640,53,Read,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxStar2In_StandStill,POE\Main\Motion.GB,17,OUT,25,67,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxStar2In_StandStill,POE\Main\Motion.GB,26,IN,500,53,Read,,SAFEBOOL,,,VAR,LOCAL,,
+AxStar2Out_AxisStatus,POE\Main\Motion.GB,23,OUT,243,66,Write,,DWORD,,,VAR,LOCAL,,
+AxStar2Out_DiagCode,POE\Main\Motion.GB,23,OUT,242,67,Write,,WORD,,,VAR,LOCAL,,
+AxStar2Out_Enabled,POE\Main\Motion.GB,23,IN,502,95,Read,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxStar2Out_Enabled,POE\Main\Motion.GB,23,OUT,247,69,Write,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxStar2Out_Error,POE\Main\ExchangeOut.GB,13,IN,90,20,Read,,BOOL,,,VAR,LOCAL,,
+AxStar2Out_Error,POE\Main\Motion.GB,23,OUT,241,72,Write,,BOOL,,,VAR,LOCAL,,
+AxStar2Out_NotErrFunc,POE\Main\Motion.GB,23,OUT,244,66,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxStar2Out_PowerOff,POE\Main\Motion.GB,23,IN,503,95,Read,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxStar2Out_PowerOff,POE\Main\Motion.GB,23,OUT,250,68,Write,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxStar2Out_Ready,POE\Main\Motion.GB,23,OUT,245,71,Write,,BOOL,,,VAR,LOCAL,,
+AxStar2Out_SafeState,POE\Main\Motion.GB,23,IN,645,95,Read,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxStar2Out_SafeState,POE\Main\Motion.GB,23,OUT,251,68,Write,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxStar2Out_StandStill,POE\Main\Motion.GB,20,OUT,240,68,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxStar2Out_StandStill,POE\Main\Motion.GB,26,IN,504,95,Read,,SAFEBOOL,,,VAR,LOCAL,,
+AxWorm2_AxisStatus,POE\Main\Motion.GB,11,OUT,366,69,Write,,DWORD,,,VAR,LOCAL,,
+AxWorm2_DiagCode,POE\Main\Motion.GB,11,OUT,365,69,Write,,WORD,,,VAR,LOCAL,,
+AxWorm2_Enabled,POE\Main\Motion.GB,11,OUT,374,71,Write,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxWorm2_Enabled,POE\Main\Motion.GB,22,IN,506,86,Read,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxWorm2_Error,POE\Main\ExchangeOut.GB,13,IN,321,20,Read,,BOOL,,,VAR,LOCAL,,
+AxWorm2_Error,POE\Main\Motion.GB,11,OUT,364,74,Write,,BOOL,,,VAR,LOCAL,,
+AxWorm2_NotErrFunc,POE\Main\Motion.GB,11,OUT,367,68,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxWorm2_PowerOff,POE\Main\Motion.GB,11,OUT,380,70,Write,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxWorm2_PowerOff,POE\Main\Motion.GB,22,IN,508,85,Read,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxWorm2_Ready,POE\Main\Motion.GB,11,OUT,368,73,Write,,BOOL,,,VAR,LOCAL,,
+AxWorm2_SafeState,POE\Main\Motion.GB,11,OUT,382,70,Write,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxWorm2_SafeState,POE\Main\Motion.GB,22,IN,647,85,Read,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxWorm2_StandStill,POE\Main\Motion.GB,11,OUT,363,70,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxWorm2_StandStill,POE\Main\Motion.GB,25,IN,510,87,Read,,SAFEBOOL,,,VAR,LOCAL,,
+AxWorm_AxisStatus,POE\Main\Motion.GB,8,OUT,357,72,Write,,DWORD,,,VAR,LOCAL,,
+AxWorm_DiagCode,POE\Main\Motion.GB,8,OUT,356,74,Write,,WORD,,,VAR,LOCAL,,
+AxWorm_Enabled,POE\Main\Motion.GB,11,OUT,373,75,Write,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxWorm_Enabled,POE\Main\Motion.GB,22,IN,505,62,Read,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxWorm_Error,POE\Main\ExchangeOut.GB,13,IN,319,20,Read,,BOOL,,,VAR,LOCAL,,
+AxWorm_Error,POE\Main\Motion.GB,8,OUT,355,78,Write,,BOOL,,,VAR,LOCAL,,
+AxWorm_NotErrFunc,POE\Main\Motion.GB,8,OUT,358,72,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxWorm_PowerOff,POE\Main\Motion.GB,8,OUT,379,75,Write,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxWorm_PowerOff,POE\Main\Motion.GB,22,IN,507,62,Read,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxWorm_Ready,POE\Main\Motion.GB,8,OUT,359,77,Write,,BOOL,,,VAR,LOCAL,,
+AxWorm_SafeState,POE\Main\Motion.GB,11,OUT,381,74,Write,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxWorm_SafeState,POE\Main\Motion.GB,22,IN,646,62,Read,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxWorm_StandStill,POE\Main\Motion.GB,8,OUT,354,74,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxWorm_StandStill,POE\Main\Motion.GB,25,IN,509,62,Read,,SAFEBOOL,,,VAR,LOCAL,,
+AxWormOut_AxisStatus,POE\Main\Motion.GB,14,OUT,574,68,Write,,DWORD,,,VAR,LOCAL,,
+AxWormOut_DiagCode,POE\Main\Motion.GB,14,OUT,573,68,Write,,WORD,,,VAR,LOCAL,,
+AxWormOut_Enabled,POE\Main\Motion.GB,14,OUT,579,70,Write,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxWormOut_Enabled,POE\Main\Motion.GB,23,IN,608,10,Read,,BOOL,,,VAR,LOCAL,,Ready to power on
+AxWormOut_Error,POE\Main\ExchangeOut.GB,13,IN,434,20,Read,,BOOL,,,VAR,LOCAL,,
+AxWormOut_Error,POE\Main\Motion.GB,14,OUT,572,72,Write,,BOOL,,,VAR,LOCAL,,
+AxWormOut_NotErrFunc,POE\Main\Motion.GB,14,OUT,575,66,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxWormOut_PowerOff,POE\Main\Motion.GB,14,OUT,582,69,Write,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxWormOut_PowerOff,POE\Main\Motion.GB,23,IN,613,9,Read,,SAFEBOOL,,,VAR,LOCAL,,Powered off
+AxWormOut_Ready,POE\Main\Motion.GB,14,OUT,576,71,Write,,BOOL,,,VAR,LOCAL,,
+AxWormOut_SafeState,POE\Main\Motion.GB,14,OUT,583,69,Write,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxWormOut_SafeState,POE\Main\Motion.GB,23,IN,661,9,Read,,SAFEBOOL,,,VAR,LOCAL,,Axis in safe state
+AxWormOut_StandStill,POE\Main\Motion.GB,14,OUT,571,69,Write,,SAFEBOOL,,,VAR,LOCAL,,
+AxWormOut_StandStill,POE\Main\Motion.GB,26,IN,621,11,Read,,SAFEBOOL,,,VAR,LOCAL,,
+Bay45SafeModuleOk,POE\Main\Code.GB,6,OUT,183,38,Write,,BOOL,,,VAR,LOCAL,,All cabinet bay 4,5 safe modules are ok
+Bay45SafeModuleOk,POE\Main\Code.GB,9,IN,196,44,Read,,BOOL,,,VAR,LOCAL,,All cabinet bay 4,5 safe modules are ok
+BayUnlockReady,POE\Main\Doors.GB,10,IN,145,19,Read,,SAFEBOOL,,,VAR,LOCAL,,Unlock ready from bay
+BayUnlockReady,POE\Main\Doors.GB,11,OUT,259,50,Write,,SAFEBOOL,,,VAR,LOCAL,,Unlock ready from bay
+BayUnlockReady,POE\Main\Doors.GB,13,IN,146,19,Read,,SAFEBOOL,,,VAR,LOCAL,,Unlock ready from bay
+BayUnlockReady,POE\Main\Doors.GB,13,IN,144,19,Read,,SAFEBOOL,,,VAR,LOCAL,,Unlock ready from bay
+CabinetSafeModuleOk,POE\Main\Code.GB,4,OUT,136,34,Write,,BOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+CabinetSafeModuleOk,POE\Main\Code.GB,9,IN,159,19,Read,,BOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+CabinetSafeModuleOk,POE\Main\Emergency.GB,3,IN,46,37,Read,,BOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+CabinetSafeModuleOk,POE\Main\Line.GB,1,IN,151,26,Read,,BOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+CabinetSafeModuleOk,POE\Main\Line.GB,5,IN,90,51,Read,,BOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+CabinetSafeModuleOk,POE\Main\Line.GB,9,IN,143,34,Read,,BOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+EDM_EnableAir,POE\Main\Line.GB,0,,170,53,,,,,,VAR,FB,,Enable air function block - CH1
+EDM_EnableCoder,POE\Main\Line.GB,8,,142,61,,,,,,VAR,FB,,Enable coder function block
+EDM_EnablePlatesCh1,POE\Main\Line.GB,4,,108,78,,,,,,VAR,FB,,Enable plates and IBB function block - CH1
+Emergency,POE\Main\Emergency.GB,3,IN,49,12,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency
+Emergency,POE\Main\Emergency.GB,3,OUT,50,0,Write,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency
+Emergency,POE\Main\ExchangeOut.GB,9,IN,42,14,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency
+Emergency,POE\Main\Line.GB,1,IN,17,36,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency
+Emergency,POE\Main\Line.GB,9,IN,120,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency
+Emergency,POE\Main\Motion.GB,1,IN,86,42,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency
+Emergency_FB,POE\Main\Emergency.GB,2,,129,64,,,,,,VAR,FB,,
+EmergencyBay,POE\Main\Emergency.GB,1,OUT,163,12,Write,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - only bay
+EmergencyBay,POE\Main\Emergency.GB,3,IN,204,39,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - only bay
+EmergencyBay,POE\Main\Emergency.GB,7,IN,219,36,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - only bay
+EmergencyBay,POE\Main\ExchangeOut.GB,9,IN,461,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - only bay
+EmergencyDelayed,POE\Main\Emergency.GB,3,OUT,42,39,Write,,SAFEBOOL,,,VAR,LOCAL,,Delayed emergency
+EmergencyDelayed,POE\Main\Line.GB,1,IN,223,36,Read,,SAFEBOOL,,,VAR,LOCAL,,Delayed emergency
+EmergencyDelayed,POE\Main\Line.GB,5,IN,109,19,Read,,SAFEBOOL,,,VAR,LOCAL,,Delayed emergency
+EmergencyDelayed,POE\Main\Line.GB,7,IN,72,36,Read,,SAFEBOOL,,,VAR,LOCAL,,Delayed emergency
+EmergencyDelayed,POE\Main\Line.GB,7,IN,50,36,Read,,SAFEBOOL,,,VAR,LOCAL,,Delayed emergency
+EmergencyDelayed,POE\Main\Line.GB,9,IN,241,36,Read,,SAFEBOOL,,,VAR,LOCAL,,Delayed emergency
+EmergencyHandling,POE\Main\Emergency.GB,2,OUT,228,12,Write,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - only handling
+EmergencyHandling,POE\Main\Emergency.GB,3,IN,203,18,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - only handling
+EmergencyHandling,POE\Main\Emergency.GB,5,IN,56,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - only handling
+EmergencyHandling,POE\Main\Emergency.GB,7,IN,218,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - only handling
+EmergencyLabeller,POE\Main\Emergency.GB,3,IN,53,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - labeller
+EmergencyLabeller,POE\Main\Emergency.GB,3,OUT,205,12,Write,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - labeller
+EmergencyLabeller,POE\Main\ExchangeOut.GB,13,IN,414,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - labeller
+EmergencyNoBay,POE\Main\Emergency.GB,5,IN,69,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay
+EmergencyNoBay,POE\Main\Emergency.GB,5,IN,57,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay
+EmergencyNoBay,POE\Main\Emergency.GB,5,IN,63,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay
+EmergencyNoBay,POE\Main\Emergency.GB,5,IN,75,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay
+EmergencyNoBay,POE\Main\Emergency.GB,6,OUT,55,77,Write,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay
+EmergencyNoBay,POE\Main\Emergency.GB,7,IN,81,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay
+EmergencyPeninsula,POE\Main\Emergency.GB,3,IN,209,60,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - only PSL peninsula
+EmergencyPeninsula,POE\Main\Emergency.GB,3,OUT,208,12,Write,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - only PSL peninsula
+EmergencyPeninsula,POE\Main\Emergency.GB,5,IN,214,36,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - only PSL peninsula
+EmergencyPeninsula,POE\Main\ExchangeOut.GB,9,IN,460,36,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - only PSL peninsula
+EmergencyToBay1,POE\Main\Emergency.GB,6,OUT,58,36,Write,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay 1
+EmergencyToBay1,POE\Main\ExchangeOut.GB,1,IN,233,6,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay 1
+EmergencyToBay2,POE\Main\Emergency.GB,6,OUT,64,36,Write,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay 2
+EmergencyToBay2,POE\Main\ExchangeOut.GB,1,IN,240,6,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay 2
+EmergencyToBay3,POE\Main\Emergency.GB,6,OUT,70,36,Write,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay 3
+EmergencyToBay3,POE\Main\ExchangeOut.GB,1,IN,247,6,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay 3
+EmergencyToBay4,POE\Main\Emergency.GB,6,OUT,76,36,Write,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay 4
+EmergencyToBay4,POE\Main\ExchangeOut.GB,3,IN,111,4,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay 4
+EmergencyToBay5,POE\Main\Emergency.GB,8,OUT,82,36,Write,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay 5
+EmergencyToBay5,POE\Main\ExchangeOut.GB,3,IN,169,3,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without bay 5
+EmergencyToPeninsula,POE\Main\Emergency.GB,8,OUT,217,77,Write,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without peninsula
+EmergencyToPeninsula,POE\Main\ExchangeOut.GB,15,IN,447,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Immediate emergency - total without peninsula
+EnableAirCmd,POE\Main\ExchangeOut.GB,9,IN,37,11,Read,,SAFEBOOL,,,VAR,LOCAL,,Enable air command
+EnableAirCmd,POE\Main\Line.GB,1,IN,153,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Enable air command
+EnableAirCmd,POE\Main\Line.GB,2,OUT,222,77,Write,,SAFEBOOL,,,VAR,LOCAL,,Enable air command
+EnableAirCmd,POE\Main\Line.GB,3,IN,155,18,Read,,SAFEBOOL,,,VAR,LOCAL,,Enable air command
+EnableAirOneCh,POE\Main\Line.GB,2,OUT,154,77,Write,,SAFEBOOL,,,VAR,LOCAL,,Enable air command in one channel mode
+EnableAirOneCh,POE\Main\Line.GB,3,IN,207,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Enable air command in one channel mode
+EnableAirTwoCh,POE\Main\Line.GB,3,IN,217,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Enable air command in tho channel mode
+EnableAirTwoCh,POE\Main\Line.GB,3,IN,212,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Enable air command in tho channel mode
+EnableAirTwoCh,POE\Main\Line.GB,4,OUT,201,77,Write,,SAFEBOOL,,,VAR,LOCAL,,Enable air command in tho channel mode
+errEmergency,POE\Main\Emergency.GB,3,OUT,43,0,Write,,BOOL,,,VAR,LOCAL,,Emergency input - error
+ErrManyJogBay,POE\Main\ExchangeOut.GB,11,IN,311,23,Read,,BOOL,,,VAR,LOCAL,,Too many jog connected on bay
+ErrManyJogBay,POE\Main\Jog.GB,6,OUT,35,34,Write,,BOOL,,,VAR,LOCAL,,Too many jog connected on bay
+ErrManyJogHand,POE\Main\ExchangeOut.GB,11,IN,309,23,Read,,BOOL,,,VAR,LOCAL,,Too many jog connected on handling
+ErrManyJogHand,POE\Main\Jog.GB,2,OUT,27,32,Write,,BOOL,,,VAR,LOCAL,,Too many jog connected on handling
+ErrManyJogOp4_5,POE\Main\ExchangeOut.GB,11,IN,430,23,Read,,BOOL,,,VAR,LOCAL,,Too many jog connected on OP 4 - 5
+ErrManyJogOp4_5,POE\Main\Jog.GB,4,OUT,285,32,Write,,BOOL,,,VAR,LOCAL,,Too many jog connected on OP 4 - 5
+F_Reset,POE\Main\Code.GB,10,,362,51,,,,,,VAR,FB,,Reset command falling pulse
+FlexibleSafeModuleOk,POE\Main\Code.GB,10,IN,169,28,Read,,BOOL,,,VAR,LOCAL,,All flexible bay safe modules are ok
+FlexibleSafeModuleOk,POE\Main\Code.GB,10,OUT,156,31,Write,,BOOL,,,VAR,LOCAL,,All flexible bay safe modules are ok
+Guard1,POE\Main\Doors.GB,0,,59,51,,,,,,VAR,FB,,Guard 1 FB
+Guard10,POE\Main\Doors.GB,12,,174,51,,,,,,VAR,FB,,Guard 10 FB
+Guard10Ok,POE\Main\Doors.GB,13,OUT,128,100,Write,,SAFEBOOL,,,VAR,LOCAL,,Guard 10 closed and locked
+Guard10Ok,POE\Main\Doors.GB,22,IN,366,41,Read,,SAFEBOOL,,,VAR,LOCAL,,Guard 10 closed and locked
+Guard11,POE\Main\Doors.GB,12,,187,51,,,,,,VAR,FB,,Guard 11 FB
+Guard11Ok,POE\Main\Doors.GB,13,OUT,120,100,Write,,SAFEBOOL,,,VAR,LOCAL,,Guard 11 closed and locked
+Guard11Ok,POE\Main\Doors.GB,22,IN,431,62,Read,,SAFEBOOL,,,VAR,LOCAL,,Guard 11 closed and locked
+Guard1Ok,POE\Main\Doors.GB,1,OUT,40,1,Write,,SAFEBOOL,,,VAR,LOCAL,,Guard 1 closed and locked
+Guard1Ok,POE\Main\Doors.GB,19,IN,349,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Guard 1 closed and locked
+Guard2,POE\Main\Doors.GB,0,,72,51,,,,,,VAR,FB,,Guard 2 FB
+Guard2Ok,POE\Main\Doors.GB,1,OUT,32,1,Write,,SAFEBOOL,,,VAR,LOCAL,,Guard 2 closed and locked
+Guard2Ok,POE\Main\Doors.GB,19,IN,429,41,Read,,SAFEBOOL,,,VAR,LOCAL,,Guard 2 closed and locked
+Guard3,POE\Main\Doors.GB,3,,85,51,,,,,,VAR,FB,,Guard 3 FB
+Guard3Ok,POE\Main\Doors.GB,4,OUT,20,1,Write,,SAFEBOOL,,,VAR,LOCAL,,Guard 3 closed and locked
+Guard3Ok,POE\Main\Doors.GB,19,IN,351,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Guard 3 closed and locked
+Guard5,POE\Main\Doors.GB,3,,470,51,,,,,,VAR,FB,,Guard 5 FB
+Guard5Ok,POE\Main\Doors.GB,4,OUT,453,2,Write,,SAFEBOOL,,,VAR,LOCAL,,Guard 5 closed and locked
+Guard5Ok,POE\Main\Doors.GB,19,IN,511,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Guard 5 closed and locked
+Guard6,POE\Main\Doors.GB,3,,496,51,,,,,,VAR,FB,,Guard 6 FB
+Guard6Ok,POE\Main\Doors.GB,7,OUT,479,2,Write,,SAFEBOOL,,,VAR,LOCAL,,Guard 6 closed and locked
+Guard6Ok,POE\Main\Doors.GB,22,IN,528,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Guard 6 closed and locked
+Guard7,POE\Main\Doors.GB,9,,98,51,,,,,,VAR,FB,,Guard 7 FB
+Guard7Ok,POE\Main\Doors.GB,10,OUT,9,1,Write,,SAFEBOOL,,,VAR,LOCAL,,Guard 7 closed and locked
+Guard7Ok,POE\Main\Doors.GB,22,IN,353,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Guard 7 closed and locked
+Guard9,POE\Main\Doors.GB,9,,161,51,,,,,,VAR,FB,,Guard 9 FB
+Guard9Ok,POE\Main\Doors.GB,13,OUT,136,1,Write,,SAFEBOOL,,,VAR,LOCAL,,Guard 9 closed and locked
+Guard9Ok,POE\Main\Doors.GB,22,IN,365,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Guard 9 closed and locked
+HanHm_Doors,POE\Main\ExchangeOut.GB,15,OUT,417,22,Write,,SAFEBOOL,,,VAR,LOCAL,,Doors closed
+HanHm_Doors,POE\Main\NetworkOut.GB,1,IN,5,26,Read,,SAFEBOOL,,,VAR,LOCAL,,Doors closed
+HanHm_Emergency,POE\Main\ExchangeOut.GB,13,OUT,415,22,Write,,SAFEBOOL,,,VAR,LOCAL,,No emergency pressed
+HanHm_Emergency,POE\Main\NetworkOut.GB,1,IN,2,22,Read,,SAFEBOOL,,,VAR,LOCAL,,No emergency pressed
+HanPen_Emergency,POE\Main\ExchangeOut.GB,15,OUT,448,37,Write,,SAFEBOOL,,,VAR,LOCAL,,No emergency pressed on handling
+HanPen_Emergency,POE\Main\NetworkOut.GB,1,IN,15,21,Read,,SAFEBOOL,,,VAR,LOCAL,,No emergency pressed on handling
+HanPen_Spare02,POE\Main\NetworkOut.GB,1,IN,18,23,Read,,SAFEBOOL,,,VAR,LOCAL,,Spare
+HanPen_Spare03,POE\Main\NetworkOut.GB,1,IN,20,23,Read,,SAFEBOOL,,,VAR,LOCAL,,Spare
+HanPen_Spare04,POE\Main\NetworkOut.GB,1,IN,22,23,Read,,SAFEBOOL,,,VAR,LOCAL,,Spare
+HanPen_Spare05,POE\Main\NetworkOut.GB,1,IN,24,23,Read,,SAFEBOOL,,,VAR,LOCAL,,Spare
+HanPen_Spare06,POE\Main\NetworkOut.GB,1,IN,26,23,Read,,SAFEBOOL,,,VAR,LOCAL,,Spare
+HanPen_Spare07,POE\Main\NetworkOut.GB,1,IN,28,23,Read,,SAFEBOOL,,,VAR,LOCAL,,Spare
+HanPen_Spare08,POE\Main\NetworkOut.GB,1,IN,30,23,Read,,SAFEBOOL,,,VAR,LOCAL,,Spare
+IBBSafeModuleOk,POE\Main\Code.GB,8,OUT,329,68,Write,,BOOL,,,VAR,LOCAL,,IBB safe modules are ok
+IBBSafeModuleOk,POE\Main\Code.GB,9,IN,348,86,Read,,BOOL,,,VAR,LOCAL,,IBB safe modules are ok
+JogCmd,POE\Main\ExchangeOut.GB,11,IN,55,16,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command
+JogCmd,POE\Main\Jog.GB,12,OUT,159,52,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog command
+JogCmd,POE\Main\Motion.GB,4,IN,204,19,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command
+JogCmdBay4_5,POE\Main\Jog.GB,10,OUT,197,13,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog command - bay 4 - 5
+JogCmdBay4_5,POE\Main\Jog.GB,11,IN,155,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command - bay 4 - 5
+JogCmdDelayed,POE\Main\Motion.GB,4,IN,99,48,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command delayed
+JogCmdDelayed,POE\Main\Motion.GB,4,OUT,206,38,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog command delayed
+JogCmdDelayed,POE\Main\Motion.GB,7,IN,377,49,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command delayed
+JogCmdDelayed,POE\Main\Motion.GB,7,IN,100,47,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command delayed
+JogCmdDelayed,POE\Main\Motion.GB,10,IN,378,49,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command delayed
+JogCmdDelayed,POE\Main\Motion.GB,13,IN,581,50,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command delayed
+JogCmdDelayed,POE\Main\Motion.GB,16,IN,110,55,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command delayed
+JogCmdDelayed,POE\Main\Motion.GB,16,IN,112,55,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command delayed
+JogCmdDelayed,POE\Main\Motion.GB,19,IN,101,56,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command delayed
+JogCmdDelayed,POE\Main\Motion.GB,22,IN,248,52,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command delayed
+JogCmdErrBay4_5,POE\Main\Jog.GB,10,OUT,198,65,Write,,BOOL,,,VAR,LOCAL,,Jog command error - bay 4 - 5
+JogCmdErrOp4_5,POE\Main\Jog.GB,10,OUT,191,65,Write,,BOOL,,,VAR,LOCAL,,Jog command error - OP4 - 5
+JogCmdErrOpBay1_3,POE\Main\Jog.GB,8,OUT,359,62,Write,,BOOL,,,VAR,LOCAL,,Jog command error - OP all + bay 1 - 3
+JogCmdOp4_5,POE\Main\Jog.GB,8,OUT,190,14,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog command - OP4 - 5
+JogCmdOp4_5,POE\Main\Jog.GB,11,IN,393,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command - OP4 - 5
+JogCmdOpBay1_3,POE\Main\Jog.GB,8,OUT,358,11,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog command - OP all + bay 1 - 3
+JogCmdOpBay1_3,POE\Main\Jog.GB,11,IN,153,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command - OP all + bay 1 - 3
+JogCmdResetBay4_5,POE\Main\Jog.GB,8,,251,53,,,,,,VAR,FB,,Jog command reset - bay 4 - 5
+JogCmdResetOp4_5,POE\Main\Jog.GB,6,,249,52,,,,,,VAR,FB,,Jog command reset - OP4 - 5
+JogCmdResetOpBay1_3,POE\Main\Jog.GB,6,,392,52,,,,,,VAR,FB,,Jog command reset - OP all + bay 1 - 3
+JogDoorClosed,POE\Main\Doors.GB,17,OUT,393,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog mode only with door closed
+JogDoorClosed,POE\Main\Doors.GB,31,IN,391,18,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode only with door closed
+JogDoorClosed,POE\Main\Doors.GB,31,IN,389,18,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode only with door closed
+JogGuardsOk,POE\Main\Doors.GB,32,OUT,384,7,Write,,SAFEBOOL,,,VAR,LOCAL,,All guards closed and locked - ok for jog
+JogGuardsOk,POE\Main\ExchangeOut.GB,9,IN,85,9,Read,,SAFEBOOL,,,VAR,LOCAL,,All guards closed and locked - ok for jog
+JogGuardsOk,POE\Main\Jog.GB,12,IN,157,23,Read,,SAFEBOOL,,,VAR,LOCAL,,All guards closed and locked - ok for jog
+JogGuardsOk,POE\Main\Line.GB,7,IN,51,57,Read,,SAFEBOOL,,,VAR,LOCAL,,All guards closed and locked - ok for jog
+JogGuardsOk,POE\Main\Line.GB,7,IN,73,57,Read,,SAFEBOOL,,,VAR,LOCAL,,All guards closed and locked - ok for jog
+JogGuardsOk,POE\Main\Motion.GB,1,IN,189,16,Read,,SAFEBOOL,,,VAR,LOCAL,,All guards closed and locked - ok for jog
+JogPosOkBay1,POE\Main\Jog.GB,6,OUT,53,74,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in bay 1
+JogPosOkBay1,POE\Main\Jog.GB,7,IN,365,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in bay 1
+JogPosOkBay2,POE\Main\Jog.GB,6,OUT,54,74,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in bay 2
+JogPosOkBay2,POE\Main\Jog.GB,7,IN,366,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in bay 2
+JogPosOkBay3,POE\Main\Jog.GB,6,OUT,55,74,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in bay 3
+JogPosOkBay3,POE\Main\Jog.GB,7,IN,367,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in bay 3
+JogPosOkBay4,POE\Main\Jog.GB,6,OUT,56,74,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in bay 4
+JogPosOkBay4,POE\Main\Jog.GB,9,IN,202,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in bay 4
+JogPosOkBay5,POE\Main\Jog.GB,6,OUT,57,74,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in bay 5
+JogPosOkBay5,POE\Main\Jog.GB,9,IN,203,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in bay 5
+JogPosOkOp2,POE\Main\Doors.GB,19,IN,328,41,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 2
+JogPosOkOp2,POE\Main\Jog.GB,2,OUT,47,74,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 2
+JogPosOkOp2,POE\Main\Jog.GB,7,IN,361,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 2
+JogPosOkOp3,POE\Main\Doors.GB,19,IN,344,41,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 3
+JogPosOkOp3,POE\Main\Jog.GB,2,OUT,48,74,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 3
+JogPosOkOp3,POE\Main\Jog.GB,7,IN,362,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 3
+JogPosOkOp4,POE\Main\Doors.GB,22,IN,508,41,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 4
+JogPosOkOp4,POE\Main\Jog.GB,4,OUT,287,74,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 4
+JogPosOkOp4,POE\Main\Jog.GB,9,IN,200,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 4
+JogPosOkOp5,POE\Main\Doors.GB,22,IN,525,41,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 5
+JogPosOkOp5,POE\Main\Jog.GB,4,OUT,288,74,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 5
+JogPosOkOp5,POE\Main\Jog.GB,9,IN,201,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 5
+JogPosOkOp6,POE\Main\Doors.GB,22,IN,346,41,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 6
+JogPosOkOp6,POE\Main\Jog.GB,2,OUT,49,74,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 6
+JogPosOkOp6,POE\Main\Jog.GB,7,IN,363,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 6
+JogPosOkOp7,POE\Main\Jog.GB,2,OUT,166,74,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 7
+JogPosOkOp7,POE\Main\Jog.GB,7,IN,364,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 7
+JogPosOkOp8,POE\Main\Jog.GB,2,OUT,255,74,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 8
+JogPosOkOp8,POE\Main\Jog.GB,7,IN,374,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog connected only in op 8
+LocalEnableMotion,POE\Main\Motion.GB,1,OUT,85,3,Write,,SAFEBOOL,,,VAR,LOCAL,,
+LocalEnableMotion,POE\Main\Motion.GB,4,IN,76,41,Read,,SAFEBOOL,,,VAR,LOCAL,,
+LocalEnableMotion,POE\Main\Motion.GB,7,IN,89,43,Read,,SAFEBOOL,,,VAR,LOCAL,,
+LocalEnableMotion,POE\Main\Motion.GB,7,IN,372,41,Read,,SAFEBOOL,,,VAR,LOCAL,,
+LocalEnableMotion,POE\Main\Motion.GB,10,IN,375,41,Read,,SAFEBOOL,,,VAR,LOCAL,,
+LocalEnableMotion,POE\Main\Motion.GB,13,IN,90,47,Read,,SAFEBOOL,,,VAR,LOCAL,,
+LocalEnableMotion,POE\Main\Motion.GB,13,IN,580,42,Read,,SAFEBOOL,,,VAR,LOCAL,,
+LocalEnableMotion,POE\Main\Motion.GB,16,IN,97,47,Read,,SAFEBOOL,,,VAR,LOCAL,,
+LocalEnableMotion,POE\Main\Motion.GB,19,IN,91,49,Read,,SAFEBOOL,,,VAR,LOCAL,,
+LocalEnableMotion,POE\Main\Motion.GB,22,IN,246,45,Read,,SAFEBOOL,,,VAR,LOCAL,,
+LocalJogCmd,POE\Main\Jog.GB,11,IN,158,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog command - local
+LocalJogCmd,POE\Main\Jog.GB,12,OUT,154,52,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog command - local
+LocalModeJog,POE\Main\Code.GB,11,OUT,47,0,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active - local
+LocalModeJog,POE\Main\Code.GB,13,IN,57,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active - local
+LocalModeJog,POE\Main\Code.GB,13,IN,53,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active - local
+LocalModeJog,POE\Main\Doors.GB,19,IN,345,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active - local
+LocalModeJog,POE\Main\Doors.GB,19,IN,336,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active - local
+LocalModeJog,POE\Main\Doors.GB,22,IN,509,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active - local
+LocalModeJog,POE\Main\Doors.GB,22,IN,526,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active - local
+LocalModeJog,POE\Main\Doors.GB,22,IN,347,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active - local
+LocalModeJog,POE\Main\Doors.GB,25,IN,363,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active - local
+LocalModeJog,POE\Main\ExchangeOut.GB,11,IN,327,44,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active - local
+LocalModeJog,POE\Main\Jog.GB,11,IN,156,81,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active - local
+ModeJog,POE\Main\Code.GB,14,OUT,54,92,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Doors.GB,1,IN,36,37,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Doors.GB,1,IN,28,37,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Doors.GB,4,IN,449,37,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Doors.GB,4,IN,16,37,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Doors.GB,7,IN,475,37,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Doors.GB,10,IN,5,37,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Doors.GB,13,IN,124,37,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Doors.GB,13,IN,132,37,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Doors.GB,13,IN,116,37,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Motion.GB,1,IN,193,16,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Motion.GB,4,IN,53,24,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Motion.GB,7,IN,376,23,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Motion.GB,7,IN,6,23,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Motion.GB,10,IN,369,23,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Motion.GB,13,IN,577,24,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Motion.GB,16,IN,41,29,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Motion.GB,16,IN,103,29,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Motion.GB,19,IN,32,32,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Motion.GB,22,IN,237,28,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJog,POE\Main\Motion.GB,25,IN,494,18,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog mode active
+ModeJogValid,POE\Main\Code.GB,14,OUT,58,92,Write,,SAFEBOOL,,,VAR,LOCAL,,Only one mode jog is selected in combi mode
+ModeJogValid,POE\Main\Jog.GB,12,IN,160,2,Read,,SAFEBOOL,,,VAR,LOCAL,,Only one mode jog is selected in combi mode
+MotionIsEnabled,POE\Main\ExchangeOut.GB,9,IN,52,12,Read,,BOOL,,,VAR,LOCAL,,Motion is enabled
+MotionIsEnabled,POE\Main\Motion.GB,24,OUT,483,78,Write,,BOOL,,,VAR,LOCAL,,Motion is enabled
+MotionIsSafeEmgy,POE\Main\Doors.GB,1,IN,30,27,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condition after emergency
+MotionIsSafeEmgy,POE\Main\Doors.GB,1,IN,38,27,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condition after emergency
+MotionIsSafeEmgy,POE\Main\Doors.GB,4,IN,451,27,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condition after emergency
+MotionIsSafeEmgy,POE\Main\Doors.GB,4,IN,18,27,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condition after emergency
+MotionIsSafeEmgy,POE\Main\Doors.GB,7,IN,477,27,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condition after emergency
+MotionIsSafeEmgy,POE\Main\Doors.GB,10,IN,7,27,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condition after emergency
+MotionIsSafeEmgy,POE\Main\Doors.GB,13,IN,134,27,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condition after emergency
+MotionIsSafeEmgy,POE\Main\Doors.GB,13,IN,126,27,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condition after emergency
+MotionIsSafeEmgy,POE\Main\Doors.GB,16,IN,118,27,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condition after emergency
+MotionIsSafeEmgy,POE\Main\ExchangeOut.GB,9,IN,47,6,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condition after emergency
+MotionIsSafeEmgy,POE\Main\Motion.GB,24,OUT,481,78,Write,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condition after emergency
+MotionIsSafeEmgy,POE\Main\Motion.GB,25,IN,495,18,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condition after emergency
+MotionIsSafeUnlock,POE\Main\Doors.GB,1,IN,39,26,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condtion to unlock doors
+MotionIsSafeUnlock,POE\Main\Doors.GB,1,IN,31,26,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condtion to unlock doors
+MotionIsSafeUnlock,POE\Main\Doors.GB,4,IN,19,26,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condtion to unlock doors
+MotionIsSafeUnlock,POE\Main\Doors.GB,4,IN,452,26,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condtion to unlock doors
+MotionIsSafeUnlock,POE\Main\Doors.GB,7,IN,478,26,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condtion to unlock doors
+MotionIsSafeUnlock,POE\Main\Doors.GB,10,IN,8,26,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condtion to unlock doors
+MotionIsSafeUnlock,POE\Main\Doors.GB,13,IN,127,26,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condtion to unlock doors
+MotionIsSafeUnlock,POE\Main\Doors.GB,13,IN,135,26,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condtion to unlock doors
+MotionIsSafeUnlock,POE\Main\Doors.GB,16,IN,119,26,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condtion to unlock doors
+MotionIsSafeUnlock,POE\Main\ExchangeOut.GB,7,IN,397,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condtion to unlock doors
+MotionIsSafeUnlock,POE\Main\Motion.GB,27,OUT,493,78,Write,,SAFEBOOL,,,VAR,LOCAL,,Motion is in a safe condtion to unlock doors
+MotionIsStandstill,POE\Main\Doors.GB,1,IN,29,28,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is standstill
+MotionIsStandstill,POE\Main\Doors.GB,1,IN,37,28,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is standstill
+MotionIsStandstill,POE\Main\Doors.GB,4,IN,450,28,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is standstill
+MotionIsStandstill,POE\Main\Doors.GB,4,IN,17,28,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is standstill
+MotionIsStandstill,POE\Main\Doors.GB,7,IN,476,28,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is standstill
+MotionIsStandstill,POE\Main\Doors.GB,10,IN,6,28,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is standstill
+MotionIsStandstill,POE\Main\Doors.GB,13,IN,125,28,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is standstill
+MotionIsStandstill,POE\Main\Doors.GB,13,IN,117,28,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is standstill
+MotionIsStandstill,POE\Main\Doors.GB,13,IN,133,28,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is standstill
+MotionIsStandstill,POE\Main\ExchangeOut.GB,7,IN,396,36,Read,,SAFEBOOL,,,VAR,LOCAL,,Motion is standstill
+MotionIsStandstill,POE\Main\Motion.GB,27,OUT,497,78,Write,,SAFEBOOL,,,VAR,LOCAL,,Motion is standstill
+MotionSafeModuleOk,POE\Main\Code.GB,2,OUT,127,41,Write,,BOOL,,,VAR,LOCAL,,All motion safe modules are ok
+MotionSafeModuleOk,POE\Main\Code.GB,10,IN,157,7,Read,,BOOL,,,VAR,LOCAL,,All motion safe modules are ok
+NoJogPosBay,POE\Main\Jog.GB,1,IN,51,60,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on bay
+NoJogPosBay,POE\Main\Jog.GB,1,IN,264,39,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on bay
+NoJogPosBay,POE\Main\Jog.GB,2,OUT,41,77,Write,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on bay
+NoJogPosBay,POE\Main\Jog.GB,3,IN,290,60,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on bay
+NoJogPosBay,POE\Main\Jog.GB,3,IN,292,39,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on bay
+NoJogPosBay,POE\Main\Jog.GB,5,IN,64,60,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on bay
+NoJogPosHandling,POE\Main\Jog.GB,1,IN,268,18,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on handling
+NoJogPosHandling,POE\Main\Jog.GB,2,OUT,39,77,Write,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on handling
+NoJogPosHandling,POE\Main\Jog.GB,3,IN,293,18,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on handling
+NoJogPosHandling,POE\Main\Jog.GB,3,IN,289,39,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on handling
+NoJogPosHandling,POE\Main\Jog.GB,5,IN,65,18,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on handling
+NoJogPosHandling,POE\Main\Jog.GB,5,IN,63,39,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on handling
+NoJogPosOp4_5,POE\Main\Jog.GB,1,IN,52,39,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on OP 4 - 5
+NoJogPosOp4_5,POE\Main\Jog.GB,1,IN,50,39,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on OP 4 - 5
+NoJogPosOp4_5,POE\Main\Jog.GB,2,OUT,259,77,Write,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on OP 4 - 5
+NoJogPosOp4_5,POE\Main\Jog.GB,3,IN,291,39,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on OP 4 - 5
+NoJogPosOp4_5,POE\Main\Jog.GB,5,IN,332,39,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on OP 4 - 5
+NoJogPosOp4_5,POE\Main\Jog.GB,5,IN,329,39,Read,,SAFEBOOL,,,VAR,LOCAL,,No jog connected on OP 4 - 5
+NoModeSel,POE\Main\Code.GB,11,IN,117,38,Read,,SAFEBOOL,,,VAR,LOCAL,,No mode selected
+NoModeSel,POE\Main\Code.GB,12,OUT,119,92,Write,,SAFEBOOL,,,VAR,LOCAL,,No mode selected
+OP45SafeModuleOk,POE\Main\Code.GB,8,OUT,296,38,Write,,BOOL,,,VAR,LOCAL,,All cabinet OP 4,5 safe modules are ok
+OP45SafeModuleOk,POE\Main\Code.GB,9,IN,320,65,Read,,BOOL,,,VAR,LOCAL,,All cabinet OP 4,5 safe modules are ok
+OPT_Un_Belt,POE\Main\Motion.GB,1,OUT,449,30,Write,,BOOL,,,VAR,LOCAL,,Unsafe machine option - belt present
+OPT_Un_Belt,POE\Main\Motion.GB,22,IN,520,39,Read,,BOOL,,,VAR,LOCAL,,Unsafe machine option - belt present
+OPT_Un_Star2In,POE\Main\Motion.GB,1,OUT,447,26,Write,,BOOL,,,VAR,LOCAL,,Unsafe machine option - star 2 in present
+OPT_Un_Star2In,POE\Main\Motion.GB,23,IN,512,53,Read,,BOOL,,,VAR,LOCAL,,Unsafe machine option - star 2 in present
+OPT_Un_Star2Out,POE\Main\Motion.GB,1,OUT,448,25,Write,,BOOL,,,VAR,LOCAL,,Unsafe machine option - star 2 out present
+OPT_Un_Star2Out,POE\Main\Motion.GB,23,IN,513,95,Read,,BOOL,,,VAR,LOCAL,,Unsafe machine option - star 2 out present
+OPT_Un_Worm,POE\Main\Motion.GB,1,OUT,532,30,Write,,BOOL,,,VAR,LOCAL,,Unsafe machine option - worm present
+OPT_Un_Worm,POE\Main\Motion.GB,22,IN,540,62,Read,,BOOL,,,VAR,LOCAL,,Unsafe machine option - worm present
+OPT_Un_Worm2,POE\Main\Motion.GB,1,OUT,446,27,Write,,BOOL,,,VAR,LOCAL,,Unsafe machine option - worm opposite present
+OPT_Un_Worm2,POE\Main\Motion.GB,22,IN,511,86,Read,,BOOL,,,VAR,LOCAL,,Unsafe machine option - worm opposite present
+OPT_Un_WormOut,POE\Main\Motion.GB,1,OUT,552,26,Write,,BOOL,,,VAR,LOCAL,,Unsafe machine option - worm out present
+OPT_Un_WormOut,POE\Main\Motion.GB,23,IN,609,10,Read,,BOOL,,,VAR,LOCAL,,Unsafe machine option - worm out present
+PenHan_Door,POE\Main\Doors.GB,28,IN,578,18,Read,,SAFEBOOL,,,VAR,LOCAL,,Doors closed on peninsula
+PenHan_Door,POE\Main\NetworkIn.GB,1,OUT,12,42,Write,,SAFEBOOL,,,VAR,LOCAL,,Doors closed on peninsula
+PenHan_Emergency,POE\Main\Emergency.GB,3,IN,206,15,Read,,SAFEBOOL,,,VAR,LOCAL,,No emergency pressed on peninsula
+PenHan_Emergency,POE\Main\NetworkIn.GB,1,OUT,9,36,Write,,SAFEBOOL,,,VAR,LOCAL,,No emergency pressed on peninsula
+PenHan_Spare03,POE\Main\NetworkIn.GB,1,OUT,14,38,Write,,SAFEBOOL,,,VAR,LOCAL,,Spare
+PenHan_Spare04,POE\Main\NetworkIn.GB,1,OUT,16,38,Write,,SAFEBOOL,,,VAR,LOCAL,,Spare
+PenHan_Spare05,POE\Main\NetworkIn.GB,1,OUT,18,38,Write,,SAFEBOOL,,,VAR,LOCAL,,Spare
+PenHan_Spare06,POE\Main\NetworkIn.GB,1,OUT,20,38,Write,,SAFEBOOL,,,VAR,LOCAL,,Spare
+PenHan_Spare07,POE\Main\NetworkIn.GB,1,OUT,22,38,Write,,SAFEBOOL,,,VAR,LOCAL,,Spare
+PenHan_Spare08,POE\Main\NetworkIn.GB,1,OUT,24,38,Write,,SAFEBOOL,,,VAR,LOCAL,,Spare
+PresenceBay1Ok,POE\Main\Doors.GB,16,OUT,194,5,Write,,SAFEBOOL,,,VAR,LOCAL,,Flexible group 1 present
+PresenceBay1Ok,POE\Main\Doors.GB,25,IN,343,18,Read,,SAFEBOOL,,,VAR,LOCAL,,Flexible group 1 present
+PresenceBay2Ok,POE\Main\Doors.GB,16,OUT,211,5,Write,,SAFEBOOL,,,VAR,LOCAL,,Flexible group 2 present
+PresenceBay2Ok,POE\Main\Doors.GB,25,IN,358,18,Read,,SAFEBOOL,,,VAR,LOCAL,,Flexible group 2 present
+PresenceBay3Ok,POE\Main\Doors.GB,16,OUT,228,5,Write,,SAFEBOOL,,,VAR,LOCAL,,Flexible group 3 present
+PresenceBay3Ok,POE\Main\Doors.GB,25,IN,370,18,Read,,SAFEBOOL,,,VAR,LOCAL,,Flexible group 3 present
+RealGuardsOk,POE\Main\Doors.GB,31,IN,390,39,Read,,SAFEBOOL,,,VAR,LOCAL,,All guards closed and locked - real guards
+RealGuardsOk,POE\Main\Doors.GB,32,OUT,332,7,Write,,SAFEBOOL,,,VAR,LOCAL,,All guards closed and locked - real guards
+RealGuardsOk,POE\Main\Line.GB,1,IN,20,57,Read,,SAFEBOOL,,,VAR,LOCAL,,All guards closed and locked - real guards
+RealGuardsOk,POE\Main\Line.GB,9,IN,121,36,Read,,SAFEBOOL,,,VAR,LOCAL,,All guards closed and locked - real guards
+Reset,POE\Main\Code.GB,11,OUT,354,30,Write,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Code.GB,13,IN,46,44,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Emergency.GB,3,IN,54,15,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Jog.GB,3,IN,24,64,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Jog.GB,3,IN,282,64,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Jog.GB,7,IN,32,64,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Line.GB,3,IN,150,43,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Line.GB,5,IN,95,68,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Line.GB,9,IN,119,51,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Motion.GB,4,IN,54,52,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Motion.GB,7,IN,4,57,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Motion.GB,7,IN,352,55,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Motion.GB,10,IN,361,52,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Motion.GB,13,IN,14,61,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Motion.GB,13,IN,569,53,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Motion.GB,16,IN,23,58,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Motion.GB,19,IN,33,60,Read,,BOOL,,,VAR,LOCAL,,Reset command
+Reset,POE\Main\Motion.GB,22,IN,238,56,Read,,BOOL,,,VAR,LOCAL,,Reset command
+RSOP4_5,POE\Main\Doors.GB,6,,571,6,,,,,,VAR,FB,,SR - OP 4 - 5 guards
+S_Bay45SafeModuleOk,POE\Main\Code.GB,6,OUT,182,37,Write,,SAFEBOOL,,,VAR,LOCAL,,All cabinet bay 4,5 safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\Code.GB,4,OUT,135,34,Write,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\Doors.GB,1,IN,104,24,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\Doors.GB,1,IN,105,24,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\Doors.GB,4,IN,106,24,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\Doors.GB,10,IN,107,24,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\Doors.GB,10,IN,141,24,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\Doors.GB,13,IN,142,24,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\Doors.GB,13,IN,143,24,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\ExchangeOut.GB,1,IN,250,3,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\ExchangeOut.GB,1,IN,249,3,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\ExchangeOut.GB,1,IN,248,3,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\ExchangeOut.GB,3,IN,294,3,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\ExchangeOut.GB,3,IN,293,3,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\ExchangeOut.GB,5,IN,301,3,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\ExchangeOut.GB,7,IN,384,23,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\ExchangeOut.GB,15,IN,416,20,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\Line.GB,1,IN,221,15,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\Line.GB,1,IN,21,15,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\Line.GB,7,IN,70,15,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_CabinetSafeModuleOk,POE\Main\Line.GB,7,IN,48,15,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet safe modules are ok
+S_FlexibleSafeModuleOk,POE\Main\Code.GB,10,OUT,155,31,Write,,SAFEBOOL,,,VAR,LOCAL,,All flexible bay safe modules are ok
+S_IBBSafeModuleOk,POE\Main\Code.GB,8,OUT,328,68,Write,,SAFEBOOL,,,VAR,LOCAL,,All IBB safe modules are ok
+S_IBBSafeModuleOk,POE\Main\Line.GB,9,IN,239,15,Read,,SAFEBOOL,,,VAR,LOCAL,,All IBB safe modules are ok
+S_MotionSafeModuleOk,POE\Main\Code.GB,2,OUT,126,41,Write,,SAFEBOOL,,,VAR,LOCAL,,All motion safe modules are ok
+S_OP45SafeModuleOk,POE\Main\Code.GB,8,OUT,295,37,Write,,SAFEBOOL,,,VAR,LOCAL,,All cabinet OP 4,5 safe modules are ok
+S_OP45SafeModuleOk,POE\Main\Doors.GB,4,IN,456,25,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet OP 4,5 safe modules are ok
+S_OP45SafeModuleOk,POE\Main\Doors.GB,4,IN,482,25,Read,,SAFEBOOL,,,VAR,LOCAL,,All cabinet OP 4,5 safe modules are ok
+SAFE_MC_AxBelt,POE\Main\Motion.GB,6,,155,68,,,,,,VAR,FB,,
+SAFE_MC_AxCarousel,POE\Main\Motion.GB,3,,131,69,,,,,,VAR,FB,,
+SAFE_MC_AxStar1In,POE\Main\Motion.GB,12,,274,76,,,,,,VAR,FB,,
+SAFE_MC_AxStar1Out,POE\Main\Motion.GB,18,,310,77,,,,,,VAR,FB,,
+SAFE_MC_AxStar2In,POE\Main\Motion.GB,15,,292,76,,,,,,VAR,FB,,
+SAFE_MC_AxStar2Out,POE\Main\Motion.GB,18,,328,73,,,,,,VAR,FB,,
+SAFE_MC_AxWorm,POE\Main\Motion.GB,6,,425,70,,,,,,VAR,FB,,
+SAFE_MC_AxWorm2,POE\Main\Motion.GB,9,,426,73,,,,,,VAR,FB,,
+SAFE_MC_AxWormOut,POE\Main\Motion.GB,12,,605,74,,,,,,VAR,FB,,
+SafeEnableModeChange,POE\Main\Code.GB,11,OUT,85,17,Write,,SAFEBOOL,,,VAR,LOCAL,,Enable mode change
+SafeEnableModeChange,POE\Main\Code.GB,13,IN,61,25,Read,,SAFEBOOL,,,VAR,LOCAL,,Enable mode change
+SF_JogCmdBay4_5,POE\Main\Jog.GB,8,,250,80,,,,,,VAR,FB,,Jog cmd FB - bay 4 - 5
+SF_JogCmdOp4_5,POE\Main\Jog.GB,6,,248,80,,,,,,VAR,FB,,Jog cmd FB - OP4 - 5
+SF_JogCmdOpBay1_3,POE\Main\Jog.GB,6,,391,80,,,,,,VAR,FB,,Jog cmd FB - OP all + bay 1 - 3
+SF_JogPosSelectorBay,POE\Main\Jog.GB,4,,148,74,,,,,,VAR,FB,,Jog position FB - bay
+SF_JogPosSelectorHand,POE\Main\Jog.GB,0,,146,74,,,,,,VAR,FB,,Jog position FB - handling
+SF_JogPosSelectorOP4_5,POE\Main\Jog.GB,2,,327,74,,,,,,VAR,FB,,Jog position FB - OP4 - 5
+SF_ModeSel,POE\Main\Code.GB,10,,44,54,,,,,,VAR,FB,,Mode selector
+TOF_JogCmd,POE\Main\Motion.GB,3,,202,32,,,,,,VAR,FB,,Delay after jog command released
+TOFEmergency,POE\Main\Emergency.GB,2,,130,28,,,,,,VAR,FB,,TOF for emergency delayed
+TOFPresenceBay1,POE\Main\Doors.GB,15,,206,65,,,,,,VAR,FB,,Presence bay 1 - delay opening
+TOFPresenceBay2,POE\Main\Doors.GB,15,,223,65,,,,,,VAR,FB,,Presence bay 2 - delay opening
+TOFPresenceBay3,POE\Main\Doors.GB,15,,240,65,,,,,,VAR,FB,,Presence bay 3 - delay opening
+TONAirCh1,POE\Main\Line.GB,2,,184,67,,,,,,VAR,FB,,
+TONAirCh2,POE\Main\Line.GB,2,,200,67,,,,,,VAR,FB,,
+TONCoder,POE\Main\Line.GB,8,,141,71,,,,,,VAR,FB,,
+TONConvIn,POE\Main\Line.GB,6,,61,67,,,,,,VAR,FB,,
+TONConvOut,POE\Main\Line.GB,6,,83,67,,,,,,VAR,FB,,
+TONLinear,POE\Main\Line.GB,10,,251,67,,,,,,VAR,FB,,
+TONMovements,POE\Main\Line.GB,0,,10,67,,,,,,VAR,FB,,
+TONOP4_5,POE\Main\Doors.GB,6,,570,81,,,,,,VAR,FB,,TON release - OP 4 - 5 guards
+TONPlatesCh1,POE\Main\Line.GB,4,,39,71,,,,,,VAR,FB,,
+TONPresenceBay1,POE\Main\Doors.GB,15,,205,29,,,,,,VAR,FB,,Presence bay 1 - delay closing
+TONPresenceBay2,POE\Main\Doors.GB,15,,222,29,,,,,,VAR,FB,,Presence bay 2 - delay closing
+TONPresenceBay3,POE\Main\Doors.GB,15,,239,29,,,,,,VAR,FB,,Presence bay 3 - delay closing
+TONReset,POE\Main\Code.GB,10,,361,24,,,,,,VAR,FB,,Filter time for reset command
+TONXchgDoors,POE\Main\ExchangeOut.GB,4,,31,91,,,,,,VAR,FB,,TON release - exchange doors
+TONXchgEmgyBay1,POE\Main\ExchangeOut.GB,0,,279,93,,,,,,VAR,FB,,TON release - exchange emergency bay 1
+TONXchgEmgyBay2,POE\Main\ExchangeOut.GB,0,,281,93,,,,,,VAR,FB,,TON release - exchange emergency bay 2
+TONXchgEmgyBay3,POE\Main\ExchangeOut.GB,0,,283,93,,,,,,VAR,FB,,TON release - exchange emergency bay 3
+TONXchgEmgyBay4,POE\Main\ExchangeOut.GB,2,,119,90,,,,,,VAR,FB,,TON release - exchange emergency bay 4
+TONXchgEmgyBay5,POE\Main\ExchangeOut.GB,2,,177,90,,,,,,VAR,FB,,TON release - exchange emergency bay 5
+TONXchgUnlockReady,POE\Main\ExchangeOut.GB,6,,409,13,,,,,,VAR,FB,,TON release - exchange unlock ready
+Zone2Jog,POE\Main\Doors.GB,20,OUT,327,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone 2 guards ok - for jog
+Zone2Jog,POE\Main\Doors.GB,31,IN,385,39,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 2 guards ok - for jog
+Zone2Real,POE\Main\Doors.GB,19,IN,329,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 2 guards ok - real guards
+Zone2Real,POE\Main\Doors.GB,20,OUT,348,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone 2 guards ok - real guards
+Zone2Real,POE\Main\Doors.GB,31,IN,333,15,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 2 guards ok - real guards
+Zone3Jog,POE\Main\Doors.GB,20,OUT,330,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone 3 guards ok - for jog
+Zone3Jog,POE\Main\Doors.GB,31,IN,386,60,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 3 guards ok - for jog
+Zone3Real,POE\Main\Doors.GB,19,IN,331,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 3 guards ok - real guards
+Zone3Real,POE\Main\Doors.GB,20,OUT,350,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone 3 guards ok - real guards
+Zone3Real,POE\Main\Doors.GB,31,IN,334,36,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 3 guards ok - real guards
+Zone4Jog,POE\Main\Doors.GB,23,OUT,506,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone 4 guards ok - for jog
+Zone4Jog,POE\Main\Doors.GB,31,IN,535,81,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 4 guards ok - for jog
+Zone4Real,POE\Main\Doors.GB,20,OUT,510,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone 4 guards ok - real guards
+Zone4Real,POE\Main\Doors.GB,22,IN,507,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 4 guards ok - real guards
+Zone4Real,POE\Main\Doors.GB,31,IN,533,57,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 4 guards ok - real guards
+Zone5Jog,POE\Main\Doors.GB,23,OUT,523,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone 5 guards ok - for jog
+Zone5Jog,POE\Main\Doors.GB,32,IN,536,2,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 5 guards ok - for jog
+Zone5Real,POE\Main\Doors.GB,22,IN,524,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 5 guards ok - real guards
+Zone5Real,POE\Main\Doors.GB,23,OUT,527,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone 5 guards ok - real guards
+Zone5Real,POE\Main\Doors.GB,31,IN,534,78,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 5 guards ok - real guards
+Zone6Jog,POE\Main\Doors.GB,23,OUT,337,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone 6 guards ok - for jog
+Zone6Jog,POE\Main\Doors.GB,32,IN,387,23,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 6 guards ok - for jog
+Zone6Real,POE\Main\Doors.GB,22,IN,339,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 6 guards ok - real guards
+Zone6Real,POE\Main\Doors.GB,23,OUT,352,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone 6 guards ok - real guards
+Zone6Real,POE\Main\Doors.GB,32,IN,335,0,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 6 guards ok - real guards
+Zone7HandlingReal,POE\Main\Doors.GB,23,OUT,364,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone 7 guards ok - handling only real guards
+Zone7HandlingReal,POE\Main\Doors.GB,25,IN,361,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 7 guards ok - handling only real guards
+Zone7HandlingReal,POE\Main\Doors.GB,28,IN,438,39,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 7 guards ok - handling only real guards
+Zone7HandlingReal,POE\Main\Doors.GB,28,IN,437,39,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 7 guards ok - handling only real guards
+Zone7HandlingReal,POE\Main\Doors.GB,28,IN,435,39,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 7 guards ok - handling only real guards
+Zone7HandlingReal,POE\Main\ExchangeOut.GB,3,IN,19,2,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 7 guards ok - handling only real guards
+Zone7HandlingReal,POE\Main\ExchangeOut.GB,15,IN,418,41,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 7 guards ok - handling only real guards
+Zone7IBBJog,POE\Main\Doors.GB,26,OUT,360,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone 7 guards ok - IBB version for jog
+Zone7IBBJog,POE\Main\Doors.GB,28,IN,381,39,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 7 guards ok - IBB version for jog
+Zone7Jog,POE\Main\Doors.GB,29,OUT,378,67,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone 7 guards ok - for jog
+Zone7Jog,POE\Main\Doors.GB,32,IN,388,44,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 7 guards ok - for jog
+Zone7Real,POE\Main\Doors.GB,29,OUT,373,67,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone 7 guards ok - real guards
+Zone7Real,POE\Main\Doors.GB,32,IN,338,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone 7 guards ok - real guards
+ZoneBay1Real,POE\Main\Doors.GB,26,OUT,340,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone bay 1 - guards ok - real guards
+ZoneBay1Real,POE\Main\Doors.GB,28,IN,374,60,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone bay 1 - guards ok - real guards
+ZoneBay1Real,POE\Main\Doors.GB,28,IN,380,60,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone bay 1 - guards ok - real guards
+ZoneBay2Real,POE\Main\Doors.GB,26,OUT,355,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone bay 2 - guards ok - real guards
+ZoneBay2Real,POE\Main\Doors.GB,28,IN,375,81,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone bay 2 - guards ok - real guards
+ZoneBay2Real,POE\Main\Doors.GB,28,IN,382,81,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone bay 2 - guards ok - real guards
+ZoneBay3Real,POE\Main\Doors.GB,26,OUT,367,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone bay 3 - guards ok - real guards
+ZoneBay3Real,POE\Main\Doors.GB,29,IN,376,2,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone bay 3 - guards ok - real guards
+ZoneBay3Real,POE\Main\Doors.GB,29,IN,383,2,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone bay 3 - guards ok - real guards
+ZonePeninsulaJog,POE\Main\Doors.GB,29,OUT,582,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone peninsula guards ok - for jog
+ZonePeninsulaJog,POE\Main\Doors.GB,32,IN,588,65,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone peninsula guards ok - for jog
+ZonePeninsulaReal,POE\Main\Doors.GB,28,IN,581,18,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone peninsula - guards ok - real guards
+ZonePeninsulaReal,POE\Main\Doors.GB,29,OUT,579,97,Write,,SAFEBOOL,,,VAR,LOCAL,,Zone peninsula - guards ok - real guards
+ZonePeninsulaReal,POE\Main\Doors.GB,32,IN,587,41,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone peninsula - guards ok - real guards
+ZonePeninsulaReal,POE\Main\ExchangeOut.GB,15,IN,449,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Zone peninsula - guards ok - real guards

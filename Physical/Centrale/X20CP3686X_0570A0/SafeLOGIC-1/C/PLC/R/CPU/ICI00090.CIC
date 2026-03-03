@@ -1,0 +1,17 @@
+(*
+T: FUNCTION_BLOCK SF_SMC_BR_V2_01
+FW: YES
+CI#: 90
+QSL: 0
+QJM: 0
+QJ: 0
+QR: 0
+*)
+		PARV	@IV 1
+		PARV	@IV 2
+		PARV	@IV 3
+		PARV	@IV 4
+		PARA	@IV 5
+		PARA	@IV 6
+		PARA	@IV 7
+		CAL	@SFB 151

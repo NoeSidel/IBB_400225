@@ -1,0 +1,599 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?AutomationStudio FileVersion="4.9"?>
+<BR.AS.HardwareTopology>
+  <TimeStamps>
+    <TimeStamp LogicalPath="Centrale.Hardware.hw" LastWriteTime="09/28/2023 11:28:04" />
+  </TimeStamps>
+  <Modules>
+    <Module Name="X20CP3586_0570A0" Type="X20CP3586" X="-410" Y="84" />
+    <Module Name="X20IF1061_1_0570A21" Type="X20IF1061-1" X="-273" Y="84" />
+    <Module Name="X20BM11t" Type="X20BM11" X="-210" Y="84" />
+    <Module Name="X20DIF371_0570A3" Type="X20DIF371" X="-210" Y="84" />
+    <Module Name="X20TB1F" Type="X20TB1F" X="-210" Y="111" />
+    <Module Name="X20BM11u" Type="X20BM11" X="-197" Y="84" />
+    <Module Name="X20DIF371_0570A3.1" Type="X20DIF371" X="-197" Y="84" />
+    <Module Name="X20TB1F1" Type="X20TB1F" X="-197" Y="111" />
+    <Module Name="X20BM11v" Type="X20BM11" X="-184" Y="84" />
+    <Module Name="X20DIF371_0570A3.2" Type="X20DIF371" X="-184" Y="84" />
+    <Module Name="X20TB1F2" Type="X20TB1F" X="-184" Y="111" />
+    <Module Name="X20BM11w" Type="X20BM11" X="-171" Y="84" />
+    <Module Name="X20DIF371_0570A4" Type="X20DIF371" X="-171" Y="84" />
+    <Module Name="X20TB1F3" Type="X20TB1F" X="-171" Y="111" />
+    <Module Name="X20BM01b" Type="X20BM01" X="-158" Y="84" />
+    <Module Name="X20PS3300_0570A4.1" Type="X20PS3300" X="-158" Y="84" />
+    <Module Name="X20TB12v" Type="X20TB12" X="-158" Y="111" />
+    <Module Name="X20BM11x" Type="X20BM11" X="-145" Y="84" />
+    <Module Name="X20DOF322_0570A7" Type="X20DOF322" X="-145" Y="84" />
+    <Module Name="X20TB1F4" Type="X20TB1F" X="-145" Y="111" />
+    <Module Name="X20BM11y" Type="X20BM11" X="-132" Y="84" />
+    <Module Name="X20DOF322_0570A7.1" Type="X20DOF322" X="-132" Y="84" />
+    <Module Name="X20TB1F5" Type="X20TB1F" X="-132" Y="111" />
+    <Module Name="X20BM11z" Type="X20BM11" X="-119" Y="84" />
+    <Module Name="X20DOF322_0570A7.2" Type="X20DOF322" X="-119" Y="84" />
+    <Module Name="X20TB1F6" Type="X20TB1F" X="-119" Y="111" />
+    <Module Name="X20BM11aa" Type="X20BM11" X="-106" Y="84" />
+    <Module Name="X20DOF322_0570A7.3" Type="X20DOF322" X="-106" Y="84" />
+    <Module Name="X20TB1F7" Type="X20TB1F" X="-106" Y="111" />
+    <Module Name="X20BM11e" Type="X20BM11" X="-93" Y="84" />
+    <Module Name="X20DS4389_0570A9.3" Type="X20DS4389" X="-93" Y="84" />
+    <Module Name="X20TB12" Type="X20TB12" X="-93" Y="111" />
+    <Module Name="X20BM11a" Type="X20BM11" X="-80" Y="84" />
+    <Module Name="X20AI4622_0571A0.3" Type="X20AI4622" X="-80" Y="84" />
+    <Module Name="X20TB12b" Type="X20TB12" X="-80" Y="111" />
+    <Module Name="X20BM11b" Type="X20BM11" X="-67" Y="84" />
+    <Module Name="X20DC137A_0571A1" Type="X20DC137A" X="-67" Y="84" />
+    <Module Name="X20TB12c" Type="X20TB12" X="-67" Y="111" />
+    <Module Name="X20BM11c" Type="X20BM11" X="-54" Y="84" />
+    <Module Name="X20AO4622_0571A1.2" Type="X20AO4622" X="-54" Y="84" />
+    <Module Name="X20TB12d" Type="X20TB12" X="-54" Y="111" />
+    <Module Name="X20BM11ao" Type="X20BM11" X="-41" Y="84" />
+    <Module Name="X20BT9400_0571A2" Type="X20BT9400" X="-41" Y="84" />
+    <Module Name="X20TB12ar" Type="X20TB12" X="-41" Y="111" />
+    <Module Name="PSU_0350G0" Type="8B0P0440HW00.000-1" X="385" Y="-186" />
+    <Module Name="Motion_0350U3" Type="8BVI0055HWSS.000-1" X="483" Y="-186" />
+    <Module Name="Encoder_LabelCheck" Type="8BAC0133.000-1" X="502.6" Y="-11" />
+    <Module Name="Carousel_Safety" Type="8BVSV2SAFE1-1" X="485.8" Y="-11" />
+    <Module Name="Motion_0350U4" Type="8BVI0028HWDS.000-1" X="557" Y="-186" />
+    <Module Name="Star1Out_Safety" Type="8BVSV2SAFE1-1" X="576.6" Y="-11" />
+    <Module Name="Star1In_Safety" Type="8BVSV2SAFE1-1" X="559.8" Y="-11" />
+    <Module Name="Motion_0350U3.1" Type="8BVI0110HWSS.000-1" X="520" Y="-186" />
+    <Module Name="Belt_Safety" Type="8BVSV2SAFE1-1" X="522.8" Y="-11" />
+    <Module Name="Bay1" Type="epl_icn" X="196" Y="-562" />
+    <Module Name="Bay2" Type="epl_icn" X="313" Y="-562" />
+    <Module Name="Bay3" Type="epl_icn" X="431" Y="-562" />
+    <Module Name="Bay4" Type="epl_icn" X="548" Y="-562" />
+    <Module Name="Bay5" Type="epl_icn" X="666" Y="-562" />
+    <Module Name="RBXM__DTM" Type="FBD.GSDDTM.DTMDev.RBXM" X="102" Y="345" />
+    <Module Name="ConveyorOUT_0280U0" Type="FBE.0x0200008d_FCD302_09" X="-542" Y="-374" />
+    <Module Name="ConveyorIN_0282U0" Type="FBE.0x0200008d_FCD302_09" X="-421" Y="-374" />
+    <Module Name="Gateway" Type="epl_icn" X="-508" Y="-549" />
+    <Module Name="Motion_0350U4.1" Type="8BVI0028HWDS.000-1" X="594" Y="-186" />
+    <Module Name="Star2Out_Safety" Type="8BVSV2SAFE1-1" X="613.6" Y="-11" />
+    <Module Name="Star2In_Safety" Type="8BVSV2SAFE1-1" X="596.8" Y="-11" />
+    <Module Name="Motion_0350U5" Type="8BVI0055HWSS.000-1" X="632" Y="-186" />
+    <Module Name="Encoder_Coder" Type="8BAC0133.000-1" X="651.6" Y="-11" />
+    <Module Name="Worm_Safety" Type="8BVSV2SAFE1-1" X="634.8" Y="-11" />
+    <Module Name="Motion_0350U5.1" Type="8BVI0055HWSS.000-1" X="669" Y="-186" />
+    <Module Name="Worm2_Safety" Type="8BVSV2SAFE1-1" X="671.8" Y="-11" />
+    <Module Name="PowerMeter" Type="ModbusTcp_any" X="-547" Y="335" />
+    <Module Name="X20BB80a" Type="X20BB80" X="-425" Y="-177" />
+    <Module Name="X20BM33" Type="X20BM33" X="-387" Y="-177" />
+    <Module Name="X20SI9100_0500A3" Type="X20SI9100" X="-387" Y="-177" />
+    <Module Name="X20TB52b" Type="X20TB52" X="-374" Y="-151" />
+    <Module Name="X20TB52a" Type="X20TB52" X="-387" Y="-151" />
+    <Module Name="X20BM33a" Type="X20BM33" X="-361" Y="-177" />
+    <Module Name="X20SI9100_0500A3.1" Type="X20SI9100" X="-361" Y="-177" />
+    <Module Name="X20TB52ae" Type="X20TB52" X="-348" Y="-151" />
+    <Module Name="X20TB52c" Type="X20TB52" X="-361" Y="-151" />
+    <Module Name="X20BM33b" Type="X20BM33" X="-335" Y="-177" />
+    <Module Name="X20SI9100_0500A3.2" Type="X20SI9100" X="-335" Y="-177" />
+    <Module Name="X20TB52af" Type="X20TB52" X="-322" Y="-151" />
+    <Module Name="X20TB52d" Type="X20TB52" X="-335" Y="-151" />
+    <Module Name="X20BM33f" Type="X20BM33" X="-309" Y="-177" />
+    <Module Name="X20SI9100_0500A4" Type="X20SI9100" X="-309" Y="-177" />
+    <Module Name="X20TB52e" Type="X20TB52" X="-296" Y="-151" />
+    <Module Name="X20TB52h" Type="X20TB52" X="-309" Y="-151" />
+    <Module Name="X20BM01a" Type="X20BM01" X="-283" Y="-177" />
+    <Module Name="X20PS3300_0500A5.2" Type="X20PS3300" X="-283" Y="-177" />
+    <Module Name="X20TB12a" Type="X20TB12" X="-283" Y="-150" />
+    <Module Name="X20BM33r" Type="X20BM33" X="-270" Y="-177" />
+    <Module Name="X20SO6300_0500A6" Type="X20SO6300" X="-270" Y="-177" />
+    <Module Name="X20TB52v" Type="X20TB52" X="-257" Y="-151" />
+    <Module Name="X20BM33j" Type="X20BM33" X="-244" Y="-177" />
+    <Module Name="X20SO6300_0500A6.1" Type="X20SO6300" X="-244" Y="-177" />
+    <Module Name="X20TB52l" Type="X20TB52" X="-231" Y="-151" />
+    <Module Name="X20BM33k" Type="X20BM33" X="-218" Y="-177" />
+    <Module Name="X20SO6300_0500A6.2" Type="X20SO6300" X="-218" Y="-177" />
+    <Module Name="X20TB52m" Type="X20TB52" X="-205" Y="-151" />
+    <Module Name="X20BM33i" Type="X20BM33" X="-192" Y="-177" />
+    <Module Name="X20SO6300_0500A7" Type="X20SO6300" X="-192" Y="-177" />
+    <Module Name="X20TB52k" Type="X20TB52" X="-179" Y="-151" />
+    <Module Name="X20BM33l" Type="X20BM33" X="-166" Y="-177" />
+    <Module Name="X20SO6300_0500A7.1" Type="X20SO6300" X="-166" Y="-177" />
+    <Module Name="X20TB52n" Type="X20TB52" X="-153" Y="-151" />
+    <Module Name="X20BM33m" Type="X20BM33" X="-140" Y="-177" />
+    <Module Name="X20SO6300_0500A7.2" Type="X20SO6300" X="-140" Y="-177" />
+    <Module Name="X20TB52o" Type="X20TB52" X="-127" Y="-151" />
+    <Module Name="X20BM11n" Type="X20BM11" X="-114" Y="-177" />
+    <Module Name="X20BT9400_0500A9.1" Type="X20BT9400" X="-114" Y="-177" />
+    <Module Name="X20TB12q" Type="X20TB12" X="-114" Y="-150" />
+    <Module Name="X20PS9400_0500A2.1" Type="X20PS9400" X="-400" Y="-177" />
+    <Module Name="X20TB12h" Type="X20TB12" X="-400" Y="-150" />
+    <Module Name="X20BC0083_0500A2" Type="X20BC0083" X="-425" Y="-177" />
+    <Module Name="X67AT1322_6570A5" Type="X67AT1322" X="534" Y="151" />
+    <Module Name="X67DI1371_6570A1" Type="X67DI1371" X="328" Y="151" />
+    <Module Name="X67DI1371_6570A3" Type="X67DI1371" X="431" Y="151" />
+    <Module Name="X67SI8103_6575A1" Type="X67SI8103" X="-69" Y="-163" />
+    <Module Name="X67SI8103_6575A5" Type="X67SI8103" X="70" Y="-162" />
+    <Module Name="X67SI8103_6575A7" Type="X67SI8103" X="139" Y="-162" />
+    <Module Name="HotmeltReinforcement" Type="epl_icn" X="-276" Y="-549" />
+    <Module Name="X20BB80_OP4_5" Type="X20BB80" X="-22" Y="-393" />
+    <Module Name="X20BM33d" Type="X20BM33" X="16" Y="-393" />
+    <Module Name="X20SI9100_0410A3" Type="X20SI9100" X="16" Y="-393" />
+    <Module Name="X20TB52q" Type="X20TB52" X="29" Y="-367" />
+    <Module Name="X20TB52p" Type="X20TB52" X="16" Y="-367" />
+    <Module Name="X20BM33h" Type="X20BM33" X="42" Y="-393" />
+    <Module Name="X20SI4100_0410A3.1" Type="X20SI4100" X="42" Y="-393" />
+    <Module Name="X20TB52r" Type="X20TB52" X="55" Y="-367" />
+    <Module Name="X20BM33n" Type="X20BM33" X="68" Y="-393" />
+    <Module Name="X20SO6530_0410A3.2" Type="X20SO6530" X="68" Y="-393" />
+    <Module Name="X20TB72" Type="X20TB72" X="68" Y="-367" />
+    <Module Name="X20BM11q" Type="X20BM11" X="94" Y="-393" />
+    <Module Name="X20DI4371_0410A4.2" Type="X20DI4371" X="94" Y="-393" />
+    <Module Name="X20TB12w" Type="X20TB12" X="94" Y="-366" />
+    <Module Name="X20BM11r" Type="X20BM11" X="107" Y="-393" />
+    <Module Name="X20DI4371_0410A4.3" Type="X20DI4371" X="107" Y="-393" />
+    <Module Name="X20TB12x" Type="X20TB12" X="107" Y="-366" />
+    <Module Name="X20BM11s" Type="X20BM11" X="120" Y="-393" />
+    <Module Name="X20DO9322_0410A5" Type="X20DO9322" X="120" Y="-393" />
+    <Module Name="X20TB12y" Type="X20TB12" X="120" Y="-366" />
+    <Module Name="X20PS9400_0410A2.1" Type="X20PS9400" X="3" Y="-393" />
+    <Module Name="X20TB12u" Type="X20TB12" X="3" Y="-366" />
+    <Module Name="X20BC0083_0410A2" Type="X20BC0083" X="-22" Y="-393" />
+    <Module Name="Motion_0350U5.2" Type="8BVI0055HWSS.000-1" X="706" Y="-186" />
+    <Module Name="WormOut_Safety" Type="8BVSV2SAFE1-1" X="708.8" Y="-11" />
+    <Module Name="PslPeninsula" Type="epl_icn" X="-99" Y="-551" />
+    <Module Name="X20BB80_BAY4_5" Type="X20BB80" X="638" Y="-395" />
+    <Module Name="X20BM33e" Type="X20BM33" X="676" Y="-395" />
+    <Module Name="X20SI9100_0501A2.1" Type="X20SI9100" X="676" Y="-395" />
+    <Module Name="X20TB52ai" Type="X20TB52" X="689" Y="-369" />
+    <Module Name="X20TB52g" Type="X20TB52" X="676" Y="-369" />
+    <Module Name="X20BM33z" Type="X20BM33" X="702" Y="-395" />
+    <Module Name="X20SO6300_0501A3.1" Type="X20SO6300" X="702" Y="-395" />
+    <Module Name="X20TB52ad" Type="X20TB52" X="715" Y="-369" />
+    <Module Name="X20BM33g" Type="X20BM33" X="728" Y="-395" />
+    <Module Name="X20SO6300_0501A3.2" Type="X20SO6300" X="728" Y="-395" />
+    <Module Name="X20TB52i" Type="X20TB52" X="741" Y="-369" />
+    <Module Name="X20BM11o" Type="X20BM11" X="754" Y="-395" />
+    <Module Name="X20DI6371_501A4.1" Type="X20DI6371" X="754" Y="-395" />
+    <Module Name="X20TB12r" Type="X20TB12" X="754" Y="-368" />
+    <Module Name="X20PS9400_0501A2" Type="X20PS9400" X="663" Y="-395" />
+    <Module Name="X20TB12t" Type="X20TB12" X="663" Y="-368" />
+    <Module Name="X20BC0083_0501A1" Type="X20BC0083" X="638" Y="-395" />
+    <Module Name="X20BB80_IBB" Type="X20BB80" X="-202" Y="-393" />
+    <Module Name="X20BM11d" Type="X20BM11" X="-164" Y="-393" />
+    <Module Name="X20DI6371_0420A2.2" Type="X20DI6371" X="-164" Y="-393" />
+    <Module Name="X20TB12f" Type="X20TB12" X="-164" Y="-366" />
+    <Module Name="X20BM11g" Type="X20BM11" X="-151" Y="-393" />
+    <Module Name="X20DO6322_0420A3" Type="X20DO6322" X="-151" Y="-393" />
+    <Module Name="X20TB12j" Type="X20TB12" X="-151" Y="-366" />
+    <Module Name="X20BM33c" Type="X20BM33" X="-138" Y="-393" />
+    <Module Name="X20SC0806_0420A3.2" Type="X20SC0806" X="-138" Y="-393" />
+    <Module Name="X20TB52j" Type="X20TB52" X="-125" Y="-367" />
+    <Module Name="X20TB52f" Type="X20TB52" X="-138" Y="-367" />
+    <Module Name="X20BM11" Type="X20BM11" X="-112" Y="-393" />
+    <Module Name="X20DC137A_0420A4" Type="X20DC137A" X="-112" Y="-393" />
+    <Module Name="X20TB12g" Type="X20TB12" X="-112" Y="-366" />
+    <Module Name="X20PS9400_0420A2.1" Type="X20PS9400" X="-177" Y="-393" />
+    <Module Name="X20TB12e" Type="X20TB12" X="-177" Y="-366" />
+    <Module Name="X20BC0083_0420A2" Type="X20BC0083" X="-202" Y="-393" />
+    <Module Name="0AC808.9_0211A8" Type="0AC808.9" X="104" Y="-177" />
+    <Module Name="0AC808.9_0211A9" Type="0AC808.9" X="-51" Y="-177" />
+    <Module Name="X20SL8101_0500A0" Type="X20SL8101" X="22" Y="84" />
+    <Module Name="X20TB52" Type="X20TB52" X="69" Y="111" />
+    <Module Name="X20MK0211" Type="X20MK0211" X="25" Y="154" />
+  </Modules>
+  <Links>
+    <Link From="0AC808.9_0211A8" To="Bay4" FromPort="ETH3" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="156" Y="-166" />
+      <Point X="156" Y="-166" />
+      <Point X="156" Y="-178" />
+      <Point X="156" Y="-195" />
+      <Point X="581" Y="-195" />
+      <Point X="581" Y="-516" />
+      <Point X="581" Y="-523" />
+      <Point X="581" Y="-523" />
+    </Link>
+    <Link From="0AC808.9_0211A8" To="Bay5" FromPort="ETH4" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="169" Y="-166" />
+      <Point X="169" Y="-166" />
+      <Point X="169" Y="-178" />
+      <Point X="169" Y="-405" />
+      <Point X="699" Y="-405" />
+      <Point X="699" Y="-516" />
+      <Point X="699" Y="-523" />
+      <Point X="699" Y="-523" />
+    </Link>
+    <Link From="0AC808.9_0211A8" To="0AC808.9_0211A9" FromPort="ETH5" ToPort="ETH8" IsRoutedByUser="False">
+      <Point X="130" Y="-153" />
+      <Point X="130" Y="-153" />
+      <Point X="103" Y="-153" />
+      <Point X="65" Y="-153" />
+      <Point X="65" Y="-125" />
+      <Point X="14" Y="-125" />
+      <Point X="14" Y="-133" />
+      <Point X="14" Y="-153" />
+      <Point X="14" Y="-153" />
+    </Link>
+    <Link From="0AC808.9_0211A8" To="X20BC0083_0501A1" FromPort="ETH8" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="169" Y="-153" />
+      <Point X="169" Y="-153" />
+      <Point X="169" Y="-133" />
+      <Point X="423.5" Y="-133" />
+      <Point X="423.5" Y="-320" />
+      <Point X="637" Y="-320" />
+      <Point X="652" Y="-320" />
+      <Point X="652" Y="-320" />
+    </Link>
+    <Link From="0AC808.9_0211A9" To="X20BC0083_0500A2" FromPort="ETH1" ToPort="PLK2" IsRoutedByUser="False">
+      <Point X="-25" Y="-166" />
+      <Point X="-25" Y="-166" />
+      <Point X="-25" Y="-178" />
+      <Point X="-25" Y="-192" />
+      <Point X="-82" Y="-192" />
+      <Point X="-82" Y="-65" />
+      <Point X="-411" Y="-65" />
+      <Point X="-411" Y="-77" />
+      <Point X="-411" Y="-87" />
+      <Point X="-411" Y="-87" />
+    </Link>
+    <Link From="0AC808.9_0211A9" To="Bay1" FromPort="ETH2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="-12" Y="-166" />
+      <Point X="-12" Y="-166" />
+      <Point X="-12" Y="-178" />
+      <Point X="-12" Y="-185" />
+      <Point X="229" Y="-185" />
+      <Point X="229" Y="-516" />
+      <Point X="229" Y="-523" />
+      <Point X="229" Y="-523" />
+    </Link>
+    <Link From="0AC808.9_0211A9" To="Bay2" FromPort="ETH3" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="1" Y="-166" />
+      <Point X="1" Y="-166" />
+      <Point X="1" Y="-178" />
+      <Point X="1" Y="-185" />
+      <Point X="346" Y="-185" />
+      <Point X="346" Y="-516" />
+      <Point X="346" Y="-523" />
+      <Point X="346" Y="-523" />
+    </Link>
+    <Link From="0AC808.9_0211A9" To="Bay3" FromPort="ETH4" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="14" Y="-166" />
+      <Point X="14" Y="-166" />
+      <Point X="14" Y="-178" />
+      <Point X="14" Y="-195" />
+      <Point X="464" Y="-195" />
+      <Point X="464" Y="-516" />
+      <Point X="464" Y="-523" />
+      <Point X="464" Y="-523" />
+    </Link>
+    <Link From="0AC808.9_0211A9" To="ConveyorOUT_0280U0" FromPort="ETH5" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="-25" Y="-153" />
+      <Point X="-25" Y="-153" />
+      <Point X="-52" Y="-153" />
+      <Point X="-75" Y="-153" />
+      <Point X="-75" Y="-185" />
+      <Point X="-509" Y="-185" />
+      <Point X="-509" Y="-323" />
+      <Point X="-509" Y="-330" />
+      <Point X="-509" Y="-330" />
+    </Link>
+    <Link From="0AC808.9_0211A9" To="PSU_0350G0" FromPort="ETH6" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="-12" Y="-153" />
+      <Point X="-12" Y="-153" />
+      <Point X="-12" Y="-133" />
+      <Point X="-12" Y="-125" />
+      <Point X="65" Y="-125" />
+      <Point X="65" Y="-185" />
+      <Point X="215" Y="-185" />
+      <Point X="215" Y="-179" />
+      <Point X="384.9" Y="-179" />
+      <Point X="396.9" Y="-179" />
+      <Point X="396.9" Y="-179" />
+    </Link>
+    <Link From="ConveyorIN_0282U0" To="ConveyorOUT_0280U0" FromPort="PLK1" ToPort="PLK2" IsRoutedByUser="False">
+      <Point X="-388.940674" Y="-330.617767" />
+      <Point X="-388.940674" Y="-330.617767" />
+      <Point X="-388.940674" Y="-323.617767" />
+      <Point X="-388.940674" Y="-310.617767" />
+      <Point X="-484.940674" Y="-310.617767" />
+      <Point X="-484.940674" Y="-323.617767" />
+      <Point X="-484.940674" Y="-330.617767" />
+      <Point X="-484.940674" Y="-330.617767" />
+    </Link>
+    <Link From="ConveyorIN_0282U0" To="Gateway" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="-363.940674" Y="-330.617767" />
+      <Point X="-363.940674" Y="-330.617767" />
+      <Point X="-363.940674" Y="-323.617767" />
+      <Point X="-363.940674" Y="-301" />
+      <Point X="-435" Y="-301" />
+      <Point X="-435" Y="-385" />
+      <Point X="-475.095551" Y="-385" />
+      <Point X="-475.095551" Y="-503.493469" />
+      <Point X="-475.095551" Y="-510.493469" />
+      <Point X="-475.095551" Y="-510.493469" />
+    </Link>
+    <Link From="Gateway" To="HotmeltReinforcement" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="-450.095551" Y="-510.493469" />
+      <Point X="-450.095551" Y="-510.493469" />
+      <Point X="-450.095551" Y="-503.493469" />
+      <Point X="-450.095551" Y="-495.493469" />
+      <Point X="-243.970337" Y="-495.493469" />
+      <Point X="-243.970337" Y="-503.493469" />
+      <Point X="-243.970337" Y="-510.493469" />
+      <Point X="-243.970337" Y="-510.493469" />
+    </Link>
+    <Link From="HotmeltReinforcement" To="PslPeninsula" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="-218.970337" Y="-510.493469" />
+      <Point X="-218.970337" Y="-510.493469" />
+      <Point X="-218.970337" Y="-503.493469" />
+      <Point X="-218.970337" Y="-495.493469" />
+      <Point X="-66.97034" Y="-495.493469" />
+      <Point X="-66.97034" Y="-505.2824" />
+      <Point X="-66.97034" Y="-512.2824" />
+      <Point X="-66.97034" Y="-512.2824" />
+    </Link>
+    <Link From="Motion_0350U3" To="PSU_0350G0" FromPort="PLK1" ToPort="PLK2" IsRoutedByUser="False">
+      <Point X="495.646545" Y="-179.37944" />
+      <Point X="495.646545" Y="-179.37944" />
+      <Point X="483.646545" Y="-179.37944" />
+      <Point X="470.112823" Y="-179.37944" />
+      <Point X="470.112823" Y="-194.37944" />
+      <Point X="408.9128" Y="-194.37944" />
+      <Point X="408.9128" Y="-187.37944" />
+      <Point X="408.9128" Y="-179.37944" />
+      <Point X="408.9128" Y="-179.37944" />
+    </Link>
+    <Link From="Motion_0350U3" To="Motion_0350U3.1" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="506.8" Y="-179" />
+      <Point X="506.8" Y="-179" />
+      <Point X="520.8" Y="-179" />
+      <Point X="519.9" Y="-179" />
+      <Point X="531.9" Y="-179" />
+      <Point X="531.9" Y="-179" />
+    </Link>
+    <Link From="Motion_0350U3.1" To="Motion_0350U4" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="543.8" Y="-179" />
+      <Point X="543.8" Y="-179" />
+      <Point X="557.8" Y="-179" />
+      <Point X="556.9" Y="-179" />
+      <Point X="568.9" Y="-179" />
+      <Point X="568.9" Y="-179" />
+    </Link>
+    <Link From="Motion_0350U4" To="Motion_0350U4.1" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="580.8" Y="-179" />
+      <Point X="580.8" Y="-179" />
+      <Point X="594.8" Y="-179" />
+      <Point X="593.9" Y="-179" />
+      <Point X="605.9" Y="-179" />
+      <Point X="605.9" Y="-179" />
+    </Link>
+    <Link From="Motion_0350U4.1" To="Motion_0350U5" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="617.8" Y="-179" />
+      <Point X="617.8" Y="-179" />
+      <Point X="631.8" Y="-179" />
+      <Point X="631.9" Y="-179" />
+      <Point X="643.9" Y="-179" />
+      <Point X="643.9" Y="-179" />
+    </Link>
+    <Link From="Motion_0350U5" To="Motion_0350U5.1" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="655.8" Y="-179" />
+      <Point X="655.8" Y="-179" />
+      <Point X="669.8" Y="-179" />
+      <Point X="668.9" Y="-179" />
+      <Point X="680.9" Y="-179" />
+      <Point X="680.9" Y="-179" />
+    </Link>
+    <Link From="Motion_0350U5.1" To="Motion_0350U5.2" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="692.8" Y="-179" />
+      <Point X="692.8" Y="-179" />
+      <Point X="706.8" Y="-179" />
+      <Point X="705.9" Y="-179" />
+      <Point X="717.9" Y="-179" />
+      <Point X="717.9" Y="-179" />
+    </Link>
+    <Link From="PowerMeter" To="X20CP3586_0570A0" FromPort="ETH1" ToPort="IF2" IsRoutedByUser="False">
+      <Point X="-513.508545" Y="379.9398" />
+      <Point X="-513.508545" Y="379.9398" />
+      <Point X="-513.508545" Y="386.9398" />
+      <Point X="-513.508545" Y="395" />
+      <Point X="-378.592255" Y="395" />
+      <Point X="-378.592255" Y="184.925156" />
+      <Point X="-378.592255" Y="171.925156" />
+      <Point X="-378.592255" Y="171.925156" />
+    </Link>
+    <Link From="PslPeninsula" To="X20BC0083_0420A2" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="-41.9703369" Y="-512.2824" />
+      <Point X="-41.9703369" Y="-512.2824" />
+      <Point X="-41.9703369" Y="-505.2824" />
+      <Point X="-41.9703369" Y="-488" />
+      <Point X="-215" Y="-488" />
+      <Point X="-215" Y="-318" />
+      <Point X="-203.874817" Y="-318" />
+      <Point X="-188.874817" Y="-318" />
+      <Point X="-188.874817" Y="-318" />
+    </Link>
+    <Link From="RBXM__DTM" To="X20IF1061_1_0570A21" FromPort="PRB1" ToPort="IF1" IsRoutedByUser="True">
+      <Point X="121.756592" Y="384.3224" />
+      <Point X="121.756592" Y="384.3224" />
+      <Point X="101.756592" Y="384.3224" />
+      <Point X="-261.592255" Y="384.3224" />
+      <Point X="-261.592255" Y="184.925156" />
+      <Point X="-261.592255" Y="159.925156" />
+      <Point X="-261.592255" Y="159.925156" />
+    </Link>
+    <Link From="X20BC0083_0410A2" To="X20BC0083_0420A2" FromPort="PLK1" ToPort="PLK2" IsRoutedByUser="False">
+      <Point X="-8" Y="-318" />
+      <Point X="-8" Y="-318" />
+      <Point X="-23" Y="-318" />
+      <Point X="-35" Y="-318" />
+      <Point X="-35" Y="-285" />
+      <Point X="-188" Y="-285" />
+      <Point X="-188" Y="-293" />
+      <Point X="-188" Y="-303" />
+      <Point X="-188" Y="-303" />
+    </Link>
+    <Link From="X20BC0083_0500A2" To="X20SL8101_0500A0" FromPort="PLK1" ToPort="PLK2" IsRoutedByUser="False">
+      <Point X="-411" Y="-102" />
+      <Point X="-411" Y="-102" />
+      <Point X="-426" Y="-102" />
+      <Point X="-435" Y="-102" />
+      <Point X="-435" Y="202" />
+      <Point X="59" Y="202" />
+      <Point X="59" Y="185" />
+      <Point X="59" Y="173" />
+      <Point X="59" Y="173" />
+    </Link>
+    <Link From="X20BT9400_0500A9.1" To="X67SI8103_6575A1" FromPort="X2X1" ToPort="X2X1" IsRoutedByUser="False">
+      <Point X="-107" Y="-133.131638" />
+      <Point X="-107" Y="-133.131638" />
+      <Point X="-100" Y="-133.131638" />
+      <Point X="-94.49341" Y="-133.131638" />
+      <Point X="-94.49341" Y="-151.131638" />
+      <Point X="-70.49341" Y="-151.131638" />
+      <Point X="-59.49341" Y="-151.131638" />
+      <Point X="-59.49341" Y="-151.131638" />
+    </Link>
+    <Link From="X20BT9400_0571A2" To="X67DI1371_6570A1" FromPort="X2X1" ToPort="X2X1" IsRoutedByUser="False">
+      <Point X="-34" Y="128" />
+      <Point X="-34" Y="128" />
+      <Point X="-27" Y="128" />
+      <Point X="-15" Y="128" />
+      <Point X="-15" Y="209" />
+      <Point X="95" Y="209" />
+      <Point X="95" Y="163" />
+      <Point X="327" Y="163" />
+      <Point X="338" Y="163" />
+      <Point X="338" Y="163" />
+    </Link>
+    <Link From="X20CP3586_0570A0" To="X20SL8101_0500A0" FromPort="IF3" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="-354" Y="171" />
+      <Point X="-354" Y="171" />
+      <Point X="-354" Y="185" />
+      <Point X="-354" Y="195" />
+      <Point X="44" Y="195" />
+      <Point X="44" Y="185" />
+      <Point X="44" Y="158" />
+      <Point X="59" Y="158" />
+    </Link>
+    <Link From="X67AT1322_6570A5" To="X67DI1371_6570A3" FromPort="X2X1" ToPort="X2X2" IsRoutedByUser="False">
+      <Point X="544.1128" Y="163.910492" />
+      <Point X="544.1128" Y="163.910492" />
+      <Point X="533.1128" Y="163.910492" />
+      <Point X="485.1128" Y="163.910492" />
+      <Point X="473.1128" Y="163.910492" />
+      <Point X="473.1128" Y="163.910492" />
+    </Link>
+    <Link From="X67DI1371_6570A1" To="X67DI1371_6570A3" FromPort="X2X2" ToPort="X2X1" IsRoutedByUser="False">
+      <Point X="370.1128" Y="163.910492" />
+      <Point X="370.1128" Y="163.910492" />
+      <Point X="382.1128" Y="163.910492" />
+      <Point X="430.1128" Y="163.910492" />
+      <Point X="441.1128" Y="163.910492" />
+      <Point X="441.1128" Y="163.910492" />
+    </Link>
+    <Link From="X67SI8103_6575A1" To="X67SI8103_6575A5" FromPort="X2X2" ToPort="X2X1" IsRoutedByUser="False">
+      <Point X="-27" Y="-151" />
+      <Point X="-27" Y="-151" />
+      <Point X="-15" Y="-151" />
+      <Point X="27" Y="-151" />
+      <Point X="27" Y="-150" />
+      <Point X="69" Y="-150" />
+      <Point X="80" Y="-150" />
+      <Point X="80" Y="-150" />
+    </Link>
+    <Link From="X67SI8103_6575A5" To="X67SI8103_6575A7" FromPort="X2X2" ToPort="X2X1" IsRoutedByUser="False">
+      <Point X="112" Y="-150" />
+      <Point X="112" Y="-150" />
+      <Point X="124" Y="-150" />
+      <Point X="138" Y="-150" />
+      <Point X="149" Y="-150" />
+      <Point X="149" Y="-150" />
+    </Link>
+  </Links>
+  <InfoElements>
+    <InfoElementText Id="Textbox_1" X="156.073425" Y="-623.186462" Width="623.044067" Height="164.517914">
+      <Text Color="Black" FontName="Arial" FontSize="12" FontStyle="Regular" AlignmentHorizontal="Left">LABELLING STATION</Text>
+      <Background Color="White" Transparent="False" />
+      <Border Color="Black" Transparent="False" DashStyle="Solid" Width="1" />
+    </InfoElementText>
+    <InfoElementText Id="Textbox_2" X="-578.359" Y="3.158905" Width="863.905" Height="237.775543">
+      <Text Color="Black" FontName="Arial" FontSize="12" FontStyle="Regular" AlignmentHorizontal="Left">PLC</Text>
+      <Background Color="White" Transparent="False" />
+      <Border Color="Black" Transparent="False" DashStyle="Solid" Width="1" />
+    </InfoElementText>
+    <InfoElementText Id="Textbox_3" X="-574.367554" Y="-228.334656" Width="861.9931" Height="196.1572">
+      <Text Color="Black" FontName="Arial" FontSize="12" FontStyle="Regular" AlignmentHorizontal="Left">SAFETY PLC</Text>
+      <Background Color="White" Transparent="False" />
+      <Border Color="Black" Transparent="False" DashStyle="Solid" Width="1" />
+    </InfoElementText>
+    <InfoElementText Id="Textbox_4" X="328.112823" Y="-228.334656" Width="446.280731" Height="301.485229">
+      <Text Color="Black" FontName="Arial" FontSize="12" FontStyle="Regular" AlignmentHorizontal="Left">MOTION</Text>
+      <Background Color="White" Transparent="False" />
+      <Border Color="Black" Transparent="False" DashStyle="Solid" Width="1" />
+    </InfoElementText>
+    <InfoElementText Id="Textbox_5" X="33.8818359" Y="283.3224" Width="250.974457" Height="155.930023">
+      <Text Color="Black" FontName="Arial" FontSize="12" FontStyle="Regular" AlignmentHorizontal="Left">ROBOX PLC</Text>
+      <Background Color="White" Transparent="False" />
+      <Border Color="Black" Transparent="False" DashStyle="Solid" Width="1" />
+    </InfoElementText>
+    <InfoElementText Id="Textbox_6" X="-574.367554" Y="-435.493469" Width="286.522919" Height="168.616058">
+      <Text Color="Black" FontName="Arial" FontSize="12" FontStyle="Regular" AlignmentHorizontal="Left">CONVEYOR</Text>
+      <Background Color="White" Transparent="False" />
+      <Border Color="Black" Transparent="False" DashStyle="Solid" Width="1" />
+    </InfoElementText>
+    <InfoElementText Id="Textbox_7" X="-576.970337" Y="-620.4935" Width="250.974457" Height="166.306915">
+      <Text Color="Black" FontName="Arial" FontSize="12" FontStyle="Regular" AlignmentHorizontal="Left">GATEWAY</Text>
+      <Background Color="White" Transparent="False" />
+      <Border Color="Black" Transparent="False" DashStyle="Solid" Width="1" />
+    </InfoElementText>
+    <InfoElementText Id="Textbox_8" X="-310.360626" Y="-620.493469" Width="154.390289" Height="166.306885">
+      <Text Color="Black" FontName="Arial" FontSize="12" FontStyle="Regular" AlignmentHorizontal="Left">HOTMELT
+REINFORCEMENT</Text>
+      <Background Color="White" Transparent="False" />
+      <Border Color="Black" Transparent="False" DashStyle="Solid" Width="1" />
+    </InfoElementText>
+    <InfoElementText Id="Textbox_9" X="599.635437" Y="-437.617767" Width="180.482056" Height="166.306885">
+      <Text Color="Black" FontName="Arial" FontSize="12" FontStyle="Regular" AlignmentHorizontal="Left">BAY 4 - 5</Text>
+      <Background Color="White" Transparent="False" />
+      <Border Color="Black" Transparent="False" DashStyle="Solid" Width="1" />
+    </InfoElementText>
+    <InfoElementText Id="Textbox_10" X="-45" Y="-435.493469" Width="198.125214" Height="166.306885">
+      <Text Color="Black" FontName="Arial" FontSize="12" FontStyle="Regular" AlignmentHorizontal="Left">OP 4 - 5</Text>
+      <Background Color="White" Transparent="False" />
+      <Border Color="Black" Transparent="False" DashStyle="Solid" Width="1" />
+    </InfoElementText>
+    <InfoElementText Id="Textbox_9" X="-133.561249" Y="-620.493469" Width="154.390289" Height="166.306885">
+      <Text Color="Black" FontName="Arial" FontSize="12" FontStyle="Regular" AlignmentHorizontal="Left">PSL
+PENINSULA
+</Text>
+      <Background Color="White" Transparent="False" />
+      <Border Color="Black" Transparent="False" DashStyle="Solid" Width="1" />
+    </InfoElementText>
+    <InfoElementText Id="Textbox_11" X="-258.3521" Y="-435.493469" Width="198.125214" Height="166.306885">
+      <Text Color="Black" FontName="Arial" FontSize="12" FontStyle="Regular" AlignmentHorizontal="Left">IBB</Text>
+      <Background Color="White" Transparent="False" />
+      <Border Color="Black" Transparent="False" DashStyle="Solid" Width="1" />
+    </InfoElementText>
+    <InfoElementText Id="Textbox_12" X="-579.390259" Y="284.179749" Width="154.390289" Height="155.072662">
+      <Text Color="Black" FontName="Arial" FontSize="12" FontStyle="Regular" AlignmentHorizontal="Left">Power meter</Text>
+      <Background Color="White" Transparent="False" />
+      <Border Color="Black" Transparent="False" DashStyle="Solid" Width="1" />
+    </InfoElementText>
+    <InfoElementText Id="Textbox_13" X="328.1128" Y="84.9251556" Width="282.964172" Height="155.930023">
+      <Text Color="Black" FontName="Arial" FontSize="12" FontStyle="Regular" AlignmentHorizontal="Left">X67 on conveyors</Text>
+      <Background Color="White" Transparent="False" />
+      <Border Color="Black" Transparent="False" DashStyle="Solid" Width="1" />
+    </InfoElementText>
+  </InfoElements>
+</BR.AS.HardwareTopology>

@@ -1,0 +1,6 @@
+(*Pyrometer*)
+VAR
+	R_CoderPulse : R_TRIG; (*Coder pulse - begin of pulse*)
+	F_CoderPulse : F_TRIG; (*Coder pulse - end of pulse*)
+	PulseOk : BOOL; (*Pulse ok*)
+END_VAR

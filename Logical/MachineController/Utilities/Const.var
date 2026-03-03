@@ -1,0 +1,25 @@
+(*Beacon*)
+VAR CONSTANT
+	LAMP_OFF : USINT := 0;
+	LAMP_FIXED : USINT := 1;
+	LAMP_BLINK : USINT := 2;
+	LAMP_RED : USINT := 4;
+	LAMP_ORANGE : USINT := 8;
+	LAMP_WHITE : USINT := 12;
+	LAMP_BLUE : USINT := 16;
+	LAMP_GREEN : USINT := 20;
+	LAMP_SOUND : USINT := 24;
+	LAMP_NONE : USINT := 0;
+END_VAR
+(*Beacon configuration*)
+VAR CONSTANT
+	BEACON_SIDEL : USINT := 0; (*Beacon - standard Sidel*)
+	BEACON_COCA_DONGEN : USINT := 1; (*Beacon - Coca Cola Dongen*)
+	BEACON_PEPSI_TROPICANA : USINT := 2; (*Beacon - Pepsi Tropicana*)
+	BEACON_HEINEKEN_SEDIBENG : USINT := 3; (*Beacon - Heineken Sedibeng*)
+	BEACON_DANONE_POLAND : USINT := 4; (*Beacon - Danone Poland*)
+END_VAR
+(*Speed manager*)
+VAR CONSTANT
+	RAMP_SAFETY : REAL := 2500; (*Fixed ramp for safety alarm*)
+END_VAR

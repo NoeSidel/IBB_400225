@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="Program" Language="IEC" Description="(9) - Handling">Handling</Object>
+    <Object Type="Program" Language="IEC" Description="(9) - Handling File Manager">HandlingFM</Object>
+    <Object Type="Program" Language="IEC" Description="(9) - Handling hmi communication">HandHmi</Object>
+    <Object Type="Program" Language="IEC" Description="(9) - Handling fast program">HandFast</Object>
+    <Object Type="Program" Language="IEC" Description="0 - Virtual master">VirtualMaster</Object>
+    <Object Type="Program" Language="IEC" Description="1 - Virtual step">VirtualStep</Object>
+    <Object Type="Program" Language="IEC" Description="14 - Virtual double">VirtualDouble</Object>
+    <Object Type="Program" Language="IEC" Description="2 - Carousel">Carousel</Object>
+    <Object Type="Program" Language="IEC" Description="7 - Worm">Worm</Object>
+    <Object Type="Program" Language="IEC" Description="8 - Worm 2">Worm2</Object>
+    <Object Type="Program" Language="IEC" Description="23 - Worm Outfeed">WormOut</Object>
+    <Object Type="Package">StarAlone</Object>
+    <Object Type="Package">Plates</Object>
+    <Object Type="Program" Language="IEC" Description="10 - Head lifting">HeadLift</Object>
+    <Object Type="Program" Language="IEC" Description="11 - Infeed conveyor">ConvIn</Object>
+    <Object Type="Program" Language="IEC" Description="12 - Outfeed conveyor">ConvOut</Object>
+    <Object Type="Program" Language="IEC" Description="Coder">Coder</Object>
+    <Object Type="Program" Language="IEC" Description="Label check">LabelCheck</Object>
+    <Object Type="Program" Language="IEC" Description="16 - IBB Linear motor">IBB</Object>
+    <Object Type="Program" Language="IEC" Description="IBB emulated encoder">IBBEncoder</Object>
+    <Object Type="Program" Language="IEC" Description="20 - Vision System vertical movement">VisionVer</Object>
+    <Object Type="Program" Language="IEC" Description="Safety remote control">SafetyCtrl</Object>
+    <Object Type="Program" Language="IEC" Description="Export Motor Data">MotorData</Object>
+    <Object Type="File" Description="Package variables" Private="true">Package.var</Object>
+    <Object Type="File" Private="true">IO.var</Object>
+    <Object Type="File" Description="Package constants" Private="true">PackageConst.var</Object>
+  </Objects>
+</Package>

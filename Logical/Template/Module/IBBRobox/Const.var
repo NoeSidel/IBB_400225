@@ -1,0 +1,25 @@
+(*Restart mode*)
+VAR CONSTANT
+	RESTART_NONE : USINT := 0; (*Don't restart module*)
+	RESTART_COMPLETE : USINT := 1; (*Complete restart - reload recipe data*)
+	RESTART_POWER_LOSS : USINT := 2; (*Restart after power loss - only reinitialize axis*)
+END_VAR
+(*Robox Control Word*)
+VAR CONSTANT
+	RBX_PLC_READY : USINT := 0; (*Control Word - PLC Ready*)
+	RBX_RESET_ALARM : USINT := 1; (*Control Word - Reset Alarm*)
+	RBX_CW_LIFE_BIT : USINT := 2; (*Control Word - Life Bit*)
+	RBX_SET_MASTER_POSITION : USINT := 3; (*Control Word - Set master position*)
+	RBX_CLEAR_HOME_OK : USINT := 4; (*Control Word - Clear Home master ok*)
+	RBX_CLEAR_STAT : USINT := 5; (*Control Word - Clear statistic*)
+	RBX_BACK_MOVE : USINT := 6; (*Control Word - Back Move start condition 0-> time 1->position*)
+	RBX_SEL_AUTO : USINT := 7; (*Control Word - Automatic cycle selection 0-> inversion+check 1-> inversion only*)
+	RBX_IGNORE_PAR : USINT := 8; (*Control Word - Ignore parameter 0-> allow, 1-> ignore*)
+END_VAR
+(*Robox Statusl Word*)
+VAR CONSTANT
+	RBX_ROBOX_READY : USINT := 0; (*Status Word - robox ready*)
+	RBX_SW_LIFE_BIT : USINT := 2; (*Status Word - life bit*)
+	RBX_MASTER_POSITION_OK : USINT := 3; (*Status Word - master position ok*)
+	RBX_MAJOR_ALARM : USINT := 4; (*Status Word - major alarm*)
+END_VAR

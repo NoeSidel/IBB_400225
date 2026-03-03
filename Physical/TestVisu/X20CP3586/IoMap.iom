@@ -1,0 +1,3 @@
+VAR_CONFIG
+	::MachFast:NetTimeLocal AT %ID."X20CP3586".IF6.Nettime;
+END_VAR

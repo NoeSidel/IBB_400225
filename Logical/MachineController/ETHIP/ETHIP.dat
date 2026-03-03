@@ -1,0 +1,20 @@
+(********************************************************************
+ * COPYRIGHT - Sidel Spa
+ ********************************************************************
+ * Data object: ETHIP
+ * File: ETHIP.dat
+ ********************************************************************
+ * Data object file: ETHIP.dat
+ ********************************************************************)
+"#OWNINTERFACE=IF2"							;B&R ethernet port name IFxx
+"#OWNIP=192.168.20.21"							;B&R CPU IP Address
+"#STATION=Labeller"								;Allen-Bradley CPU Partner Name
+"#STATIONIP=192.168.20.23"						;Allen-Bradley CPU IP Address
+"#CONNAME=Customer"								;Ethernet Module Name in Allen-Bradley CPU Partner
+"#CONDIR=BOTH"									;Connection Direction (here Read-Write)
+"#CONRPI=100"									;Time between two connection read (ms) 
+"#INPUTASSEMBLY=Assem1"							;From B&R to Allen-Bradley
+"ConvXchg:EthIpConvOut, INT, 5"					;Lenght Send Data
+"#OUTPUTASSEMBLY=Assem2"						;From Allen-Bradley to B&R
+"ConvXchg:EthIpConvIn, INT, 5"					;Lenght Send Data
+

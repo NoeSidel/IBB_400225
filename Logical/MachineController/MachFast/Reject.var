@@ -1,0 +1,25 @@
+(*Variables*)
+VAR
+	TON_MachineStopped : TON; (*Delay after machine stopped*)
+	GroupReadyToRun : ARRAY[1..MAX_MACRO] OF BOOL; (*Group is ready to run*)
+END_VAR
+(*Shift register*)
+VAR
+	RejectCamShiftPos : UINT; (*Position of bottle on shift register for reject*)
+	RejectCamPresence : BOOL; (*Bottle is present in this shift position for reject*)
+	BottleShiftPos : UINT; (*Position of bottle on shift register*)
+END_VAR
+(*Reject*)
+VAR
+	RejectPos : REAL; (*Reject cam position*)
+	RejectDistance : REAL; (*Reject switchcam compensation distance*)
+END_VAR
+(*External reject*)
+VAR
+	RejectExtCam : ASMcDcsGeneralDigitalCamSwitch; (*External reject - movement cam*)
+	OldRejectExtCam : UINT; (*External reject switchcam - old begin value*)
+	RejectExtAuto : BOOL; (*External reject valve automatic command*)
+	RejectExtForward : BOOL; (*External reject valve forward command*)
+	RejectExtCamPulse : R_TRIG; (*External reject switchcam pulse*)
+	RejectExtCamAdvance : BOOL; (*External reject cam needs advance*)
+END_VAR

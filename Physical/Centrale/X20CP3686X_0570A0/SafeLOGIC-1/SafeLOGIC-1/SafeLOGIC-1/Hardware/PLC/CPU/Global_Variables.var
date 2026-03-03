@@ -1,0 +1,670 @@
+﻿{GroupDefinition(0,'Motion')}
+{GroupDefinition(10,'I/O - Safe Module')}
+{GroupDefinition(41,'I/O')}
+{GroupDefinition(60,'I/O - IBB')}
+{GroupDefinition(66,'I/O - Coder')}
+{GroupDefinition(73,'I/O - Emergency')}
+{GroupDefinition(82,'I/O - Guards')}
+{GroupDefinition(111,'I/O - Presence bay')}
+{GroupDefinition(115,'I/O - Zone')}
+{GroupDefinition(119,'I/O - Jog')}
+{GroupDefinition(147,'Exchange - bay 1')}
+{GroupDefinition(163,'Exchange - bay 2')}
+{GroupDefinition(179,'Exchange - bay 3')}
+{GroupDefinition(195,'Exchange - bay 4')}
+{GroupDefinition(211,'Exchange - bay 5')}
+{GroupDefinition(227,'Exchange - hotmelt reinforcement')}
+{GroupDefinition(236,'Exchange - PSL Peninsula')}
+{GroupDefinition(253,'PLC')}
+{GroupDefinition(261,'PLC - Motion')}
+{GroupDefinition(274,'PLC - Jog and mode')}
+{GroupDefinition(279,'PLC - Guards')}
+{GroupDefinition(291,'Safe machine options')}
+
+VAR_GLOBAL {Group(0)}
+    {LINE(1)}
+    gAxCarousel AT %AFEINT#0 : SAFEINT := SAFEINT#0 {SafeAdr(true),Custom('SL21.SM202.gAxCar#SAFEINT.0')};
+    {LINE(2)}
+    gAxBelt AT %AFEINT#1 : SAFEINT := SAFEINT#1 {SafeAdr(true),Custom('SL21.SM203.gAxBelt#SAFEINT.1')};
+    {LINE(3)}
+    gAxStar1In AT %AFEINT#3 : SAFEINT := SAFEINT#3 {SafeAdr(true),Custom('SL21.SM204.gAxStar1In#SAFEINT.3')};
+    {LINE(4)}
+    gAxStar2In AT %AFEINT#2 : SAFEINT := SAFEINT#2 {SafeAdr(true),Custom('SL21.SM206.gAxStar2In#SAFEINT.2')};
+    {LINE(5)}
+    gAxStar1Out AT %AFEINT#4 : SAFEINT := SAFEINT#4 {SafeAdr(true),Custom('SL21.SM205.gAxStar1Out#SAFEINT.4')};
+    {LINE(6)}
+    gAxStar2Out AT %AFEINT#5 : SAFEINT := SAFEINT#5 {SafeAdr(true),Custom('SL21.SM207.gAxStar2Out#SAFEINT.5')};
+    {LINE(7)}
+    gAxWorm AT %AFEINT#6 : SAFEINT := SAFEINT#6 {SafeAdr(true),Custom('SL21.SM208.gAxWorm#SAFEINT.6')};
+    {LINE(8)}
+    gAxWorm2 AT %AFEINT#7 : SAFEINT := SAFEINT#7 {SafeAdr(true),Custom('SL21.SM209.gAxWorm2#SAFEINT.7')};
+    {LINE(9)}
+    gAxWormOut AT %AFEINT#8 : SAFEINT := SAFEINT#8 {SafeAdr(true),Custom('SL21.SM210.gAxWormOut#SAFEINT.8')};
+END_VAR
+
+VAR_GLOBAL {Group(10)}
+    {LINE(11)}
+    SafeModuleOk_0500A3 AT %IX17.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM100.SafeModuleOk')};
+    {LINE(12)}
+    SafeModuleOk_0500A3_1 AT %IX17.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM101.SafeModuleOk')};
+    {LINE(13)}
+    SafeModuleOk_0500A3_2 AT %IX17.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM102.SafeModuleOk')};
+    {LINE(14)}
+    SafeModuleOk_0500A4 AT %IX17.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM103.SafeModuleOk')};
+    {LINE(15)}
+    SafeModuleOk_0500A6 AT %IX17.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM105.SafeModuleOk')};
+    {LINE(16)}
+    SafeModuleOk_0500A6_1 AT %IX17.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM106.SafeModuleOk')};
+    {LINE(17)}
+    SafeModuleOk_0500A6_2 AT %IX17.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM107.SafeModuleOk')};
+    {LINE(18)}
+    SafeModuleOk_0500A7 AT %IX17.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM108.SafeModuleOk')};
+    {LINE(19)}
+    SafeModuleOk_0500A7_1 AT %IX18.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM109.SafeModuleOk')};
+    {LINE(20)}
+    SafeModuleOk_0500A7_2 AT %IX18.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM110.SafeModuleOk')};
+    {LINE(21)}
+    SafeModuleOk_0501A2_1 AT %IX18.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM120.SafeModuleOk')};
+    {LINE(22)}
+    SafeModuleOk_0501A3_1 AT %IX18.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM125.SafeModuleOk')};
+    {LINE(23)}
+    SafeModuleOk_0501A3_2 AT %IX18.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM126.SafeModuleOk')};
+    {LINE(24)}
+    SafeModuleOk_0350U2-M1 AT %IX20.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM202.SafeModuleOk')};
+    {LINE(25)}
+    SafeModuleOk_0350U2_1-M1 AT %IX18.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM203.SafeModuleOk')};
+    {LINE(26)}
+    SafeModuleOk_0350U3-M1 AT %IX19.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM204.SafeModuleOk')};
+    {LINE(27)}
+    SafeModuleOk_0350U3-M2 AT %IX20.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM205.SafeModuleOk')};
+    {LINE(28)}
+    SafeModuleOk_0350U3_1-M1 AT %IX20.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM206.SafeModuleOk')};
+    {LINE(29)}
+    SafeModuleOk_0350U3_1-M2 AT %IX19.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM207.SafeModuleOk')};
+    {LINE(30)}
+    SafeModuleOk_0350U4-M1 AT %IX19.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM208.SafeModuleOk')};
+    {LINE(31)}
+    SafeModuleOk_0350U4-M2 AT %IX19.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM209.SafeModuleOk')};
+    {LINE(32)}
+    SafeModuleOk_0350U5_2-M1 AT %IX20.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM210.SafeModuleOk')};
+    {LINE(33)}
+    SafeModuleOk_6575A1 AT %IX19.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM180.SafeModuleOk')};
+    {LINE(34)}
+    SafeModuleOk_6575A3 AT %IX18.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM181.SafeModuleOk')};
+    {LINE(35)}
+    SafeModuleOk_0410A3 AT %IX19.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM130.SafeModuleOk')};
+    {LINE(36)}
+    SafeModuleOk_0410A3_1 AT %IX19.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM131.SafeModuleOk')};
+    {LINE(37)}
+    SafeModuleOk_0410A3_2 AT %IX20.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM135.SafeModuleOk')};
+    {LINE(38)}
+    SafeModuleOk_0420A3_2 AT %IX20.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM140.SafeModuleOk')};
+    {LINE(39)}
+    SafeModuleOk_Hotmelt AT %IX18.6 : SAFEBOOL {SafeAdr(true),Custom('SL22.SM1.C5.SafeModuleOk')};
+    {LINE(40)}
+    SafeModuleOk_Peninsula AT %IX19.0 : SAFEBOOL {SafeAdr(true),Custom('SL23.SM1.C6.SafeModuleOk')};
+END_VAR
+
+VAR_GLOBAL {Group(41)}
+    {LINE(42)}
+    siMaintPanel AT %IX82.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM103.SafeDigitalInput20')}; (*Jog selector - panel*)
+    {LINE(43)}
+    soHeadLiftFwd AT %QX13.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM105.SafeDigitalOutput02')}; (*Head lift - forward*)
+    {LINE(44)}
+    roHeadLiftFwd AT %QX132.1 : BOOL {Custom('SL21.SM105.ReleaseOutput02')}; (*Head lift - forward release*)
+    {LINE(45)}
+    soHeadLiftBack AT %QX13.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM105.SafeDigitalOutput03')}; (*Head lift - backward*)
+    {LINE(46)}
+    roHeadLiftBack AT %QX132.2 : BOOL {Custom('SL21.SM105.ReleaseOutput03')}; (*Head lift - backwardrelease*)
+    {LINE(47)}
+    soEnableAirCh1 AT %QX15.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM107.SafeDigitalOutput06')}; (*Main air valve - CH1*)
+    {LINE(48)}
+    roEnableAirCh1 AT %QX134.5 : BOOL {Custom('SL21.SM107.ReleaseOutput06')}; (*Main air valve - release - CH1*)
+    {LINE(49)}
+    soEnableAirCh2 AT %QX15.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM107.SafeDigitalOutput05')}; (*Main air valve - CH2*)
+    {LINE(50)}
+    roEnableAirCh2 AT %QX134.4 : BOOL {Custom('SL21.SM107.ReleaseOutput05')}; (*Main air valve - release - CH2*)
+    {LINE(51)}
+    siEnableAirFbkCh1 AT %IX82.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM103.SafeDigitalInput18')}; (*Main air valve - feedback - CH1*)
+    {LINE(52)}
+    siEnableAirFbkCh2 AT %IX82.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM103.SafeDigitalInput19')}; (*Main air valve - feedback - CH2*)
+    {LINE(53)}
+    soEnableConvIn AT %QX13.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM105.SafeDigitalOutput01')}; (*Infeed conveyor - enable*)
+    {LINE(54)}
+    roEnableConvIn AT %QX132.0 : BOOL {Custom('SL21.SM105.ReleaseOutput01')}; (*Infeed conveyor - release enable*)
+    {LINE(55)}
+    soEnableConvOut AT %QX13.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM105.SafeDigitalOutput04')}; (*Outfeed conveyor - enable*)
+    {LINE(56)}
+    roEnableConvOut AT %QX132.3 : BOOL {Custom('SL21.SM105.ReleaseOutput04')}; (*Outfeed conveyor - release enable*)
+    {LINE(57)}
+    soEnablePlatesCh1 AT %QX15.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM107.SafeDigitalOutput02')}; (*Enable plates - CH1*)
+    {LINE(58)}
+    roEnablePlatesCh1 AT %QX134.1 : BOOL {Custom('SL21.SM107.ReleaseOutput02')}; (*Enable plates release - CH1*)
+    {LINE(59)}
+    siPlatesFbkCh1 AT %IX81.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM103.SafeDigitalInput09')}; (*Plates feedback - CH1*)
+END_VAR
+
+VAR_GLOBAL {Group(60)}
+    {LINE(61)}
+    soEnableIBBCh1 AT %QX64.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM140.SafeDigitalOutput01')}; (*Enable IBB linear motors - CH1*)
+    {LINE(62)}
+    roEnableIBBCh1 AT %QX152.0 : BOOL {Custom('SL21.SM140.ReleaseOutput01')}; (*Enable IBB linear motors release - CH1*)
+    {LINE(63)}
+    soEnableIBBCh2 AT %QX64.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM140.SafeDigitalOutput02')}; (*Enable IBB linear motors - CH2*)
+    {LINE(64)}
+    roEnableIBBCh2 AT %QX152.1 : BOOL {Custom('SL21.SM140.ReleaseOutput02')}; (*Enable IBB linear motors release - CH2*)
+    {LINE(65)}
+    siIBBWatchDog AT %IX280.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM140.SafeDigitalInput01')}; (*IBB watchdog*)
+END_VAR
+
+VAR_GLOBAL {Group(66)}
+    {LINE(67)}
+    soEnableCoderCh1 AT %QX13.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM105.SafeDigitalOutput05')}; (*Enable coder - CH1*)
+    {LINE(68)}
+    roEnableCoderCh1 AT %QX132.4 : BOOL {Custom('SL21.SM105.ReleaseOutput05')}; (*Enable coder release - CH1*)
+    {LINE(69)}
+    soEnableCoderCh2 AT %QX13.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM105.SafeDigitalOutput06')}; (*Enable coder - CH2*)
+    {LINE(70)}
+    roEnableCoderCh2 AT %QX132.5 : BOOL {Custom('SL21.SM105.ReleaseOutput06')}; (*Enable coder release - CH2*)
+    {LINE(71)}
+    siEnableCoderFbkCh1 AT %IX80.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM103.SafeDigitalInput07')}; (*Enable coder feedback - CH1*)
+    {LINE(72)}
+    siEnableCoderFbkCh2 AT %IX80.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM103.SafeDigitalInput08')}; (*Enable coder feedback - CH2*)
+END_VAR
+
+VAR_GLOBAL {Group(73)}
+    {LINE(74)}
+    siEmgyOp1 AT %IX58.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM100.SafeTwoChannelInput0102')}; (*Emergency - OP1*)
+    {LINE(75)}
+    siEmgyOp2 AT %IX58.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM100.SafeTwoChannelInput0304')}; (*Emergency - OP2*)
+    {LINE(76)}
+    siEmgyOp3 AT %IX58.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM100.SafeTwoChannelInput0506')}; (*Emergency - OP3*)
+    {LINE(77)}
+    siEmgyOp4 AT %IX247.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM130.SafeTwoChannelInput1314')}; (*Emergency - OP4*)
+    {LINE(78)}
+    siEmgyOp5 AT %IX247.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM130.SafeTwoChannelInput1516')}; (*Emergency - OP5*)
+    {LINE(79)}
+    siEmgyOp6 AT %IX58.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM100.SafeTwoChannelInput0708')}; (*Emergency - OP6*)
+    {LINE(80)}
+    siEmgyOp7 AT %IX59.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM100.SafeTwoChannelInput0910')}; (*Emergency - OP7*)
+    {LINE(81)}
+    siEmgyOp15 : SAFEBOOL := SAFETRUE; (*Emergency - OP15*)
+END_VAR
+
+VAR_GLOBAL {Group(82)}
+    {LINE(83)}
+    siGuard1 AT %IX74.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM102.SafeTwoChannelInput0102')}; (*Guard 1*)
+    {LINE(84)}
+    soGuardUnlock1 AT %QX14.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM106.SafeDigitalOutput01')}; (*Guard 1 - Unlock*)
+    {LINE(85)}
+    roGuardUnlock1 AT %QX133.0 : BOOL {Custom('SL21.SM106.ReleaseOutput01')}; (*Guard 1 - Release unlock*)
+    {LINE(86)}
+    siGuard2 AT %IX74.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM102.SafeTwoChannelInput0304')}; (*Guard 2*)
+    {LINE(87)}
+    soGuardUnlock2 AT %QX14.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM106.SafeDigitalOutput02')}; (*Guard 2 - Unlock*)
+    {LINE(88)}
+    roGuardUnlock2 AT %QX133.1 : BOOL {Custom('SL21.SM106.ReleaseOutput02')}; (*Guard 2 - Release unlock*)
+    {LINE(89)}
+    siGuard3 AT %IX74.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM102.SafeTwoChannelInput0506')}; (*Guard 3*)
+    {LINE(90)}
+    soGuardUnlock3 AT %QX14.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM106.SafeDigitalOutput03')}; (*Guard 3 - Unlock*)
+    {LINE(91)}
+    roGuardUnlock3 AT %QX133.2 : BOOL {Custom('SL21.SM106.ReleaseOutput03')}; (*Guard 3 - Release unlock*)
+    {LINE(92)}
+    siGuard5 AT %IX246.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM130.SafeTwoChannelInput0102')}; (*Guard 5*)
+    {LINE(93)}
+    soGuardUnlock5 AT %QX56.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM135.SafeDigitalOutput01')}; (*Guard 5 - Unlock*)
+    {LINE(94)}
+    roGuardUnlock5 : BOOL; (*Guard 5 - Release unlock*)
+    {LINE(95)}
+    siGuard6 AT %IX246.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM130.SafeTwoChannelInput0304')}; (*Guard 6*)
+    {LINE(96)}
+    soGuardUnlock6 AT %QX56.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM135.SafeDigitalOutput02')}; (*Guard 6 - Unlock*)
+    {LINE(97)}
+    roGuardUnlock6 : BOOL; (*Guard 6 - Release unlock*)
+    {LINE(98)}
+    roGuardUnlock5_6 AT %QX151.0 : BOOL {Custom('SL21.SM135.ReleaseOutput')}; (*Guard 5, 6 - Release unlock*)
+    {LINE(99)}
+    siGuard7 AT %IX74.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM102.SafeTwoChannelInput0708')}; (*Guard 7*)
+    {LINE(100)}
+    soGuardUnlock7 AT %QX14.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM106.SafeDigitalOutput04')}; (*Guard 7 - Unlock*)
+    {LINE(101)}
+    roGuardUnlock7 AT %QX133.3 : BOOL {Custom('SL21.SM106.ReleaseOutput04')}; (*Guard 7 - Release unlock*)
+    {LINE(102)}
+    siGuard9 AT %IX75.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM102.SafeTwoChannelInput0910')}; (*Guard 9*)
+    {LINE(103)}
+    soGuardUnlock9 AT %QX14.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM106.SafeDigitalOutput05')}; (*Guard 9 - Unlock*)
+    {LINE(104)}
+    roGuardUnlock9 AT %QX133.4 : BOOL {Custom('SL21.SM106.ReleaseOutput05')}; (*Guard 9 - Release unlock*)
+    {LINE(105)}
+    siGuard10 AT %IX75.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM102.SafeTwoChannelInput1112')}; (*Guard 10*)
+    {LINE(106)}
+    soGuardUnlock10 AT %QX14.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM106.SafeDigitalOutput06')}; (*Guard 10 - Unlock*)
+    {LINE(107)}
+    roGuardUnlock10 AT %QX133.5 : BOOL {Custom('SL21.SM106.ReleaseOutput06')}; (*Guard 10 - Release unlock*)
+    {LINE(108)}
+    siGuard11 AT %IX75.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM102.SafeTwoChannelInput1314')}; (*Guard 11*)
+    {LINE(109)}
+    soGuardUnlock11 AT %QX15.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM107.SafeDigitalOutput01')}; (*Guard 11 - Unlock*)
+    {LINE(110)}
+    roGuardUnlock11 AT %QX134.0 : BOOL {Custom('SL21.SM107.ReleaseOutput01')}; (*Guard 11 - Release unlock*)
+END_VAR
+
+VAR_GLOBAL {Group(111)}
+    {LINE(112)}
+    siPresenceBay1 AT %IX253.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM180.SafeTwoChannelInput0102')}; (*Presence bay 1*)
+    {LINE(113)}
+    siPresenceBay2 AT %IX253.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM180.SafeTwoChannelInput0304')}; (*Presence bay 2*)
+    {LINE(114)}
+    siPresenceBay3 AT %IX101.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM181.SafeTwoChannelInput0102')}; (*Presence bay 3*)
+END_VAR
+
+VAR_GLOBAL {Group(115)}
+    {LINE(116)}
+    siKeyZone2 AT %IX81.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM103.SafeDigitalInput13')}; (*Zone 2 - Unlock key*)
+    {LINE(117)}
+    siKeyZone3 AT %IX81.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM103.SafeDigitalInput14')}; (*Zone 3 - Unlock key*)
+    {LINE(118)}
+    siKeyZone6 AT %IX81.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM103.SafeDigitalInput15')}; (*Zone 6 - Unlock key*)
+END_VAR
+
+VAR_GLOBAL {Group(119)}
+    {LINE(120)}
+    siJogPosBay1 AT %IX66.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM101.SafeTwoChannelInput0102')}; (*Jog connected - bay 1*)
+    {LINE(121)}
+    siJogPosBay2 AT %IX66.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM101.SafeTwoChannelInput0304')}; (*Jog connected - bay 2*)
+    {LINE(122)}
+    siJogPosBay3 AT %IX66.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM101.SafeTwoChannelInput0506')}; (*Jog connected - bay 3*)
+    {LINE(123)}
+    siJogPosBay4 AT %IX95.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM120.SafeTwoChannelInput1314')}; (*Jog connected - bay 4*)
+    {LINE(124)}
+    siJogPosBay5 AT %IX95.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM120.SafeTwoChannelInput1516')}; (*Jog connected - bay 5*)
+    {LINE(125)}
+    siJogPosOp2 AT %IX66.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM101.SafeTwoChannelInput0708')}; (*Jog connected - OP2*)
+    {LINE(126)}
+    siJogPosOp3 AT %IX67.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM101.SafeTwoChannelInput0910')}; (*Jog connected - OP3*)
+    {LINE(127)}
+    siJogPosOp4 AT %IX246.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM130.SafeTwoChannelInput0506')}; (*Jog connected - OP4*)
+    {LINE(128)}
+    siJogPosOp5 AT %IX246.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM130.SafeTwoChannelInput0708')}; (*Jog connected - OP5*)
+    {LINE(129)}
+    siJogPosOp6 AT %IX67.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM101.SafeTwoChannelInput1112')}; (*Jog connected - OP6*)
+    {LINE(130)}
+    siJogPosOp7 AT %IX67.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM101.SafeTwoChannelInput1314')}; (*Jog connected - OP7*)
+    {LINE(131)}
+    siJogPosOp8 AT %IX67.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM101.SafeTwoChannelInput1920')}; (*Jog connected - OP8*)
+    {LINE(132)}
+    siJogNC1OpBay1_3 AT %IX66.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM101.SafeDigitalInput17')}; (*Jog NC 1 - OP all + bay 1 - 3*)
+    {LINE(133)}
+    siJogNO1OpBay1_3 AT %IX65.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM101.SafeDigitalInput15')}; (*Jog NO 1 - OP all + bay 1 - 3*)
+    {LINE(134)}
+    siJogNC2OpBay1_3 AT %IX66.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM101.SafeDigitalInput18')}; (*Jog NC 2 - OP all + bay 1 - 3*)
+    {LINE(135)}
+    siJogNO2OpBay1_3 AT %IX65.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM101.SafeDigitalInput16')}; (*Jog NO 2 - OP all + bay 1 - 3*)
+    {LINE(136)}
+    siJogEmgyOpBay1_3 AT %IX67.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM101.SafeTwoChannelInput1718')}; (*Jog emergency - OP all + bay 1 - 3*)
+    {LINE(137)}
+    siJogNC1Op4_5 AT %IX245.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM130.SafeDigitalInput11')}; (*Jog NC 1 - OP 4 - 5*)
+    {LINE(138)}
+    siJogNO1Op4_5 AT %IX245.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM130.SafeDigitalInput09')}; (*Jog NO 1 - OP 4 - 5*)
+    {LINE(139)}
+    siJogNC2Op4_5 AT %IX245.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM130.SafeDigitalInput12')}; (*Jog NC 2 - OP 4 - 5*)
+    {LINE(140)}
+    siJogNO2Op4_5 AT %IX245.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM130.SafeDigitalInput10')}; (*Jog NO 2 - OP 4 - 5*)
+    {LINE(141)}
+    siJogEmgyOp4_5 AT %IX247.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM130.SafeTwoChannelInput1112')}; (*Jog emergency - OP all + bay 1 - 3*)
+    {LINE(142)}
+    siJogNC1Bay4_5 AT %IX94.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM120.SafeDigitalInput17')}; (*Jog NC 1 - bay 4 - 5*)
+    {LINE(143)}
+    siJogNO1Bay4_5 AT %IX94.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM120.SafeDigitalInput19')}; (*Jog NO 1 - bay 4 - 5*)
+    {LINE(144)}
+    siJogNC2Bay4_5 AT %IX94.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM120.SafeDigitalInput18')}; (*Jog NC 2 - bay 4 - 5*)
+    {LINE(145)}
+    siJogNO2Bay4_5 AT %IX94.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM120.SafeDigitalInput20')}; (*Jog NO 2 - bay 4 - 5*)
+    {LINE(146)}
+    siJogEmgyBay4_5 AT %IX95.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM120.SafeTwoChannelInput1718')}; (*Jog emergency - bay 4 - 5*)
+END_VAR
+
+VAR_GLOBAL {Group(147)}
+    {LINE(148)}
+    siUnlockReadyBay1 AT %IX82.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM103.SafeTwoChannelInput0102')}; (*Unlock ready - from bay 1*)
+    {LINE(149)}
+    siEmgyBay1 AT %IX59.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM100.SafeTwoChannelInput1112')}; (*Emergency - from bay 1*)
+    {LINE(150)}
+    siDoorsBay1 AT %IX75.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM102.SafeTwoChannelInput1516')}; (*Doors - from bay 1*)
+    {LINE(151)}
+    soEmgyBay1Ch1 AT %QX16.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM108.SafeDigitalOutput01')}; (*Emergency - to bay 1 - CH1*)
+    {LINE(152)}
+    roEmgyBay1Ch1 AT %QX135.0 : BOOL {Custom('SL21.SM108.ReleaseOutput01')}; (*Emergency release - to bay 1 - CH1*)
+    {LINE(153)}
+    soEmgyBay1Ch2 AT %QX16.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM108.SafeDigitalOutput02')}; (*Emergency - to bay 1 - CH2*)
+    {LINE(154)}
+    roEmgyBay1Ch2 AT %QX135.1 : BOOL {Custom('SL21.SM108.ReleaseOutput02')}; (*Emergency release - to bay 1 - CH2*)
+    {LINE(155)}
+    soDoorsBay1Ch1 AT %QX16.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM108.SafeDigitalOutput03')}; (*Doors - to bay 1 - CH1*)
+    {LINE(156)}
+    roDoorsBay1Ch1 AT %QX135.2 : BOOL {Custom('SL21.SM108.ReleaseOutput03')}; (*Doors release - to bay 1 - CH1*)
+    {LINE(157)}
+    soDoorsBay1Ch2 AT %QX16.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM108.SafeDigitalOutput04')}; (*Doors - to bay 1 - CH2*)
+    {LINE(158)}
+    roDoorsBay1Ch2 AT %QX135.3 : BOOL {Custom('SL21.SM108.ReleaseOutput04')}; (*Doors release - to bay 1 - CH2*)
+    {LINE(159)}
+    soUnlockReadyBay1Ch1 AT %QX16.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM108.SafeDigitalOutput05')}; (*Unlock ready - to bay 1 - CH1*)
+    {LINE(160)}
+    roUnlockReadyBay1Ch1 AT %QX135.4 : BOOL {Custom('SL21.SM108.ReleaseOutput05')}; (*Unlock ready release - to bay 1 - CH1*)
+    {LINE(161)}
+    soUnlockReadyBay1Ch2 AT %QX16.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM108.SafeDigitalOutput06')}; (*Unlock ready - to bay 1 - CH2*)
+    {LINE(162)}
+    roUnlockReadyBay1Ch2 AT %QX135.5 : BOOL {Custom('SL21.SM108.ReleaseOutput06')}; (*Unlock ready release - to bay 1 - CH2*)
+END_VAR
+
+VAR_GLOBAL {Group(163)}
+    {LINE(164)}
+    siUnlockReadyBay2 AT %IX82.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM103.SafeTwoChannelInput0304')}; (*Unlock ready - from bay 2*)
+    {LINE(165)}
+    siEmgyBay2 AT %IX59.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM100.SafeTwoChannelInput1314')}; (*Emergency - from bay 2*)
+    {LINE(166)}
+    siDoorsBay2 AT %IX75.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM102.SafeTwoChannelInput1718')}; (*Doors - from bay 2*)
+    {LINE(167)}
+    soEmgyBay2Ch1 AT %QX17.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM109.SafeDigitalOutput01')}; (*Emergency - to bay 2 - CH1*)
+    {LINE(168)}
+    roEmgyBay2Ch1 AT %QX136.0 : BOOL {Custom('SL21.SM109.ReleaseOutput01')}; (*Emergency release - to bay 2 - CH1*)
+    {LINE(169)}
+    soEmgyBay2Ch2 AT %QX17.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM109.SafeDigitalOutput02')}; (*Emergency - to bay 2 - CH2*)
+    {LINE(170)}
+    roEmgyBay2Ch2 AT %QX136.1 : BOOL {Custom('SL21.SM109.ReleaseOutput02')}; (*Emergency release - to bay 2 - CH2*)
+    {LINE(171)}
+    soDoorsBay2Ch1 AT %QX17.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM109.SafeDigitalOutput03')}; (*Doors - to bay 2 - CH1*)
+    {LINE(172)}
+    roDoorsBay2Ch1 AT %QX136.2 : BOOL {Custom('SL21.SM109.ReleaseOutput03')}; (*Doors release - to bay 2 - CH1*)
+    {LINE(173)}
+    soDoorsBay2Ch2 AT %QX17.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM109.SafeDigitalOutput04')}; (*Doors - to bay 2 - CH2*)
+    {LINE(174)}
+    roDoorsBay2Ch2 AT %QX136.3 : BOOL {Custom('SL21.SM109.ReleaseOutput04')}; (*Doors release - to bay 2 - CH2*)
+    {LINE(175)}
+    soUnlockReadyBay2Ch1 AT %QX17.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM109.SafeDigitalOutput05')}; (*Unlock ready - to bay 2 - CH1*)
+    {LINE(176)}
+    roUnlockReadyBay2Ch1 AT %QX136.4 : BOOL {Custom('SL21.SM109.ReleaseOutput05')}; (*Unlock ready release - to bay 2 - CH1*)
+    {LINE(177)}
+    soUnlockReadyBay2Ch2 AT %QX17.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM109.SafeDigitalOutput06')}; (*Unlock ready - to bay 2 - CH2*)
+    {LINE(178)}
+    roUnlockReadyBay2Ch2 AT %QX136.5 : BOOL {Custom('SL21.SM109.ReleaseOutput06')}; (*Unlock ready release - to bay 2 - CH2*)
+END_VAR
+
+VAR_GLOBAL {Group(179)}
+    {LINE(180)}
+    siUnlockReadyBay3 AT %IX82.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM103.SafeTwoChannelInput0506')}; (*Unlock ready - from bay 3*)
+    {LINE(181)}
+    siEmgyBay3 AT %IX59.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM100.SafeTwoChannelInput1516')}; (*Emergency - from bay 3*)
+    {LINE(182)}
+    siDoorsBay3 AT %IX75.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM102.SafeTwoChannelInput1920')}; (*Doors - from bay 3*)
+    {LINE(183)}
+    soEmgyBay3Ch1 AT %QX18.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM110.SafeDigitalOutput01')}; (*Emergency - to bay 3 - CH1*)
+    {LINE(184)}
+    roEmgyBay3Ch1 AT %QX137.0 : BOOL {Custom('SL21.SM110.ReleaseOutput01')}; (*Emergency release - to bay 3 - CH1*)
+    {LINE(185)}
+    soEmgyBay3Ch2 AT %QX18.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM110.SafeDigitalOutput02')}; (*Emergency - to bay 3 - CH2*)
+    {LINE(186)}
+    roEmgyBay3Ch2 AT %QX137.1 : BOOL {Custom('SL21.SM110.ReleaseOutput02')}; (*Emergency release - to bay 3 - CH2*)
+    {LINE(187)}
+    soDoorsBay3Ch1 AT %QX18.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM110.SafeDigitalOutput03')}; (*Doors - to bay 3 - CH1*)
+    {LINE(188)}
+    roDoorsBay3Ch1 AT %QX137.2 : BOOL {Custom('SL21.SM110.ReleaseOutput03')}; (*Doors release - to bay 3 - CH1*)
+    {LINE(189)}
+    soDoorsBay3Ch2 AT %QX18.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM110.SafeDigitalOutput04')}; (*Doors - to bay 3 - CH2*)
+    {LINE(190)}
+    roDoorsBay3Ch2 AT %QX137.3 : BOOL {Custom('SL21.SM110.ReleaseOutput04')}; (*Doors release - to bay 3 - CH2*)
+    {LINE(191)}
+    soUnlockReadyBay3Ch1 AT %QX18.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM110.SafeDigitalOutput05')}; (*Unlock ready - to bay 3 - CH1*)
+    {LINE(192)}
+    roUnlockReadyBay3Ch1 AT %QX137.4 : BOOL {Custom('SL21.SM110.ReleaseOutput05')}; (*Unlock ready release - to bay 3 - CH1*)
+    {LINE(193)}
+    soUnlockReadyBay3Ch2 AT %QX18.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM110.SafeDigitalOutput06')}; (*Unlock ready - to bay 3 - CH2*)
+    {LINE(194)}
+    roUnlockReadyBay3Ch2 AT %QX137.5 : BOOL {Custom('SL21.SM110.ReleaseOutput06')}; (*Unlock ready release - to bay 3 - CH2*)
+END_VAR
+
+VAR_GLOBAL {Group(195)}
+    {LINE(196)}
+    siUnlockReadyBay4 AT %IX95.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM120.SafeTwoChannelInput0910')}; (*Unlock ready - from bay 4*)
+    {LINE(197)}
+    siEmgyBay4 AT %IX94.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM120.SafeTwoChannelInput0102')}; (*Emergency - from bay 4*)
+    {LINE(198)}
+    siDoorsBay4 AT %IX94.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM120.SafeTwoChannelInput0506')}; (*Doors - from bay 4*)
+    {LINE(199)}
+    soEmgyBay4Ch1 AT %QX19.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM125.SafeDigitalOutput01')}; (*Emergency - to bay 4 - CH1*)
+    {LINE(200)}
+    roEmgyBay4Ch1 AT %QX138.0 : BOOL {Custom('SL21.SM125.ReleaseOutput01')}; (*Emergency release - to bay 4 - CH1*)
+    {LINE(201)}
+    soEmgyBay4Ch2 AT %QX19.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM125.SafeDigitalOutput02')}; (*Emergency - to bay 4 - CH2*)
+    {LINE(202)}
+    roEmgyBay4Ch2 AT %QX138.1 : BOOL {Custom('SL21.SM125.ReleaseOutput02')}; (*Emergency release - to bay 4 - CH2*)
+    {LINE(203)}
+    soDoorsBay4Ch1 AT %QX19.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM125.SafeDigitalOutput03')}; (*Doors - to bay 4 - CH1*)
+    {LINE(204)}
+    roDoorsBay4Ch1 AT %QX138.2 : BOOL {Custom('SL21.SM125.ReleaseOutput03')}; (*Doors release - to bay 4 - CH1*)
+    {LINE(205)}
+    soDoorsBay4Ch2 AT %QX19.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM125.SafeDigitalOutput04')}; (*Doors - to bay 4 - CH2*)
+    {LINE(206)}
+    roDoorsBay4Ch2 AT %QX138.3 : BOOL {Custom('SL21.SM125.ReleaseOutput04')}; (*Doors release - to bay 4 - CH2*)
+    {LINE(207)}
+    soUnlockReadyBay4Ch1 AT %QX19.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM125.SafeDigitalOutput05')}; (*Unlock ready - to bay 4 - CH1*)
+    {LINE(208)}
+    roUnlockReadyBay4Ch1 AT %QX138.4 : BOOL {Custom('SL21.SM125.ReleaseOutput05')}; (*Unlock ready release - to bay 4 - CH1*)
+    {LINE(209)}
+    soUnlockReadyBay4Ch2 AT %QX19.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM125.SafeDigitalOutput06')}; (*Unlock ready - to bay 4 - CH2*)
+    {LINE(210)}
+    roUnlockReadyBay4Ch2 AT %QX138.5 : BOOL {Custom('SL21.SM125.ReleaseOutput06')}; (*Unlock ready release - to bay 4 - CH2*)
+END_VAR
+
+VAR_GLOBAL {Group(211)}
+    {LINE(212)}
+    siUnlockReadyBay5 AT %IX95.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM120.SafeTwoChannelInput1112')}; (*Unlock ready - from bay 5*)
+    {LINE(213)}
+    siEmgyBay5 AT %IX94.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM120.SafeTwoChannelInput0304')}; (*Emergency - from bay 5*)
+    {LINE(214)}
+    siDoorsBay5 AT %IX94.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM120.SafeTwoChannelInput0708')}; (*Doors - from bay 5*)
+    {LINE(215)}
+    soEmgyBay5Ch1 AT %QX28.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM126.SafeDigitalOutput01')}; (*Emergency - to bay 5 - CH1*)
+    {LINE(216)}
+    roEmgyBay5Ch1 AT %QX139.0 : BOOL {Custom('SL21.SM126.ReleaseOutput01')}; (*Emergency release - to bay 5 - CH1*)
+    {LINE(217)}
+    soEmgyBay5Ch2 AT %QX28.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM126.SafeDigitalOutput02')}; (*Emergency - to bay 5 - CH2*)
+    {LINE(218)}
+    roEmgyBay5Ch2 AT %QX139.1 : BOOL {Custom('SL21.SM126.ReleaseOutput02')}; (*Emergency release - to bay 5 - CH2*)
+    {LINE(219)}
+    soDoorsBay5Ch1 AT %QX28.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM126.SafeDigitalOutput03')}; (*Doors - to bay 5 - CH1*)
+    {LINE(220)}
+    roDoorsBay5Ch1 AT %QX139.2 : BOOL {Custom('SL21.SM126.ReleaseOutput03')}; (*Doors release - to bay 5 - CH1*)
+    {LINE(221)}
+    soDoorsBay5Ch2 AT %QX28.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM126.SafeDigitalOutput04')}; (*Doors - to bay 5 - CH2*)
+    {LINE(222)}
+    roDoorsBay5Ch2 AT %QX139.3 : BOOL {Custom('SL21.SM126.ReleaseOutput04')}; (*Doors release - to bay 5 - CH2*)
+    {LINE(223)}
+    soUnlockReadyBay5Ch1 AT %QX28.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM126.SafeDigitalOutput05')}; (*Unlock ready - to bay 5 - CH1*)
+    {LINE(224)}
+    roUnlockReadyBay5Ch1 AT %QX139.4 : BOOL {Custom('SL21.SM126.ReleaseOutput05')}; (*Unlock ready release - to bay 5 - CH1*)
+    {LINE(225)}
+    soUnlockReadyBay5Ch2 AT %QX28.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM126.SafeDigitalOutput06')}; (*Unlock ready - to bay 5 - CH2*)
+    {LINE(226)}
+    roUnlockReadyBay5Ch2 AT %QX139.5 : BOOL {Custom('SL21.SM126.ReleaseOutput06')}; (*Unlock ready release - to bay 5 - CH2*)
+END_VAR
+
+VAR_GLOBAL {Group(227)}
+    {LINE(228)}
+    HanHm_01 AT %QX68.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C05_SL22_SafeBOOL001'),Confirm(true)}; (*Handling to hotmelt reinforcement - 01*)
+    {LINE(229)}
+    HanHm_02 AT %QX68.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C05_SL22_SafeBOOL002'),Confirm(true)}; (*Handling to hotmelt reinforcement - 02*)
+    {LINE(230)}
+    HanHm_03 AT %QX68.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C05_SL22_SafeBOOL003'),Confirm(true)}; (*Handling to hotmelt reinforcement - 03*)
+    {LINE(231)}
+    HanHm_04 AT %QX68.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C05_SL22_SafeBOOL004'),Confirm(true)}; (*Handling to hotmelt reinforcement - 04*)
+    {LINE(232)}
+    HanHm_05 AT %QX68.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C05_SL22_SafeBOOL005'),Confirm(true)}; (*Handling to hotmelt reinforcement - 05*)
+    {LINE(233)}
+    HanHm_06 AT %QX68.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C05_SL22_SafeBOOL006'),Confirm(true)}; (*Handling to hotmelt reinforcement - 06*)
+    {LINE(234)}
+    HanHm_07 AT %QX68.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C05_SL22_SafeBOOL007'),Confirm(true)}; (*Handling to hotmelt reinforcement - 07*)
+    {LINE(235)}
+    HanHm_08 AT %QX68.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C05_SL22_SafeBOOL008'),Confirm(true)}; (*Handling to hotmelt reinforcement - 08*)
+END_VAR
+
+VAR_GLOBAL {Group(236)}
+    {LINE(237)}
+    HanPen_01 AT %QX76.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C06_SL23_SafeBOOL001'),Confirm(true)}; (*Handling to penisola - 01*)
+    {LINE(238)}
+    HanPen_02 AT %QX76.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C06_SL23_SafeBOOL002'),Confirm(true)}; (*Handling to penisola - 02*)
+    {LINE(239)}
+    HanPen_03 AT %QX76.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C06_SL23_SafeBOOL003'),Confirm(true)}; (*Handling to penisola - 03*)
+    {LINE(240)}
+    HanPen_04 AT %QX76.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C06_SL23_SafeBOOL004'),Confirm(true)}; (*Handling to penisola - 04*)
+    {LINE(241)}
+    HanPen_05 AT %QX76.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C06_SL23_SafeBOOL005'),Confirm(true)}; (*Handling to penisola - 05*)
+    {LINE(242)}
+    HanPen_06 AT %QX76.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C06_SL23_SafeBOOL006'),Confirm(true)}; (*Handling to penisola - 06*)
+    {LINE(243)}
+    HanPen_07 AT %QX76.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C06_SL23_SafeBOOL007'),Confirm(true)}; (*Handling to penisola - 07*)
+    {LINE(244)}
+    HanPen_08 AT %QX76.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.C06_SL23_SafeBOOL008'),Confirm(true)}; (*Handling to penisola - 08*)
+    {LINE(245)}
+    PenHan_01 AT %IX284.0 : SAFEBOOL {SafeAdr(true),Custom('SL23.SM1.C6.SL21_C06_SafeBOOL001'),Confirm(true)}; (*Penisola to Handling  - 01*)
+    {LINE(246)}
+    PenHan_02 AT %IX284.1 : SAFEBOOL {SafeAdr(true),Custom('SL23.SM1.C6.SL21_C06_SafeBOOL002'),Confirm(true)}; (*Penisola to Handling  - 02*)
+    {LINE(247)}
+    PenHan_03 AT %IX284.2 : SAFEBOOL {SafeAdr(true),Custom('SL23.SM1.C6.SL21_C06_SafeBOOL003'),Confirm(true)}; (*Penisola to Handling  - 03*)
+    {LINE(248)}
+    PenHan_04 AT %IX284.3 : SAFEBOOL {SafeAdr(true),Custom('SL23.SM1.C6.SL21_C06_SafeBOOL004'),Confirm(true)}; (*Penisola to Handling  - 04*)
+    {LINE(249)}
+    PenHan_05 AT %IX284.4 : SAFEBOOL {SafeAdr(true),Custom('SL23.SM1.C6.SL21_C06_SafeBOOL005'),Confirm(true)}; (*Penisola to Handling  - 05*)
+    {LINE(250)}
+    PenHan_06 AT %IX284.5 : SAFEBOOL {SafeAdr(true),Custom('SL23.SM1.C6.SL21_C06_SafeBOOL006'),Confirm(true)}; (*Penisola to Handling  - 06*)
+    {LINE(251)}
+    PenHan_07 AT %IX284.6 : SAFEBOOL {SafeAdr(true),Custom('SL23.SM1.C6.SL21_C06_SafeBOOL007'),Confirm(true)}; (*Penisola to Handling  - 07*)
+    {LINE(252)}
+    PenHan_08 AT %IX284.7 : SAFEBOOL {SafeAdr(true),Custom('SL23.SM1.C6.SL21_C06_SafeBOOL008'),Confirm(true)}; (*Penisola to Handling  - 08*)
+END_VAR
+
+VAR_GLOBAL {Group(253)}
+    {LINE(254)}
+    gSafetyRunning AT %QX0.0 : BOOL {Custom('SL21.SM1.BOOL001')}; (*Safety is running*)
+    {LINE(255)}
+    gSafeAir AT %QX0.1 : BOOL {Custom('SL21.SM1.BOOL002')}; (*Air valve close command*)
+    {LINE(256)}
+    gEmergency AT %QX0.2 : BOOL {Custom('SL21.SM1.BOOL003')}; (*Global emergency ok*)
+    {LINE(257)}
+    gBayEmgy AT %QX2.4 : BOOL {Custom('SL21.SM1.BOOL021')}; (*Emergency not pressed - bay*)
+    {LINE(258)}
+    gResetSafety AT %IX0.0 : BOOL {Custom('SL21.SM1.BOOL101')};
+    {LINE(259)}
+    gPeninsulaSafeCommOk AT %QX4.6 : BOOL {Custom('SL21.SM1.BOOL039')}; (*Safety communication with peninsula is ok*)
+    {LINE(260)}
+    gHotmeltSafeCommOk AT %QX5.0 : BOOL {Custom('SL21.SM1.BOOL041')}; (*Safety communication with hotmelt reinforcement is ok*)
+END_VAR
+
+VAR_GLOBAL {Group(261)}
+    {LINE(262)}
+    gMotionIsSafe AT %QX0.3 : BOOL {Custom('SL21.SM1.BOOL004')}; (*Motion is in a safe condition*)
+    {LINE(263)}
+    gMotionIsEnabled AT %QX0.4 : BOOL {Custom('SL21.SM1.BOOL005')}; (*Motion is enabled*)
+    {LINE(264)}
+    gEnableMotion AT %IX0.1 : BOOL {Custom('SL21.SM1.BOOL102')}; (*Enable motion*)
+    {LINE(265)}
+    gAxCarouselErr AT %QX3.3 : BOOL {Custom('SL21.SM1.BOOL028')}; (*Axis carousel error*)
+    {LINE(266)}
+    gAxBeltErr AT %QX3.4 : BOOL {Custom('SL21.SM1.BOOL029')}; (*Axis belt error*)
+    {LINE(267)}
+    gAxStar1InErr AT %QX3.5 : BOOL {Custom('SL21.SM1.BOOL030')}; (*Axis star 1 in error*)
+    {LINE(268)}
+    gAxStar2InErr AT %QX3.6 : BOOL {Custom('SL21.SM1.BOOL031')}; (*Axis star 2 in error*)
+    {LINE(269)}
+    gAxStar1OutErr AT %QX3.7 : BOOL {Custom('SL21.SM1.BOOL032')}; (*Axis star 1 out error*)
+    {LINE(270)}
+    gAxStar2OutErr AT %QX4.0 : BOOL {Custom('SL21.SM1.BOOL033')}; (*Axis star 2 out error*)
+    {LINE(271)}
+    gAxWormErr AT %QX4.1 : BOOL {Custom('SL21.SM1.BOOL034')}; (*Axis worm error*)
+    {LINE(272)}
+    gAxWorm2Err AT %QX4.2 : BOOL {Custom('SL21.SM1.BOOL035')}; (*Axis worm opposite error*)
+    {LINE(273)}
+    gAxWormOutErr AT %QX4.3 : BOOL {Custom('SL21.SM1.BOOL036')}; (*Axis worm out error*)
+END_VAR
+
+VAR_GLOBAL {Group(274)}
+    {LINE(275)}
+    gJogCmd AT %QX1.0 : BOOL {Custom('SL21.SM1.BOOL009')}; (*Jog command*)
+    {LINE(276)}
+    gEnableModeChange AT %IX0.3 : BOOL {Custom('SL21.SM1.BOOL104')}; (*Enable mode change*)
+    {LINE(277)}
+    gJogDoorClosed AT %IX1.4 : BOOL {Custom('SL21.SM1.BOOL113')}; (*Jog command only with doors closed*)
+    {LINE(278)}
+    gErrManyJog AT %QX1.1 : BOOL {Custom('SL21.SM1.BOOL010')}; (*Too many jog connected*)
+END_VAR
+
+VAR_GLOBAL {Group(279)}
+    {LINE(280)}
+    gGuard1UnlockReady AT %QX1.3 : BOOL {Custom('SL21.SM1.BOOL012')}; (*Guard 1 - unlock ready*)
+    {LINE(281)}
+    gGuard2UnlockReady AT %QX1.4 : BOOL {Custom('SL21.SM1.BOOL013')}; (*Guard 2 - unlock ready*)
+    {LINE(282)}
+    gGuard3UnlockReady AT %QX1.5 : BOOL {Custom('SL21.SM1.BOOL014')}; (*Guard 3 - unlock ready*)
+    {LINE(283)}
+    gGuard5UnlockReady AT %QX1.7 : BOOL {Custom('SL21.SM1.BOOL016')}; (*Guard 5 - unlock ready*)
+    {LINE(284)}
+    gGuard6UnlockReady AT %QX2.0 : BOOL {Custom('SL21.SM1.BOOL017')}; (*Guard 6 - unlock ready*)
+    {LINE(285)}
+    gGuard7UnlockReady AT %QX2.1 : BOOL {Custom('SL21.SM1.BOOL018')}; (*Guard 7 - unlock ready*)
+    {LINE(286)}
+    gGuard9UnlockReady AT %QX5.5 : BOOL {Custom('SL21.SM1.BOOL046')}; (*Guard 9 - unlock ready*)
+    {LINE(287)}
+    gGuard10UnlockReady AT %QX5.6 : BOOL {Custom('SL21.SM1.BOOL047')}; (*Guard 10 - unlock ready*)
+    {LINE(288)}
+    gGuard11UnlockReady AT %QX5.7 : BOOL {Custom('SL21.SM1.BOOL048')}; (*Guard 11 - unlock ready*)
+    {LINE(289)}
+    gAllGuardsOk AT %QX2.3 : BOOL {Custom('SL21.SM1.BOOL020')}; (*All guards are locked or bypassed*)
+    {LINE(290)}
+    gPeninsulaGuardsOk AT %QX4.5 : BOOL {Custom('SL21.SM1.BOOL038')}; (*All guards are closed - peninsula*)
+END_VAR
+
+VAR_GLOBAL {Group(291)}
+    {LINE(292)}
+    OPT_TwoHandJog AT %IX0.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption00')}; (*Option - Two hand jog*)
+    {LINE(293)}
+    OPT_Bay1 AT %IX0.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption01')}; (*Option - bay 1 present*)
+    {LINE(294)}
+    OPT_Bay2 AT %IX0.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption02')}; (*Option - bay 2 present*)
+    {LINE(295)}
+    OPT_Bay3 AT %IX0.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption03')}; (*Option - bay 3 present*)
+    {LINE(296)}
+    OPT_Bay4 AT %IX0.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption04')}; (*Option - bay 4 present*)
+    {LINE(297)}
+    OPT_Bay5 AT %IX0.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption05')}; (*Option - bay 5 present*)
+    {LINE(298)}
+    OPT_IBB AT %IX0.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption06')}; (*Option - IBB*)
+    {LINE(299)}
+    OPT_Cat3PLd AT %IX0.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption07')}; (*Option - Category 3 - PLd*)
+    {LINE(300)}
+    OPT_Peninsula AT %IX1.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption08')}; (*Option - PSL peninsula present*)
+    {LINE(301)}
+    OPT_OP4_5 AT %IX1.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption09')}; (*Option - OP 4 -5 present*)
+    {LINE(302)}
+    OPT_Flex1 AT %IX3.3 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption27')}; (*Option - bay 1 flexible*)
+    {LINE(303)}
+    OPT_Flex2 AT %IX3.4 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption28')}; (*Option - bay 2 flexible*)
+    {LINE(304)}
+    OPT_Flex3 AT %IX3.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption29')}; (*Option - bay 3 flexible*)
+    {LINE(305)}
+    OPT_Flex4 AT %IX3.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption30')}; (*Option - bay 4 flexible*)
+    {LINE(306)}
+    OPT_Flex5 AT %IX3.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption31')}; (*Option - bay 5 flexible*)
+    {LINE(307)}
+    OPT_Worm AT %IX1.5 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption13')}; (*Option - worm present*)
+    {LINE(308)}
+    OPT_Worm2 AT %IX1.6 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption14')}; (*Option - worm opposite present*)
+    {LINE(309)}
+    OPT_Star2In AT %IX1.7 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption15')}; (*Option - star 2 in present*)
+    {LINE(310)}
+    OPT_Star2Out AT %IX2.0 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption16')}; (*Option - star 2 out present*)
+    {LINE(311)}
+    OPT_Belt AT %IX2.1 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption17')}; (*Option - belt present*)
+    {LINE(312)}
+    OPT_WormOut AT %IX2.2 : SAFEBOOL {SafeAdr(true),Custom('SL21.SM1.SafeMachineOption18')}; (*Option - worm out present*)
+END_VAR

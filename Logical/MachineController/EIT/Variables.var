@@ -1,0 +1,7 @@
+(*Variables*)
+VAR
+	OperatorPresence : BOOL := FALSE;
+	R_StopBit : R_TRIG; (*Stop bit - rising pulse*)
+	i : USINT; (*Iterator*)
+	j : USINT; (*Iterator*)
+END_VAR

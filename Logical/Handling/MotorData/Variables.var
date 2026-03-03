@@ -1,0 +1,5 @@
+(*Data collection - Labeller*)
+VAR
+	PowerMeter : MC_BR_PowerMeter;
+	MotorDataHandling : t_MotorDataCollection := (0);
+END_VAR

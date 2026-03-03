@@ -1,0 +1,46 @@
+Cnf_JOG_TwoHand,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,IN,17,0,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Configuration: JOG Push Button Type: TWO HAND = SAFETRUE
+Cnf_JOG_TwoHand,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,IN,180,0,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Configuration: JOG Push Button Type: TWO HAND = SAFETRUE
+Cnf_JOG_TwoHand,POE\_SLFB_JogPB_v00\JogPushButton.GB,4,IN,90,0,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Configuration: JOG Push Button Type: TWO HAND = SAFETRUE
+Cnf_JOG_TwoHand,POE\_SLFB_JogPB_v00\JogPushButton.GB,4,IN,19,0,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Configuration: JOG Push Button Type: TWO HAND = SAFETRUE
+Cnf_JOG_TwoHand,POE\_SLFB_JogPB_v00\JogPushButton.GB,7,IN,88,12,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Configuration: JOG Push Button Type: TWO HAND = SAFETRUE
+Cnf_JOG_TwoHand,POE\_SLFB_JogPB_v00\JogPushButton.GB,7,IN,84,0,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Configuration: JOG Push Button Type: TWO HAND = SAFETRUE
+Cnf_JOG_TwoHand,POE\_SLFB_JogPB_v00\JogPushButton.GB,7,IN,91,12,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Configuration: JOG Push Button Type: TWO HAND = SAFETRUE
+CnfError,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,OUT,183,21,Write,,SAFEBOOL,,,VAR_OUTPUT,LOCAL,,Output Error: Jog Configuration Error (=SAFETRUE)
+CnfError,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,OUT,198,21,Write,,SAFEBOOL,,,VAR_OUTPUT,LOCAL,,Output Error: Jog Configuration Error (=SAFETRUE)
+CnfError,POE\_SLFB_JogPB_v00\JogPushButton.GB,7,IN,173,61,Read,,SAFEBOOL,,,VAR_OUTPUT,LOCAL,,Output Error: Jog Configuration Error (=SAFETRUE)
+I_JogInserted,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,IN,145,13,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Safe Digital Input: Jog Device Inserted
+I_JogInserted,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,IN,151,13,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Safe Digital Input: Jog Device Inserted
+I_JogInserted,POE\_SLFB_JogPB_v00\JogPushButton.GB,7,IN,166,17,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Safe Digital Input: Jog Device Inserted
+I_JogPbNC1,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,IN,181,7,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Safe Digital Input: Jog Push Button NC Contact Channel 1
+I_JogPbNC1,POE\_SLFB_JogPB_v00\JogPushButton.GB,4,IN,77,71,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Safe Digital Input: Jog Push Button NC Contact Channel 1
+I_JogPbNC2,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,IN,182,7,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Safe Digital Input: Jog Push Button NC Contact Channel 2
+I_JogPbNC2,POE\_SLFB_JogPB_v00\JogPushButton.GB,4,IN,78,71,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Safe Digital Input: Jog Push Button NC Contact Channel 2
+I_JogPbNO1,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,IN,149,34,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Safe Digital Input: Jog Push Button NO Contact Channel 1
+I_JogPbNO1,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,IN,75,79,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Safe Digital Input: Jog Push Button NO Contact Channel 1
+I_JogPbNO1,POE\_SLFB_JogPB_v00\JogPushButton.GB,4,IN,79,70,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Safe Digital Input: Jog Push Button NO Contact Channel 1
+I_JogPbNO2,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,IN,150,55,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Safe Digital Input: Jog Push Button NO Contact Channel 2
+I_JogPbNO2,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,IN,76,79,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Safe Digital Input: Jog Push Button NO Contact Channel 2
+I_JogPbNO2,POE\_SLFB_JogPB_v00\JogPushButton.GB,4,IN,80,70,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Safe Digital Input: Jog Push Button NO Contact Channel 2
+JogError,POE\_SLFB_JogPB_v00\JogPushButton.GB,7,OUT,140,6,Write,,BOOL,,,VAR_OUTPUT,LOCAL,,Output Error: Jog Push Button Safe Digital Input Error (=TR
+JogErrorOne,POE\_SLFB_JogPB_v00\JogPushButton.GB,2,OUT,107,52,Write,,BOOL,,,VAR,LOCAL,,Jog One Hand Push Button Input Error
+JogErrorOne,POE\_SLFB_JogPB_v00\JogPushButton.GB,7,IN,124,45,Read,,BOOL,,,VAR,LOCAL,,Jog One Hand Push Button Input Error
+JogErrorPb1Two,POE\_SLFB_JogPB_v00\JogPushButton.GB,5,OUT,112,57,Write,,BOOL,,,VAR,LOCAL,,Jog Two Hand Push Button 1 Error
+JogErrorPb1Two,POE\_SLFB_JogPB_v00\JogPushButton.GB,7,IN,141,29,Read,,BOOL,,,VAR,LOCAL,,Jog Two Hand Push Button 1 Error
+JogErrorPb2Two,POE\_SLFB_JogPB_v00\JogPushButton.GB,5,OUT,113,57,Write,,BOOL,,,VAR,LOCAL,,Jog Two Hand Push Button 2 Error
+JogErrorPb2Two,POE\_SLFB_JogPB_v00\JogPushButton.GB,7,IN,142,29,Read,,BOOL,,,VAR,LOCAL,,Jog Two Hand Push Button 2 Error
+JogErrorTwo,POE\_SLFB_JogPB_v00\JogPushButton.GB,5,OUT,108,0,Write,,BOOL,,,VAR,LOCAL,,Jog Two Hand Push Button Error
+JogErrorTwo,POE\_SLFB_JogPB_v00\JogPushButton.GB,7,IN,143,32,Read,,BOOL,,,VAR,LOCAL,,Jog Two Hand Push Button Error
+JogPb1,POE\_SLFB_JogPB_v00\JogPushButton.GB,3,,69,87,,,,,,VAR,FB,,Jog Two Hand Push Button 1
+JogPb2,POE\_SLFB_JogPB_v00\JogPushButton.GB,3,,68,87,,,,,,VAR,FB,,Jog Two Hand Push Button 2
+JogPbEnable,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,IN,18,19,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog Push Button Enabled Memory
+JogPbEnable,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,OUT,146,21,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog Push Button Enabled Memory
+JogPbEnable,POE\_SLFB_JogPB_v00\JogPushButton.GB,1,OUT,152,21,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog Push Button Enabled Memory
+JogPbEnable,POE\_SLFB_JogPB_v00\JogPushButton.GB,4,IN,168,7,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog Push Button Enabled Memory
+JogPbEnable,POE\_SLFB_JogPB_v00\JogPushButton.GB,7,IN,167,7,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog Push Button Enabled Memory
+JogPbOne,POE\_SLFB_JogPB_v00\JogPushButton.GB,0,,66,96,,,,,,VAR,FB,,Jog One Hand Push Button
+JogPbTwo,POE\_SLFB_JogPB_v00\JogPushButton.GB,3,,67,58,,,,,,VAR,FB,,Jog Two Hand Push Button Pressed
+JogPress,POE\_SLFB_JogPB_v00\JogPushButton.GB,4,OUT,169,0,Write,,SAFEBOOL,,,VAR_OUTPUT,LOCAL,,Output State: Jog Push Button Pressed (=SAFETRUE)
+JogRunOne,POE\_SLFB_JogPB_v00\JogPushButton.GB,2,OUT,15,53,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog One Hand Push Button Pressed
+JogRunOne,POE\_SLFB_JogPB_v00\JogPushButton.GB,4,IN,133,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog One Hand Push Button Pressed
+JogRunTwo,POE\_SLFB_JogPB_v00\JogPushButton.GB,5,OUT,14,0,Write,,SAFEBOOL,,,VAR,LOCAL,,Jog Two Hand Push Button Pressed
+JogRunTwo,POE\_SLFB_JogPB_v00\JogPushButton.GB,7,IN,134,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Jog Two Hand Push Button Pressed

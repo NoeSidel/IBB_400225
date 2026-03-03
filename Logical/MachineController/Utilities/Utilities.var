@@ -1,0 +1,116 @@
+(********************************************************************
+ * COPYRIGHT --  
+ ********************************************************************
+ * Program: Utilities
+ * File: Utilities.var
+ ********************************************************************
+ * Local variables of program Utilities
+ ********************************************************************)
+(*Gate*)
+VAR
+	StGateMode : USINT; (*State of the two gate command bar buttons*)
+	CloseGateMacro : BOOL; (*At least one macromodule has close gate condition*)
+	GateAutoOpen : BOOL; (*Automatic condition to open the gate*)
+	R_HMIGateOpen : R_TRIG; (*HMI open gate command - rising edge*)
+	R_HMIGateClose : R_TRIG; (*HMI close gate command - rising edge*)
+END_VAR
+(*SpeedManager*)
+VAR
+	SpeedTestPage : UDINT; (*Velocity from test page (bph)*)
+	SpeedStandAlone : UDINT; (*Velocity machine stand alone mode (bph)*)
+	SpeedInfeed : UDINT; (*Machine speed from infeed sensors (bph)*)
+	SpeedOutfeed : UDINT; (*Machine speed from outfeed sensors (bph)*)
+	SpeedExt : UDINT; (*Velocity machine syncro mode (bph)*)
+	SpeedGateAuto : UDINT; (*Velocity when gate in auto (bph)*)
+	TON_Fallen : TON; (*Delay before fallen bottle at infeed*)
+	TON_Stuck : TON; (*Delay before stuck bottle at infeed*)
+	TON_Emergency : TON; (*Delay before emergency area alarm*)
+	TON_GapDetect : TON;
+	GapDetectCtrlTime : DINT;
+	ServiceSpeed : UDINT; (*Service speed (bph)*)
+	TmpServiceSpeed : UDINT; (*Service speed - temporary value (bph)*)
+	ServiceSpeedReq : BOOL; (*Service speed requested*)
+	i : INT;
+	j : USINT;
+	GateSpeedOk : BOOL; (*Machine running at most at gate speed*)
+	QuickRampMacro : BOOL; (*At least one macromodule has quick ramp condition*)
+END_VAR
+(*Ramp*)
+VAR
+	RampAcc1 : UINT; (*Acceleration ramp (units/s^2)*)
+	RampDecSlow : UINT; (*Deceleration ramp for change velocity (units/s^2)*)
+	RampDecFast : UINT; (*Deceleration ramp for normal stop (units/s^2)*)
+	RampDecEmgy : UINT; (*Deceleration ramp for quick stop (units/s^2)*)
+END_VAR
+(*Beacon*)
+VAR
+	RedLampBlink : BOOL;
+	RedLampFixed : BOOL;
+	RedLamp : BOOL;
+	OrangeLampBlink : BOOL;
+	OrangeLampFixed : BOOL;
+	OrangeLamp : BOOL;
+	WhiteLampBlink : BOOL;
+	WhiteLampFixed : BOOL;
+	WhiteLamp : BOOL;
+	BlueLampBlink : BOOL;
+	BlueLampFixed : BOOL;
+	BlueLamp : BOOL;
+	GreenLampBlink : BOOL;
+	GreenLampFixed : BOOL;
+	GreenLamp : BOOL;
+	AcousticLampBlinkAlarm : BOOL; (*Acoustic signal 1Hz*)
+	AcousticLampBlinkMaint : BOOL; (*Acoustic signal 2Hz*)
+	AcousticLampBlinkStart : BOOL; (*Acoustic signal 4Hz*)
+	AcousticSignal : BOOL;
+	TOF_Acoustic : TOF;
+	TON_TestBeacon : TON;
+	TestBeaconActive : BOOL;
+	TestBeacon : ARRAY[0..6] OF BOOL; (*Test beacon - active position*)
+	LampPos : USINT;
+	AckAlarm : BOOL; (*At least one alarm present that require acknowledge*)
+	NewAckAlarm : BOOL; (*At least one alarm present that is not yet acknowledged*)
+	R_NewAckAlarm : R_TRIG; (*NewAckAlarm rising edge*)
+	BlueAlarm : BOOL; (*At least one alarm with blue request present that require acknowledge*)
+	NewBlueAlarm : BOOL; (*At least one alarm with blue request present that is not yet acknowledged*)
+	R_NewBlueAlarm : R_TRIG; (*NewBlueAlarm rising edge*)
+	NoMaterial : BOOL; (*At least one no material alarm is present*)
+	LowMaterial : BOOL; (*At least one low material alarm is present*)
+	BeaconType : USINT; (*Beacon type*)
+END_VAR
+(*Beacon - IO*)
+VAR
+	doLampGreen : BOOL; (*Lamp - green*)
+	doLampOrange : BOOL; (*Lamp - orange*)
+	doLampRed : BOOL; (*Lamp - red*)
+	doLampBlue : BOOL; (*Lamp - blue*)
+	doLampWhite : BOOL; (*Lamp - white*)
+	doLampSound : BOOL; (*Lamp - sound*)
+END_VAR
+(*Autostart*)
+VAR
+	TON_RefreshTimeClock : TON;
+	TOF_RefreshTimePulse : TOF;
+	DateYear : INT; (*Current year*)
+	DateMonth : INT; (*Currenth month*)
+	DateDay : INT; (*Current day*)
+	DateWeekDay : USINT; (*Current day of the week (0 = Saturday, 1 = Sunday, 2 = Monday, 3 = Tuesday, 4 = Wednesday, 5 = Thursday, 6 = Friday)*)
+	TimeH : INT;
+	TimeMin : INT;
+	TimeSec : INT;
+	SaturdayStart : BOOL;
+	SundayStart : BOOL;
+	MondayStart : BOOL;
+	TuesdayStart : BOOL;
+	WednesdayStart : BOOL;
+	ThursdayStart : BOOL;
+	FridayStart : BOOL;
+	AutoStartCmd : BOOL;
+	TimeRefresh : BOOL;
+END_VAR
+VAR RETAIN
+	Autostart : t_HMIMcAutostart;
+END_VAR
+VAR
+	InitDone : BOOL; (*First boot operations completed*)
+END_VAR

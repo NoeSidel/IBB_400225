@@ -1,0 +1,136 @@
+(*
+T: FUNCTION_BLOCK _SLFB_JogPB_v00
+FW: NO
+CI#: 85
+QSL: 21
+QVE: 21
+QVPC: 21
+QPar: 9
+QFBI: 4
+*)
+@V 1 2 0
+Cnf_JOG_TwoHand	1	VAR_INPUT	@TYP:43
+		     
+
+;
+
+@V 1 3 0
+I_JogInserted	2	VAR_INPUT	@TYP:43
+		     
+
+;
+
+@V 1 4 0
+I_JogPbNO1	3	VAR_INPUT	@TYP:43
+		     
+
+;
+
+@V 1 5 0
+I_JogPbNO2	4	VAR_INPUT	@TYP:43
+		     
+
+;
+
+@V 1 6 0
+I_JogPbNC1	5	VAR_INPUT	@TYP:43
+		     
+
+;
+
+@V 1 7 0
+I_JogPbNC2	6	VAR_INPUT	@TYP:43
+		     
+
+;
+
+@V 1 9 0
+JogPress	7	VAR_OUTPUT	@TYP:43
+		     
+
+;
+
+@V 1 10 0
+JogError	8	VAR_OUTPUT	@TYP:1
+		     
+
+;
+
+@V 1 11 0
+CnfError	9	VAR_OUTPUT	@TYP:43
+		     
+
+;
+
+@V 1 13 0
+JogPbEnable	10	VAR	@TYP:43
+		     
+
+;
+
+@V 1 14 0
+JogPbOne	11	VAR	@FB:92
+		     
+
+;
+
+@V 1 15 0
+JogPb1	12	VAR	@FB:91
+		     
+
+;
+
+@V 1 16 0
+JogPb2	13	VAR	@FB:91
+		     
+
+;
+
+@V 1 17 0
+JogPbTwo	14	VAR	@FB:93
+		     
+
+;
+
+@V 1 18 0
+JogErrorOne	15	VAR	@TYP:1
+		     
+
+;
+
+@V 1 19 0
+JogRunOne	16	VAR	@TYP:43
+		     
+
+;
+
+@V 1 20 0
+JogErrorPb1Two	17	VAR	@TYP:1
+		     
+
+;
+
+@V 1 21 0
+JogErrorPb2Two	18	VAR	@TYP:1
+		     
+
+;
+
+@V 1 22 0
+JogErrorTwo	19	VAR	@TYP:1
+		     
+
+;
+
+@V 1 23 0
+JogRunTwo	20	VAR	@TYP:43
+		     
+
+;
+
+@V 2 189 0
+__JogPushButton@@189	21	VAR	@TYP:43
+		     
+
+;
+

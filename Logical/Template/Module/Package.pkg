@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.2.12.129 SP?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File">Module.typ</Object>
+    <Object Type="File">ModuleConst.var</Object>
+    <Object Type="Program" Language="IEC" Description="Generic axis">AxGeneric</Object>
+    <Object Type="Program" Language="IEC" Description="Worm axis">AxWorm</Object>
+    <Object Type="Program" Language="IEC" Description="Dunkermotoren lifting module">DunkerMove</Object>
+    <Object Type="Program" Language="IEC" Description="Framo lifting module">Framo</Object>
+    <Object Type="Program" Language="IEC" Description="Async motor with counter lifting module">LiftAsyncCount</Object>
+    <Object Type="Program" Language="IEC" Description="IBB linear motor with Robox">IBBRobox</Object>
+    <Object Type="Program" Language="IEC" Description="Danfoss inverter">DanfossInverter</Object>
+    <Object Type="Program" Language="IEC" Description="Plates Danfoss">PlatesDanfoss</Object>
+  </Objects>
+</Package>

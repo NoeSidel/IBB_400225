@@ -1,0 +1,6 @@
+VAR
+	TON_Watchdog : TON; (*Watchdog for communication with EIT*)
+	OldWatchdog : INT; (*Old watchdog value*)
+	StChangeover : UINT; (*Intelli changeover state machine - actual state*)
+	ReadyForChange : BOOL; (*All labeling station are ready for change*)
+END_VAR

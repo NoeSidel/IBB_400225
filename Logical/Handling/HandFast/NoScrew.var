@@ -1,0 +1,6 @@
+(*NoScrew*)
+VAR
+	NoScrewCam : ASMcDcsGeneralDigitalCamSwitch; (*No screw switchcam*)
+	R_NoScrewCam : R_TRIG; (*No screw switchcam - rising pulse*)
+	OldNoScrewCam : UINT; (*No screw switchcam - old start value*)
+END_VAR

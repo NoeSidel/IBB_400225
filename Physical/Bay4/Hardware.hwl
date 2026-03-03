@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?AutomationStudio FileVersion="4.9"?>
+<BR.AS.HardwareTopology>
+  <TimeStamps>
+    <TimeStamp LogicalPath="Bay1.Hardware.hw" LastWriteTime="06/27/2023 13:09:18" />
+  </TimeStamps>
+  <Modules>
+    <Module Name="X20CP3586" Type="X20CP3586" X="100" Y="100" />
+    <Module Name="ETH_Group" Type="X20IF1082-2" X="262" Y="100" />
+    <Module Name="EPL_Labeller" Type="X20IF1082-2" X="212" Y="100" />
+  </Modules>
+  <Links />
+  <InfoElements />
+</BR.AS.HardwareTopology>

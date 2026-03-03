@@ -1,0 +1,4 @@
+(*Configuration*)
+VAR CONSTANT
+	MacroNum : USINT := MC; (*My own macromodule number*)
+END_VAR

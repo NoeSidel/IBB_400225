@@ -1,0 +1,154 @@
+(********************************************************************
+ * COPYRIGHT -- Sidel
+ ********************************************************************
+ * File: GlobalConstant.var
+ ********************************************************************
+ * Global constant
+ ********************************************************************)
+(*Configuration*)
+VAR CONSTANT
+	MAX_BAY : USINT := 5; (*Highest bay number*)
+	MAX_ROLL_GROUPS : USINT := 2; (*Highest roll groups number*)
+	MAX_MACRO : USINT := 15; (*Highest macromodule number*)
+	MAX_MODULE : USINT := 14; (*Max number of modules*)
+	MAX_ALARM : UINT := 400; (*Number of highest alarm for each macromodule*)
+	FM_ROOT_NAME : STRING[16] := 'ROOT'; (*Device name for root*)
+	FM_DEVICE_NAME : STRING[16] := 'RECIPE'; (*Device name for file manager*)
+	FM_DIR_NAME : STRING[16] := 'Files'; (*Directory for files*)
+	FM_DEVICE_CAM_NAME : STRING[16] := 'CAM'; (*Device name for cam file manager*)
+	FM_DIR_CAM : STRING[16] := 'Cam'; (*Directory for cam*)
+	REC_NUM_MAX : USINT := 99; (*Max number of recipes for each macromodule*)
+	SHIFT_LEN_MAX : INT := 128; (*Max lenght of shift register*)
+	PI_CONST : REAL := 3.14159265358979323846;
+	MIN_SPEED : UDINT := 4800; (*Minimum machine speed [bph]*)
+END_VAR
+(*Limits*)
+VAR CONSTANT
+	INT_MIN : INT := -32768;
+	INT_MAX : INT := 32767;
+	UINT_MAX : UINT := 65535;
+	UDINT_MAX : UDINT := 4294967295;
+	LONG_MIN : DINT := -2147483648;
+	LONG_MAX : DINT := 2147483647;
+	ULONG_MAX : UDINT := 4294967295;
+END_VAR
+(*Macromodule number*)
+VAR CONSTANT
+	HANDLING : USINT := 9;
+	MC : USINT := 0;
+	GROUP1_1 : USINT := 1; (*Group 1 on bay 1*)
+	GROUP2_1 : USINT := 2; (*Group 1 on bay 2*)
+	GROUP3_1 : USINT := 3; (*Group 1 on bay 3*)
+	GROUP4_1 : USINT := 4; (*Group 1 on bay 4*)
+	GROUP5_1 : USINT := 5; (*Group 1 on bay 5*)
+	GROUP1_2 : USINT := 11; (*Group 2 on bay 1*)
+	GROUP2_2 : USINT := 12; (*Group 2 on bay 2*)
+	GROUP3_2 : USINT := 13; (*Group 2 on bay 3*)
+	GROUP4_2 : USINT := 14; (*Group 2 on bay 4*)
+	GROUP5_2 : USINT := 15; (*Group 2 on bay 5*)
+	BAY1 : USINT := 1; (*Bay 1*)
+	BAY2 : USINT := 2; (*Bay 2*)
+	BAY3 : USINT := 3; (*Bay 3*)
+	BAY4 : USINT := 4; (*Bay 4*)
+	BAY5 : USINT := 5; (*Bay 5*)
+	HOTMELT_AUX : USINT := 10; (*Hot melt reinforcement*)
+END_VAR
+(*Temperature input - special values*)
+VAR CONSTANT
+	AT_OPEN_LINE : INT := 32767; (*Open line*)
+	AT_UPPER_LIMIT : INT := 32767; (*Upper limit exceeded*)
+	AT_LOWER_LIMIT : INT := -32767; (*Lower limit exceeded*)
+	AT_DISABLED : INT := -32768; (*Channel disabled*)
+END_VAR
+(*OMAC - Mode*)
+VAR CONSTANT
+	MODE_UNDEFINED : UDINT := 0; (*Undefined*)
+	MODE_AUTO : UDINT := 1; (*Auto*)
+	MODE_JOG : UDINT := 2; (*Jog*)
+	MODE_MANUAL : UDINT := 3; (*Manual*)
+	MODE_TEST : UDINT := 4; (*Test*)
+END_VAR
+(*OMAC - State*)
+VAR CONSTANT
+	UNDEFINED : UDINT := 0; (*PackML State 0*)
+	CLEARING : UDINT := 1; (*PackML State 1*)
+	STOPPED : UDINT := 2; (*PackML State 2*)
+	STARTING : UDINT := 3; (*PackML State 3*)
+	IDLE : UDINT := 4; (*PackML State 4*)
+	SUSPENDED : UDINT := 5; (*PackML State 5*)
+	EXECUTE : UDINT := 6; (*PackML State 6*)
+	STOPPING : UDINT := 7; (*PackML State 7*)
+	ABORTING : UDINT := 8; (*PackML State 8*)
+	ABORTED : UDINT := 9; (*PackML State 9*)
+	HOLDING : UDINT := 10; (*PackML State 10*)
+	HELD : UDINT := 11; (*PackML State 11*)
+	UNHOLDING : UDINT := 12; (*PackML State 12*)
+	SUSPENDING : UDINT := 13; (*PackML State 13*)
+	UNSUSPENDING : UDINT := 14; (*PackML State 14*)
+	RESETTING : UDINT := 15; (*PackML State 15*)
+	COMPLETING : UDINT := 16; (*PackML State 16*)
+	COMPLETE : UDINT := 17; (*PackML State 17*)
+END_VAR
+(*Macromodule type*)
+VAR CONSTANT
+	MACRO_CONTROLLER : USINT := 0;
+	MACRO_HANDLING : USINT := 1;
+	MACRO_COLDGLUE : USINT := 2;
+	MACRO_PSL : USINT := 3;
+	MACRO_ROLL : USINT := 4;
+	MACRO_SLEEVE : USINT := 5;
+END_VAR
+(*Macromodule type from bay*)
+VAR CONSTANT
+	MACRO_TYPE_NONE : USINT := 0; (*None*)
+	MACRO_TYPE_ROLL : USINT := 1; (*Roll*)
+	MACRO_TYPE_PSL : USINT := 2; (*PSL*)
+	MACRO_TYPE_COLDGLUE : USINT := 3; (*Cold glue*)
+	MACRO_TYPE_HOTMELT : USINT := 4; (*Hot melt*)
+END_VAR
+(*Group type*)
+VAR CONSTANT
+	GROUP_ROLL : INT := 16#100; (*Roll*)
+	GROUP_PSL : INT := 16#200; (*PSL*)
+	GROUP_COLDGLUE : INT := 16#400; (*Cold glue*)
+	GROUP_HOTMELT : INT := 16#800; (*Hot melt*)
+	GROUP_MODE_SINGLE : INT := 16#1; (*Single group*)
+	GROUP_MODE_DUAL : INT := 16#2; (*Group in dual aggregate*)
+	GROUP_MODE_TRIPLE : INT := 16#4; (*Group in triple aggregate*)
+	GROUP_MODE_MASTER : INT := 16#8; (*Part of master/slave*)
+	GROUP_MODE_DOUBLE : INT := 16#10; (*Dual group*)
+END_VAR
+(*Shift reject*)
+VAR CONSTANT
+	REJ_PRESENCE : USINT := 0; (*Reject*)
+	REJ_REJECT1 : USINT := 1; (*Reject from reject 1*)
+	REJ_REJECT2 : USINT := 2; (*Reject from reject 2*)
+	REJ_REJEXT : USINT := 3; (*Reject from external*)
+	REJ_MANUAL : USINT := 4; (*Reject manual*)
+	REJ_GROUP : USINT := 5; (*Reject from labelling group*)
+	REJ_FILLER : USINT := 6; (*Reject from filler*)
+	REJ_LABEL_CHECK : USINT := 7; (*Reject from label inspector*)
+	REJ_PIERCED : USINT := 8; (*Reject from pierced bottle*)
+	REJ_IBB : USINT := 9; (*Reject from bad inversion*)
+	REJ_POWERON : USINT := 10; (*Reject from poweron*)
+	REJ_PYROMETER : USINT := 11; (*Reject from pyrometer*)
+END_VAR
+(*Valve mode*)
+VAR CONSTANT
+	VALVE_AUTO : USINT := 0; (*Valve in automatic mode*)
+	VALVE_MANUAL : USINT := 1; (*Valve in manual mode*)
+END_VAR
+(*Hmi user*)
+VAR CONSTANT
+	USER_DEFAULT : USINT := 0; (*Hmi user Default*)
+	USER_OPERATOR : USINT := 1; (*Hmi user Operator*)
+	USER_SUPERVISOR : USINT := 10; (*Hmi user Supervisor*)
+	USER_ADMINISTRATOR : USINT := 11; (*Hmi user Administrator*)
+	USER_SIDEL : USINT := 30; (*Hmi user Sidel*)
+END_VAR
+(*Machine type*)
+VAR CONSTANT
+	MACH_TYPE_EVODECO : USINT := 60;
+	MACH_TYPE_BLF : USINT := 12;
+	MACH_TYPE_BD : USINT := 15;
+END_VAR

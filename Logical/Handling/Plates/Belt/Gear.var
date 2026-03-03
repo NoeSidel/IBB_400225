@@ -1,0 +1,7 @@
+(*Var*)
+VAR
+	OldMasterGearIn : DINT; (*Old gear in with master*)
+	OldMasterGearOut : DINT; (*Old gear out with master*)
+	StAutomatUpdate : UINT;
+	TON_Signal2Used : TON; (*Delay after signal 2*)
+END_VAR

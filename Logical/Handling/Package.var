@@ -1,0 +1,128 @@
+(*Configuration*)
+VAR CONSTANT
+	MacroNum : USINT := HANDLING; (*My own macromodule number*)
+END_VAR
+(*Files*)
+VAR
+	HandlingRecipeEdit : t_HandlingRecipe; (*Recipe in edit*)
+	HandlingRecipeRun : t_HandlingRecipe; (*Recipe in run*)
+	HandlingRecipeTmp : t_HandlingRecipe; (*Recipe in temporary location*)
+	HandlingRecipeDefault : t_HandlingRecipe; (*Default recipe*)
+	HandlingConfig : t_HandlingConfig; (*Machine setup*)
+END_VAR
+VAR RETAIN
+	ModuleStats : t_HandlingModuleStats; (*Module statistical data*)
+END_VAR
+VAR
+	ModuleStatsTmp : t_HandlingModuleStats; (*Module statistical data - temporary*)
+	PlateRecipeEdit : t_CamDataFM; (*Plates - Recipe in edit*)
+	PlateRecipeRun : t_CamDataFM; (*Plates - Recipe in run*)
+	PlateRecipeTmp : t_CamDataFM; (*Plates - Recipe in temporary location*)
+	PlateRecipeDefault : t_CamDataFM; (*Plates - Default recipe*)
+END_VAR
+(*HMI*)
+VAR
+	HandlingHMI : t_HMIHandling;
+	PageDeviceTest : BOOL; (*Device test page is active*)
+END_VAR
+(*Alarm reset*)
+VAR
+	HandlingAlarmReset : BOOL; (*Alarm reset signal*)
+END_VAR
+(*Axis*)
+VAR
+	CarouselPar : t_AxisParameters;
+	CarouselVal : t_AxisValues;
+	CarouselMotorData : t_MotorData;
+	WormPar : t_AxisParameters;
+	WormVal : t_AxisValues;
+	WormMotorData : t_MotorData;
+	Worm2Par : t_AxisParameters;
+	Worm2Val : t_AxisValues;
+	Worm2MotorData : t_MotorData;
+	WormOutPar : t_AxisParameters;
+	WormOutVal : t_AxisValues;
+	WormOutMotorData : t_MotorData;
+	Star1InPar : t_AxisParameters;
+	Star1InVal : t_AxisValues;
+	Star1InMotorData : t_MotorData;
+	Star2InPar : t_AxisParameters;
+	Star2InVal : t_AxisValues;
+	Star2InMotorData : t_MotorData;
+	Star1OutPar : t_AxisParameters;
+	Star1OutVal : t_AxisValues;
+	Star1OutMotorData : t_MotorData;
+	Star2OutPar : t_AxisParameters;
+	Star2OutVal : t_AxisValues;
+	Star2OutMotorData : t_MotorData;
+	VMasterPar : t_AxisParameters;
+	VMasterVal : t_AxisValues;
+	VStepPar : t_AxisParameters;
+	VStepVal : t_AxisValues;
+	VDoublePar : t_AxisParameters;
+	VDoubleVal : t_AxisValues;
+	BeltPar : t_AxisParameters;
+	BeltVal : t_AxisValues;
+	BeltMotorData : t_MotorData;
+END_VAR
+(*Other modules*)
+VAR
+	HeadLiftPar : t_LiftParameters;
+	HeadLiftVal : t_LiftValues;
+	ConvInPar : t_InverterParameters;
+	ConvInVal : t_InverterValues;
+	ConvOutPar : t_InverterParameters;
+	ConvOutVal : t_InverterValues;
+	PlatesPar : t_PlatesParameters;
+	PlatesVal : t_PlatesValues;
+	IBBPar : t_IBBParameters;
+	IBBVal : t_IBBValues;
+	VisionVerticalPar : t_LiftParameters;
+	VisionVerticalVal : t_LiftValues;
+END_VAR
+(*Switchcam*)
+VAR
+	CoderBottle : ASMcDcsPrecisionDigitalCamSwitch; (*Bottle presence to coder*)
+END_VAR
+(*Coder*)
+VAR
+	CoderFault : BOOL; (*Coder fault*)
+	CoderWarning : BOOL; (*Coder warning*)
+END_VAR
+(*Label check*)
+VAR
+	LabelCheckFault : BOOL; (*Label check fault*)
+	LabelCheckWarning : BOOL; (*Label check warning*)
+	LabelCheckConsecutive : BOOL; (*Label check consecutive error*)
+	LabelCheckFaultMode : t_PackMLStateCommand; (*Label check fault - alarm behavior configuration*)
+	LabelCheckWarningMode : t_PackMLStateCommand; (*Label check warning - alarm behavior configuration*)
+	LabelCheckConsecutiveMode : t_PackMLStateCommand; (*Label check consecutive error - alarm behavior configuration*)
+	ErrBrokenBottleIn : BOOL; (*Broken bottle detected at infeed*)
+	ErrBrokenBottleOut : BOOL; (*Broken bottle detected at outfeed*)
+END_VAR
+(*Bypass mode*)
+VAR
+	BypassReq : BOOL; (*Request bypass mode*)
+	BypassReady : BOOL; (*Module are ready to enter/leave bypass mode*)
+	BypassMode : BOOL; (*Bypass mode is enabled*)
+	Bypass2Star : BOOL; (*Bypass mode - 2 star*)
+	Bypass4Star : BOOL; (*Bypass mode - 4 star*)
+END_VAR
+(*Plates file manager*)
+VAR
+	PlatesFM : t_PlatesFM;
+END_VAR
+(*IBB cleaning*)
+VAR
+	IBBCleaningActive : BOOL; (*IBB cleaning active*)
+END_VAR
+(*Virtual double*)
+VAR
+	ChangeVDoubleAlarm : BOOL; (*Virtual double ratio change in progress*)
+END_VAR
+(*Module Ok error*)
+VAR
+	ModuleOkCabinet : BOOL := FALSE; (*Module ok electrical cabinet*)
+	ModuleOkBasement : BOOL := FALSE; (*Module ok basement*)
+	ModuleOkConveyors : BOOL := FALSE; (*Module ok conveyors*)
+END_VAR

@@ -1,0 +1,40 @@
+(*
+T: FUNCTION_BLOCK F_OUT_RESET
+FW: NO
+CI#: 84
+QSL: 5
+QVE: 5
+QVPC: 5
+QPar: 3
+QFBI: 2
+*)
+@V 1 2 0
+In	1	VAR_INPUT	@TYP:43
+		     
+
+;
+
+@V 1 3 0
+Reset	2	VAR_INPUT	@TYP:43
+		     
+
+;
+
+@V 1 5 0
+Out	3	VAR_OUTPUT	@TYP:43
+		     
+
+;
+
+@V 1 7 0
+Trigger	4	VAR	@FB:39
+		     
+
+;
+
+@V 1 8 0
+FlipFlop	5	VAR	@FB:41
+		     
+
+;
+

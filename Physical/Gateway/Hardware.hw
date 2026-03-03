@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.9.3.144 FileVersion="4.9"?>
+<Hardware xmlns="http://br-automation.co.at/AS/Hardware">
+  <Module Name="X20BM11" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20CP3686X" TargetConnector="IF6" />
+  </Module>
+  <Module Name="X20BM11a" Type="X20BM11" Version="1.1.0.0">
+    <Connection Connector="X2X1" TargetModule="X20BM11" TargetConnector="X2X2" />
+  </Module>
+  <Module Name="X20CP3686X" Type="X20CP3686X" Version="1.4.0.0">
+    <Connector Name="IF2">
+      <Parameter ID="ActivateDevice" Value="1" />
+    </Connector>
+    <Connector Name="IF3">
+      <Parameter ID="CycleTime" Value="2000" />
+    </Connector>
+    <Parameter ID="ConfigurationID" Value="GatewayDanfoss" />
+    <Parameter ID="TimerDeviceType" Value="EPLX2X" />
+    <Parameter ID="TimerDevice" Value="EPL_Labeller.IF1" />
+    <Parameter ID="Cyclic1Duration" Value="800" />
+    <Parameter ID="Cyclic1Tolerance" Value="0" />
+    <Parameter ID="Cyclic2Duration" Value="1600" />
+    <Parameter ID="Cyclic2Tolerance" Value="8000" />
+    <Parameter ID="Cyclic3Duration" Value="49600" />
+    <Parameter ID="Cyclic3Tolerance" Value="49600" />
+    <Parameter ID="Cyclic4Duration" Value="4800" />
+    <Parameter ID="Cyclic4Tolerance" Value="19200" />
+    <Parameter ID="Cyclic5Duration" Value="800" />
+    <Parameter ID="Cyclic5Tolerance" Value="5000000" />
+    <Parameter ID="Cyclic6Duration" Value="20000" />
+    <Parameter ID="Cyclic8Duration" Value="20000" />
+  </Module>
+  <Module Name="X20DI6371_0318A4.2" Type="X20DI6371" Version="1.1.0.0">
+    <Connection Connector="SS1" TargetModule="X20TB12" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20DS4389_0318A5" Type="X20DS4389" Version="1.5.1.0">
+    <Connection Connector="SS1" TargetModule="X20TB12a" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM11a" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+    <Parameter ID="DirectIOControlConfig" Value="on" />
+    <Parameter ID="DirectIOInputs" Value="on" />
+    <Parameter ID="EdgeGenerateEnable" Value="on" />
+    <Parameter ID="EdgeGenerateUnit01Enable" Value="DCS" />
+    <Parameter ID="EdgeGenerateUnit02Enable" Value="DCS" />
+  </Module>
+  <Module Name="EPL_Labeller" Type="X20IF1082-2" Version="1.14.0.0">
+    <Connection Connector="SS" TargetModule="X20CP3686X" TargetConnector="SS1" />
+    <Connector Name="IF1">
+      <Parameter ID="DNAConfiguration" Value="manual" />
+      <Parameter ID="CycleTime" Value="800" />
+      <Parameter ID="Mode" Value="CN" />
+      <Parameter ID="NodeDefinition" Value="Software" />
+      <Parameter ID="NodeID" Value="190" />
+      <Parameter ID="EplNatSubnet" Value="192.168.120.0" />
+      <Group ID="Channel1" />
+      <Parameter ID="ChannelID1" Value="GatewayIn" />
+      <Parameter ID="ChannelType1" Value="OCTET[44]" />
+      <Group ID="Channel2" />
+      <Parameter ID="ChannelID2" Value="GatewayOut" />
+      <Parameter ID="ChannelType2" Value="OCTET[100]" />
+      <Parameter ID="ChannelDirection2" Value="OUT" />
+      <Group ID="Channel3" />
+      <Parameter ID="ChannelID3" Value="MasterPosition" />
+      <Parameter ID="ChannelType3" Value="OCTET[8]" />
+      <Group ID="Channel4" />
+      <Parameter ID="ChannelID4" Value="TimeZone" />
+      <Parameter ID="ChannelType4" Value="OCTET[2]" />
+      <Group ID="Channel5" />
+      <Parameter ID="ChannelID5" Value="Input" />
+      <Parameter ID="ChannelType5" Value="OCTET[4]" />
+      <Parameter ID="ChannelDirection5" Value="OUT" />
+      <Group ID="Channel6" />
+      <Parameter ID="ChannelID6" Value="Output" />
+      <Parameter ID="ChannelType6" Value="OCTET[8]" />
+      <Parameter ID="InternetAddress" Value="1.1.1.84" />
+      <Parameter ID="SubnetMask" Value="255.255.255.0" />
+    </Connector>
+  </Module>
+  <Module Name="X20TB12" Type="X20TB12" Version="1.0.0.0" />
+  <Module Name="X20TB12a" Type="X20TB12" Version="1.0.0.0" />
+</Hardware>

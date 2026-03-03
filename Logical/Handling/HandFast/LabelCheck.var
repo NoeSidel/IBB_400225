@@ -1,0 +1,11 @@
+(*Variables*)
+VAR
+	BottleShiftPos : UINT; (*Position of bottle on shift register*)
+	RejectShiftPos : UINT; (*Position of reject on shift register*)
+	RejectAdvance : USINT := 0; (*Compensation for speed*)
+	R_StepCam : R_TRIG; (*Begin of step pulse*)
+	F_StepCam : F_TRIG; (*Middle of step pulse*)
+	diLabelCheckRejectOld : BOOL := FALSE;
+	FineStepCam : ASMcDcsGeneralDigitalCamSwitch; (*Fine step cam*)
+	BottlePresence : BOOL; (*Bottle presence*)
+END_VAR

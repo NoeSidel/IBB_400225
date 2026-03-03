@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.9.3.144 FileVersion="4.9"?>
+<Hardware xmlns="http://br-automation.co.at/AS/Hardware">
+  <Module Name="X20BM33" Type="X20BM33" Version="1.0.0.6">
+    <Connection Connector="X2X1" TargetModule="X20CP3586" TargetConnector="IF6" />
+  </Module>
+  <Module Name="X20CP3586" Type="X20CP3586" Version="1.9.0.0">
+    <Connector Name="IF2">
+      <Parameter ID="ActivateDevice" Value="1" />
+      <Parameter ID="HostName" Value="handling" />
+      <Parameter ID="Mode" Value="Manual" />
+      <Parameter ID="InternetAddress" Value="192.168.20.21" />
+      <Parameter ID="SubnetMask" Value="255.255.240.0" />
+      <Parameter ID="ActivateSnmp" Value="1" />
+    </Connector>
+    <Connector Name="IF3">
+      <Parameter ID="ActivatePowerlink" Value="0" />
+    </Connector>
+    <Parameter ID="ConfigurationID" Value="Centrale_TestVisu" />
+    <Parameter ID="VolatileGlobalPvSize" Value="700000" />
+    <Parameter ID="SystemTick" Value="800" />
+    <Parameter ID="IdleTaskClass" Value="4" />
+    <Parameter ID="TaskClassIdleTime" Value="3200" />
+    <Parameter ID="CyclicTaskClassCount" Value="5" />
+    <Parameter ID="Cyclic1Duration" Value="800" />
+    <Parameter ID="Cyclic1Tolerance" Value="0" />
+    <Parameter ID="Cyclic1Output" Value="1" />
+    <Parameter ID="Cyclic2Duration" Value="4800" />
+    <Parameter ID="Cyclic2Tolerance" Value="4800" />
+    <Parameter ID="Cyclic3Duration" Value="40000" />
+    <Parameter ID="Cyclic3Tolerance" Value="40000" />
+    <Parameter ID="Cyclic5Duration" Value="9600" />
+    <Parameter ID="Cyclic5Tolerance" Value="1996800" />
+    <Parameter ID="Cyclic8Duration" Value="9600" />
+    <Group ID="FileDevice1" />
+    <Parameter ID="FileDeviceName1" Value="&apos;RECIPE" />
+    <Parameter ID="FileDevicePath1" Value="C:\Files" />
+    <Group ID="FileDevice2" />
+    <Parameter ID="FileDeviceName2" Value="&apos;ROOT&apos;" />
+    <Parameter ID="FileDevicePath2" Value="C:\" />
+    <Group ID="FileDevice3" />
+    <Parameter ID="FileDeviceName3" Value="&apos;CAM&apos;" />
+    <Parameter ID="FileDevicePath3" Value="C:\Cam" />
+    <Parameter ID="ActivateSntpServer" Value="1" />
+    <Parameter ID="ActivateSntp" Value="1" />
+    <Parameter ID="SntpcServAddr1" Value="192.168.20.24" />
+    <Parameter ID="EthernetHostName" Value="handling" />
+    <Parameter ID="EthernetDefaultGateway" Value="192.168.20.12" />
+    <Group ID="FtpUser1" />
+    <Parameter ID="FtpUsername1" Value="sidel" />
+    <Parameter ID="FtpUserPassword1" Value="XcXSlfeksODdk1EB0fCg7B7h+VtS6sYMCxDcu8BdrbM=" />
+    <Parameter ID="FtpUserSalt1" Value="FXpLUOIm" />
+    <Parameter ID="FTPAccessRight1" Value="0" />
+    <Parameter ID="FTPdevice1" Value="ALL" />
+    <Group ID="FtpUser2" />
+    <Parameter ID="FtpUsername2" Value="files" />
+    <Parameter ID="FtpUserPassword2" Value="3N9ACsleL907JDKXsxdCkXKcsq+c7nj6qA+w2A4hLbE=" />
+    <Parameter ID="FtpUserSalt2" Value="Yc3W3WHv" />
+    <Parameter ID="FTPAccessRight2" Value="0" />
+    <Parameter ID="FTPMSPartition2" Value="SYSTEM" />
+    <Parameter ID="FTPMSpath2" Value="Files" />
+    <Group ID="FtpUser3" />
+    <Parameter ID="FtpUsername3" Value="cam" />
+    <Parameter ID="FtpUserPassword3" Value="+fjo2gQshJAkW6ofa81EGFzns5b6g+d8d9XwyvykH/s=" />
+    <Parameter ID="FtpUserSalt3" Value="WupIyakl" />
+    <Parameter ID="FTPAccessRight3" Value="0" />
+    <Parameter ID="FTPMSPartition3" Value="SYSTEM" />
+    <Parameter ID="FTPMSpath3" Value="Cam" />
+  </Module>
+  <Module Name="X20IF1082-2_Labeller" Type="X20IF1082-2" Version="1.14.0.0">
+    <Connection Connector="SS" TargetModule="X20CP3586" TargetConnector="SS1" />
+    <Connector Name="IF1">
+      <Parameter ID="MtuSize" Value="1500" />
+      <Parameter ID="DNAConfiguration" Value="manual" />
+      <Parameter ID="EplHostName" Value="handling" />
+      <Parameter ID="CycleTime" Value="800" />
+      <Parameter ID="NodeDefinition" Value="Software" />
+      <Parameter ID="BasicEthernetInServiceMode" Value="on" />
+      <Parameter ID="EplNatSubnet" Value="192.168.120.0" />
+      <Parameter ID="HostName" Value="handling" />
+      <Parameter ID="InternetAddress" Value="1.1.1.86" />
+      <Parameter ID="SubnetMask" Value="255.255.255.0" />
+    </Connector>
+  </Module>
+  <Module Name="X20SI9100" Type="X20SI9100" Version="1.10.9.1">
+    <Connection Connector="SS1" TargetModule="X20TB52" TargetConnector="SS" />
+    <Connection Connector="SS2" TargetModule="X20TB52a" TargetConnector="SS" />
+    <Connection Connector="SL" TargetModule="X20BM33" TargetConnector="SL1" />
+    <Parameter ID="Supervision" Value="off" />
+  </Module>
+  <Module Name="X20TB52" Type="X20TB52" Version="1.0.0.2" />
+  <Module Name="X20TB52a" Type="X20TB52" Version="1.0.0.2" />
+</Hardware>

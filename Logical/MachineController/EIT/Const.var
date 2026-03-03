@@ -1,0 +1,36 @@
+(*Weihenstephan modes*)
+VAR CONSTANT
+	WS_MODE_OFF : USINT := 1; (*Weihenstephan mode off*)
+	WS_MODE_MANUAL : USINT := 2; (*Weihenstephan mode manual*)
+	WS_MODE_SEMI_AUTO : USINT := 4; (*Weihenstephan mode semi-automatic*)
+	WS_MODE_AUTO : USINT := 8; (*Weihenstephan mode automatic*)
+END_VAR
+(*Weihenstephan programs*)
+VAR CONSTANT
+	WS_PROG_PRODUCTION : USINT := 1; (*Weihenstephan program production*)
+	WS_PROG_START_UP : USINT := 2; (*Weihenstephan program start up*)
+	WS_PROG_RUN_DOWN : USINT := 4; (*Weihenstephan program run down*)
+	WS_PROG_CLEAN : USINT := 8; (*Weihenstephan program clean*)
+	WS_PROG_CHANGEOVER : USINT := 16; (*Weihenstephan program changeover*)
+	WS_PROG_MAINTENANCE : USINT := 32; (*Weihenstephan program maintenance*)
+	WS_PROG_BREAK : USINT := 64; (*Weihenstephan program break*)
+END_VAR
+(*Weihenstephan states*)
+VAR CONSTANT
+	WS_STOPPED : UINT := 1; (*Weihenstephan state stopped*)
+	WS_STARTING : UINT := 2; (*Weihenstephan state starting*)
+	WS_PREPARED : UINT := 4; (*Weihenstephan state prepared*)
+	WS_LACK : UINT := 8; (*Weihenstephan state lack*)
+	WS_TAILBACK : UINT := 16; (*Weihenstephan state tailback*)
+	WS_LACK_BRANCH : UINT := 32; (*Weihenstephan state lack branch line*)
+	WS_TAILBACK_BRANCH : UINT := 64; (*Weihenstephan state tailback branch line*)
+	WS_OPERATING : UINT := 128; (*Weihenstephan state operating*)
+	WS_STOPPING : UINT := 256; (*Weihenstephan state stopping*)
+	WS_ABORTING : UINT := 512; (*Weihenstephan state aborting*)
+	WS_EQUIPMENT_FAILURE : UINT := 1024; (*Weihenstephan state equipment failure*)
+	WS_EXTERNAL_FAILURE : UINT := 2048; (*Weihenstephan state external failure*)
+	WS_EMERGENCY_STOP : UINT := 4096; (*Weihenstephan state emergency stop*)
+	WS_HOLDING : UINT := 8192; (*Weihenstephan state holding*)
+	WS_HELD : UINT := 16384; (*Weihenstephan state held*)
+	WS_IDLE : UINT := 32768; (*Weihenstephan state idle*)
+END_VAR

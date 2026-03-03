@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Cpu xmlns="http://br-automation.co.at/AS/Cpu">
+  <Objects>
+    <Object Type="File" Description="Software configuration">Cpu.sw</Object>
+    <Object Type="File" Description="Permanent variables">Cpu.per</Object>
+    <Object Type="File" Description="I/O mapping">IoMap.iom</Object>
+    <Object Type="File" Description="Variable mapping">PvMap.vvm</Object>
+    <Object Type="Package">DTM</Object>
+    <Object Type="File" Description="SafeDESIGNER project">SafeLOGIC-1.swt</Object>
+    <Object Type="Package">mapp</Object>
+    <Object Type="Package">Motion</Object>
+    <Object Type="Package">AccessAndSecurity</Object>
+    <Object Type="Package">Connectivity</Object>
+    <Object Type="Package">ExternalHardware</Object>
+  </Objects>
+  <Configuration HasNcOperatingSystem="true" LocalVariablesMemory="MemoryPool" ModuleId="X20CP3686X">
+    <AutomationRuntime Version="G4.90" />
+    <Build AdditionalBuildOptions="-D _IGNORE_CHECKLIB" GccVersion="4.1.2" GeneratePPCode="false" />
+    <DefaultTargetMemory DataObjects="UserROM" Libraries="UserROM" Tasks="UserROM" />
+    <Io ArConfigDataModule="false" ArConfigDataModulePath="$(AS_CPU_PATH)\AS\CfgData.br" DisabledHardware="false" IoMapDataModule="false" IoMapDataModulePath="$(AS_CPU_PATH)\AS\IomData.br" ManualIoOffsets="false" Supervision="false" />
+    <Opc EncryptOpcs="false" UseShortNames="false" WindowsServer="true" />
+    <Safety SafetyRelease="1.10" />
+    <Simulation StartAR000="true" TerminateAR000="true" />
+    <TargetSourceCompare EnableTargetSourceCompare="True" />
+    <TaskClasses DefaultIoTaskClass="Automatic" DefaultTaskClass="Cyclic4" />
+    <Transfer AddToUserPart="false" AdditionalUserDir="" AllowWarmRestart="true" DownloadMode="Copy" ExecuteInitExitProgram="false" ForceInitialTransfer="false" GeneratePviTransferList="true" IgnoreBrDependencies="false" IgnoreTargetOnlyObjects="false" PackedArConfig="false" PackedIoMap="false" PreserveVariableValues="true" ProjectConsistent="false" PromptBeforeProject="false" PromptBeforeTask="false" RebootDuringTransfer="false" TransferInServiceMode="false" TransferOnlyRelevantChanges="false" />
+    <Vc FirmwareVersion="not used" />
+    <TechnologyPackages>
+      <SafetyRelease Version="1.10.0" />
+    </TechnologyPackages>
+    <OnlineConfiguration Name="X20CP3586" DeviceType="TCPIP" DeviceParameters="/IF=tcpip /LOPO=11159 /SA=8" ConnectionParameters="/RT=1000 /AM=* /SDT=5 /DAIP=10.1.38.11 /REPO=11159 /ANSL=1 /PT=11169" Description="" />
+  </Configuration>
+</Cpu>

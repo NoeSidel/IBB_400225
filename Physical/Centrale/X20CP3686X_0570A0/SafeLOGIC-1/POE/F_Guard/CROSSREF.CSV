@@ -1,0 +1,21 @@
+Activate,POE\F_Guard\F_Guard.GB,1,IN,57,82,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Activate function block
+EnableUnlock,POE\F_Guard\F_Guard.GB,1,IN,49,84,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Enable unlock
+GuardOk,POE\F_Guard\F_Guard.GB,1,OUT,12,46,Write,,SAFEBOOL,,,VAR_OUTPUT,LOCAL,,Guard closed and locked
+ModeJog,POE\F_Guard\F_Guard.GB,1,IN,0,21,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Jog mode active
+ModeJog,POE\F_Guard\F_Guard.GB,1,IN,4,21,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Jog mode active
+PowerOff,POE\F_Guard\F_Guard.GB,1,IN,5,42,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Motion is powered off
+roGuardUnlock,POE\F_Guard\F_Guard.GB,2,OUT,41,92,Write,,BOOL,,,VAR_OUTPUT,LOCAL,,Guard unlock release output
+roGuardUnlock,POE\F_Guard\F_Guard.GB,3,IN,52,20,Read,,BOOL,,,VAR_OUTPUT,LOCAL,,Guard unlock release output
+RS_Unlock,POE\F_Guard\F_Guard.GB,0,,32,55,,,,,,VAR,FB,,Unlock RS flipflop
+SafeUnlock,POE\F_Guard\F_Guard.GB,1,IN,2,42,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Motion is in a safe condition to unlock in jog mode
+siGuard,POE\F_Guard\F_Guard.GB,1,IN,51,41,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Guard safe input
+siGuard,POE\F_Guard\F_Guard.GB,1,IN,10,20,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Guard safe input
+soGuardUnlock,POE\F_Guard\F_Guard.GB,1,IN,43,20,Read,,SAFEBOOL,,,VAR_OUTPUT,LOCAL,,Guard unlock output
+soGuardUnlock,POE\F_Guard\F_Guard.GB,2,OUT,1,92,Write,,SAFEBOOL,,,VAR_OUTPUT,LOCAL,,Guard unlock output
+Standstill,POE\F_Guard\F_Guard.GB,1,IN,3,63,Read,,SAFEBOOL,,,VAR_INPUT,LOCAL,,Motion is standstill
+TONGuard,POE\F_Guard\F_Guard.GB,0,,25,32,,,,,,VAR,FB,,TON for guard ok
+TONUnlockGuard,POE\F_Guard\F_Guard.GB,0,,27,77,,,,,,VAR,FB,,Unlock guard - release time
+UnlockCmd,POE\F_Guard\F_Guard.GB,1,IN,34,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Unlock command
+UnlockCmd,POE\F_Guard\F_Guard.GB,1,IN,36,20,Read,,SAFEBOOL,,,VAR,LOCAL,,Unlock command
+UnlockCmd,POE\F_Guard\F_Guard.GB,2,OUT,38,92,Write,,SAFEBOOL,,,VAR,LOCAL,,Unlock command
+UnlockReady,POE\F_Guard\F_Guard.GB,4,OUT,53,92,Write,,BOOL,,,VAR_OUTPUT,LOCAL,,Guard is ready to be unlocked

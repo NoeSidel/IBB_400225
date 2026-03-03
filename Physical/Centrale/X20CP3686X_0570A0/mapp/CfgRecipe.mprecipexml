@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+  <Element ID="gLinkRecipeHandling" Type="mprecipexml">
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+  <Element ID="gLinkRecipeMc" Type="mprecipexml">
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+  <Element ID="gLinkRecipePlates" Type="mprecipexml">
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+</Configuration>

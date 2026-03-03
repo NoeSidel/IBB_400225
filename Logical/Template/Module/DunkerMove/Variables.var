@@ -1,0 +1,72 @@
+(********************************************************************
+ * COPYRIGHT -- Sidel
+ ********************************************************************
+ * Program: DunkerMove
+ * File: Variables.var
+ ********************************************************************
+ * Local variables of program DunkerMove
+ ********************************************************************)
+(*Module parameters*)
+VAR
+	ModNum : USINT; (*My own module number*)
+	ExtLimitEnable : BOOL; (*Enable external limit switches*)
+END_VAR
+(*Movement parameters*)
+VAR
+	MoveRef : USINT; (*Reference (speed or torque) during positioning and jog (0..100%)*)
+	DeadBand : UDINT; (*Width of the dead band to stop the motor (points)*)
+	RefTorqueSpeed : BOOL; (*Select between torque (FALSE) or speed (TRUE) reference*)
+END_VAR
+(*Drive parameters*)
+VAR
+	GearIn : UINT; (*Drive gearbox gear in*)
+	GearOut : UINT; (*Drive gearbox gear out*)
+	FeedConstant : REAL; (*Distance covered in one turn of slow shaft*)
+	PulsePerRev : USINT; (*Number of pulses per motor revolution*)
+	AxisDirection : BOOL; (*Direction of movement of the axis (0 = CCW; 1 = CW)*)
+END_VAR
+(*Var*)
+VAR
+	Parameters : REFERENCE TO t_LiftParameters; (*Pointer to parameters*)
+	Values : REFERENCE TO t_LiftValues; (*Pointer to actual values*)
+	Stats : REFERENCE TO t_LiftStats; (*Statistics*)
+	StCyclic : UINT; (*Main state machine*)
+	StControl : UINT; (*Control sequencer state*)
+	RestartReq : BOOL; (*Request module restart*)
+	RefSetpoint : UINT; (*Setpoint reference (torque or speed) (0..100%)*)
+	Movement : t_LiftMovement; (*Movement command*)
+	TOF_Stall : TOF; (*TOF for stall detection*)
+	Timeout : BOOL; (*Timeout during movement*)
+	TOF_Movement : TOF; (*TOF for movement detection*)
+	MoveActive : BOOL; (*Module in movement*)
+	OnSwitch : BOOL; (*Error - movement against a limit switch*)
+	MotorFault : BOOL; (*Motor faulty*)
+	TON_MotorFault : TON; (*Delay for motor faulty error*)
+	AtTopBypass : BOOL; (*Module at top - bypassed*)
+	AtBottomBypass : BOOL; (*Module at bottom - bypassed*)
+END_VAR
+(*Movement variables*)
+VAR
+	SetPosPts : DINT; (*Setpoint position (points)*)
+	ActPosPts : REFERENCE TO DINT; (*Actual position of the module (points)*)
+	SampleCounter : DINT; (*Counter value at beginning of movement*)
+	OldPulseOverflow : DINT; (*Old pulse counter value for overflow detection*)
+	SamplePosPts : DINT; (*Actual position at the beginning of movement (points)*)
+	OldPulseCount : DINT; (*Old position for stand still detection (analog)*)
+	MoveDir : BOOL; (*Actual movement direction (0 = neg, 1 = pos)*)
+END_VAR
+(*Input Output*)
+VAR
+	doIN0 : BOOL; (*Dunken motoren IN0*)
+	doIN1 : BOOL; (*Dunken motoren IN1*)
+	doIN2 : BOOL; (*Dunken motoren IN2*)
+	doIN3 : BOOL; (*Dunken motoren IN3*)
+	dcPulseCount : UINT; (*Dunken motoren OUT1 - Pulse (count of)*)
+	diNoFault : BOOL; (*Dunken motoren OUT2 - 0 fault, 1 no fault*)
+	diDirection : BOOL; (*Dunken motoren OUT3 - Direction (0 cw, 1 ccw)*)
+	aoSpeed : INT; (*Dunken motoren AI - Speed setpoint*)
+	doResetPulse : BOOL; (*Dunker motoren - reset pulse counter*)
+	diExtMaxHeight : BOOL; (*External sensor - module not at maximum height*)
+	diExtMinHeight : BOOL; (*External sensor - module not at minimum height*)
+	Corrente : BOOL := FALSE;
+END_VAR

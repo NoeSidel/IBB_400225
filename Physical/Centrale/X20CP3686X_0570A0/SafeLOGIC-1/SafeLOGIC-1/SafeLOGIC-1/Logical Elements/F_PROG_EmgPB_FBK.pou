@@ -1,0 +1,1163 @@
+﻿FUNCTION_BLOCK F_PROG_EmgPB_FBK
+{ VariableWorksheet := 'Variables' }
+﻿{GroupDefinition(0,'Input')}
+{GroupDefinition(9,'Output')}
+{GroupDefinition(16,'S_VAR')}
+
+VAR_INPUT {Group(0)}
+    {LINE(1)}
+    Present : SAFEBOOL; (*Configuration Present = SAFETRUE*)
+    {LINE(2)}
+    Al_Reset : BOOL; (*Alarm Reset Push Button*)
+    {LINE(3)}
+    DM_NoEmergencyIn : SAFEBOOL; (*From Destination Machine: No Emergency Input*)
+    {LINE(4)}
+    DM_NoEmergencyIn_OK : SAFEBOOL; (*From Destination Machine: No Emergency Input Short Circuit (Hardware Connection)*)
+    {LINE(5)}
+    DM_EmergencyReadyIn : SAFEBOOL; (*From Destination Machine: Emergency Ready Feed-Back*)
+    {LINE(6)}
+    TimeEmergencyReadyFault : TIME; (*From Destination Machine: Emergency Ready Feed-Back Monitoring Time*)
+    {LINE(7)}
+    SM_EmergencyStopped : SAFEBOOL; (*From Source Machine: Emergency Stopped*)
+    {LINE(8)}
+    SM_EmergencyPB : SAFEBOOL; (*From Source Machine: Emergency Push Button*)
+END_VAR
+
+VAR_OUTPUT {Group(0)}
+END_VAR
+
+VAR {Group(0)}
+END_VAR
+
+VAR_INPUT {Group(9)}
+END_VAR
+
+VAR_OUTPUT {Group(9)}
+    {LINE(10)}
+    NoEmergency : SAFEBOOL; (*Destination Machine No Emergency*)
+    {LINE(11)}
+    EmergencyPressed : BOOL; (*Destination Machine Push Button Pressed*)
+    {LINE(12)}
+    EmergencyShc : BOOL; (*Destination Machine Push Button Short Circuit (Hardware Connection)*)
+    {LINE(13)}
+    EmergencyReadyFault : BOOL; (*Destination Machine Emergency Ready Feed-Back Fault*)
+    {LINE(14)}
+    DM_NoEmergency : SAFEBOOL; (*To Destination Machine: No Emergency*)
+    {LINE(15)}
+    DM_EmergencyReady : SAFEBOOL; (*To Destination Machine: Emergency Ready Feed-Back*)
+END_VAR
+
+VAR {Group(9)}
+END_VAR
+
+VAR_INPUT {Group(16)}
+END_VAR
+
+VAR_OUTPUT {Group(16)}
+END_VAR
+
+VAR {Group(16)}
+    {LINE(17)}
+    Button : SR; (*Emergency Push Button -Button*)
+    {LINE(18)}
+    ButtonPushed : SAFEBOOL; (*Emergency Push Button -Button Pushed*)
+    {LINE(19)}
+    ACK : SF_EDM_V1_00; (*Emergency ACK Feed-Back control*)
+    {LINE(20)}
+    Ready : BOOL; (*Emergency ACK Feed-Back Ready*)
+    {LINE(21)}
+    DiagCode : WORD; (*Emergency ACK Feed-Back Diag*)
+    {LINE(22)}
+    EmergencyFault : SAFEBOOL; (*Destination Machine Emergency Ready Feed-Back Fault*)
+    {LINE(23)}
+    ACK_Control : SR_S; (*Emergency ACK Feed-Back control ON*)
+    {LINE(24)}
+    ACK_ControlON : SAFEBOOL; (*Emergency ACK Feed-Back control ON*)
+END_VAR
+
+{ CodeWorksheet := 'EmergencyExternal', Type := '.fbd' }
+﻿<?xml version="1.0" encoding="utf-16" standalone="yes"?><FBD>
+  <addData>
+    <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+      <line localId="40" beginX="58" beginY="170" endX="60" endY="170" />
+      <line localId="41" beginX="67" beginY="240" endX="109" endY="240" />
+      <line localId="57" beginX="72" beginY="75" endX="109" endY="75" />
+      <line localId="66" beginX="51" beginY="188" endX="109" endY="188" />
+      <line localId="71" beginX="25" beginY="40" endX="28" endY="40" />
+      <line localId="77" beginX="71" beginY="40" endX="109" endY="40" />
+      <line localId="79" beginX="46" beginY="16" endX="109" endY="16" />
+      <line localId="91" beginX="25" beginY="96" endX="51" endY="96" />
+      <line localId="92" beginX="68" beginY="96" endX="109" endY="96" />
+      <line localId="95" beginX="58" beginY="144" endX="58" endY="150" />
+      <line localId="96" beginX="58" beginY="150" endX="60" endY="150" />
+      <line localId="100" beginX="47" beginY="154" endX="60" endY="154" />
+      <line localId="101" beginX="38" beginY="144" endX="58" endY="144" />
+      <line localId="102" beginX="25" beginY="104" endX="51" endY="104" />
+      <line localId="103" beginX="46" beginY="216" endX="109" endY="216" />
+    </data>
+  </addData>
+  <comment localId="0" height="24" width="162">
+    <position x="0" y="0" />
+    <content>
+      <html xmlns="http://www.w3.org/1999/xhtml">
+        <head>
+          <title />
+        </head>
+        <body>
+          <p style="color:#000000;font-family:Arial;font-weight:normal;font-style:italic;font-size:14pt;">From Destination Machine&lt;br /&gt;- Push Button Pressed Memory&lt;br /&gt;________________________________________________________________________________&lt;br /&gt; </p>
+        </body>
+      </html>
+    </content>
+  </comment>
+  <contact localId="1" height="8" width="42" negated="true">
+    <position x="8" y="28" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="4" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>DM_NoEmergencyIn</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <coil localId="2" height="8" width="42" negated="false">
+    <position x="218" y="28" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="3">
+        <position x="218" y="32" />
+        <position x="92" y="32" />
+      </connection>
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>ButtonPushed</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </coil>
+  <contact localId="3" height="8" width="42" negated="false">
+    <position x="50" y="28" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="1" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>Present</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <leftPowerRail localId="4" height="0" width="4">
+    <position x="4" y="32" />
+    <connectionPointOut>
+      <relPosition x="4" y="0" />
+    </connectionPointOut>
+  </leftPowerRail>
+  <rightPowerRail localId="5" height="0" width="4">
+    <position x="260" y="32" />
+    <connectionPointIn>
+      <relPosition x="0" y="0" />
+      <connection refLocalId="2" />
+    </connectionPointIn>
+  </rightPowerRail>
+  <contact localId="6" height="8" width="42" negated="true">
+    <position x="8" y="428" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="8" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>ButtonPushed</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <coil localId="7" height="8" width="42" negated="false">
+    <position x="218" y="428" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="58">
+        <position x="218" y="432" />
+        <position x="92" y="432" />
+      </connection>
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>NoEmergency</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </coil>
+  <leftPowerRail localId="8" height="0" width="4">
+    <position x="4" y="432" />
+    <connectionPointOut>
+      <relPosition x="4" y="0" />
+    </connectionPointOut>
+  </leftPowerRail>
+  <rightPowerRail localId="9" height="0" width="4">
+    <position x="260" y="432" />
+    <connectionPointIn>
+      <relPosition x="0" y="0" />
+      <connection refLocalId="7" />
+    </connectionPointIn>
+  </rightPowerRail>
+  <contact localId="10" height="8" width="42" negated="false">
+    <position x="8" y="76" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="12" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>ButtonPushed</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <coil localId="11" height="8" width="42" negated="false">
+    <position x="218" y="76" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="75" formalParameter="Q1">
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <connectedFormalparameter refLocalId="74" />
+          </data>
+        </addData>
+        <position x="218" y="80" />
+        <position x="142" y="80" />
+      </connection>
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>EmergencyPressed</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </coil>
+  <leftPowerRail localId="12" height="0" width="4">
+    <position x="4" y="80" />
+    <connectionPointOut>
+      <relPosition x="4" y="0" />
+    </connectionPointOut>
+  </leftPowerRail>
+  <rightPowerRail localId="13" height="0" width="4">
+    <position x="260" y="80" />
+    <connectionPointIn>
+      <relPosition x="0" y="0" />
+      <connection refLocalId="11" />
+    </connectionPointIn>
+  </rightPowerRail>
+  <contact localId="14" height="8" width="42" negated="true">
+    <position x="8" y="146" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="16" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>DM_NoEmergencyIn_OK</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <coil localId="15" height="8" width="42" negated="false">
+    <position x="218" y="146" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="20" formalParameter="SAFEBOOL_TO_BOOL">
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <connectedFormalparameter refLocalId="19" />
+          </data>
+        </addData>
+        <position x="218" y="150" />
+        <position x="144" y="150" />
+      </connection>
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>EmergencyShc</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </coil>
+  <leftPowerRail localId="16" height="0" width="4">
+    <position x="4" y="150" />
+    <connectionPointOut>
+      <relPosition x="4" y="0" />
+    </connectionPointOut>
+  </leftPowerRail>
+  <rightPowerRail localId="17" height="0" width="4">
+    <position x="260" y="150" />
+    <connectionPointIn>
+      <relPosition x="0" y="0" />
+      <connection refLocalId="15" />
+    </connectionPointIn>
+  </rightPowerRail>
+  <block localId="20" height="16" width="44" typeName="SAFEBOOL_TO_BOOL">
+    <position x="96" y="142" />
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <fbData fbFuType="1" />
+      </data>
+    </addData>
+    <inputVariables>
+      <variable formalParameter="IN" hidden="true">
+        <connectionPointIn>
+          <relPosition x="0" y="8" />
+          <connection refLocalId="56" />
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="18" inState="640" outState="0" width="2" height="2" positionX="92" positionY="150" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+    </inputVariables>
+    <inOutVariables />
+    <outputVariables>
+      <variable formalParameter="SAFEBOOL_TO_BOOL" hidden="true">
+        <connectionPointOut>
+          <relPosition x="44" y="8" />
+        </connectionPointOut>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="19" inState="0" outState="640" width="1" height="2" positionX="144" positionY="150" flagType="" dataType="BOOL" />
+          </data>
+        </addData>
+      </variable>
+    </outputVariables>
+  </block>
+  <block localId="33" height="64" width="60" typeName="SF_EDM_V1_00" instanceName="ACK">
+    <position x="124" y="292" />
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <fbData fbFuType="0" />
+      </data>
+    </addData>
+    <inputVariables>
+      <variable formalParameter="Activate">
+        <connectionPointIn>
+          <relPosition x="0" y="8" />
+          <connection refLocalId="36" formalParameter="SAFEBOOL_TO_BOOL">
+            <addData>
+              <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+                <connectedFormalparameter refLocalId="35" />
+              </data>
+            </addData>
+            <position x="120" y="300" />
+            <position x="116" y="300" />
+            <position x="116" y="288" />
+            <position x="76" y="288" />
+          </connection>
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="22" inState="128" outState="0" width="10" height="2" positionX="120" positionY="300" flagType="" dataType="BOOL" />
+          </data>
+        </addData>
+      </variable>
+      <variable formalParameter="S_OutControl">
+        <connectionPointIn>
+          <relPosition x="0" y="16" />
+          <connection refLocalId="97">
+            <position x="120" y="308" />
+            <position x="94" y="308" />
+          </connection>
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="23" inState="128" outState="0" width="15" height="2" positionX="120" positionY="308" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+      <variable formalParameter="S_EDM1">
+        <connectionPointIn>
+          <relPosition x="0" y="24" />
+          <connection refLocalId="53" />
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="24" inState="128" outState="0" width="10" height="2" positionX="120" positionY="316" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+      <variable formalParameter="S_EDM2">
+        <connectionPointIn>
+          <relPosition x="0" y="32" />
+          <connection refLocalId="54" />
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="25" inState="128" outState="0" width="10" height="2" positionX="120" positionY="324" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+      <variable formalParameter="MonitoringTime">
+        <connectionPointIn>
+          <relPosition x="0" y="40" />
+          <connection refLocalId="82" />
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="26" inState="128" outState="0" width="17" height="2" positionX="120" positionY="332" flagType="" dataType="TIME" />
+          </data>
+        </addData>
+      </variable>
+      <variable formalParameter="S_StartReset">
+        <connectionPointIn>
+          <relPosition x="0" y="48" />
+          <connection refLocalId="38">
+            <position x="120" y="340" />
+            <position x="116" y="340" />
+          </connection>
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="27" inState="128" outState="0" width="15" height="2" positionX="120" positionY="340" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+      <variable formalParameter="Reset">
+        <connectionPointIn>
+          <relPosition x="0" y="56" />
+          <connection refLocalId="67" />
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="28" inState="128" outState="0" width="8" height="2" positionX="120" positionY="348" flagType="" dataType="BOOL" />
+          </data>
+        </addData>
+      </variable>
+    </inputVariables>
+    <inOutVariables />
+    <outputVariables>
+      <variable formalParameter="Ready">
+        <connectionPointOut>
+          <relPosition x="60" y="8" />
+        </connectionPointOut>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="29" inState="0" outState="128" width="7" height="2" positionX="188" positionY="300" flagType="" dataType="BOOL" />
+          </data>
+        </addData>
+      </variable>
+      <variable formalParameter="S_EDM_Out">
+        <connectionPointOut>
+          <relPosition x="60" y="16" />
+        </connectionPointOut>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="30" inState="0" outState="128" width="13" height="2" positionX="188" positionY="308" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+      <variable formalParameter="Error">
+        <connectionPointOut>
+          <relPosition x="60" y="24" />
+        </connectionPointOut>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="31" inState="0" outState="128" width="6" height="2" positionX="188" positionY="316" flagType="" dataType="BOOL" />
+          </data>
+        </addData>
+      </variable>
+      <variable formalParameter="DiagCode">
+        <connectionPointOut>
+          <relPosition x="60" y="32" />
+        </connectionPointOut>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="32" inState="0" outState="128" width="10" height="2" positionX="188" positionY="324" flagType="" dataType="WORD" />
+          </data>
+        </addData>
+      </variable>
+    </outputVariables>
+  </block>
+  <block localId="36" height="16" width="44" typeName="SAFEBOOL_TO_BOOL">
+    <position x="28" y="280" />
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <fbData fbFuType="1" />
+      </data>
+    </addData>
+    <inputVariables>
+      <variable formalParameter="IN" hidden="true">
+        <connectionPointIn>
+          <relPosition x="0" y="8" />
+          <connection refLocalId="37" />
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="34" inState="640" outState="0" width="2" height="2" positionX="24" positionY="288" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+    </inputVariables>
+    <inOutVariables />
+    <outputVariables>
+      <variable formalParameter="SAFEBOOL_TO_BOOL" hidden="true">
+        <connectionPointOut>
+          <relPosition x="44" y="8" />
+        </connectionPointOut>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="35" inState="0" outState="640" width="1" height="2" positionX="76" positionY="288" flagType="" dataType="BOOL" />
+          </data>
+        </addData>
+      </variable>
+    </outputVariables>
+  </block>
+  <inVariable localId="37" height="4" width="20">
+    <position x="4" y="286" />
+    <expression>Present</expression>
+    <connectionPointOut>
+      <relPosition x="20" y="2" />
+    </connectionPointOut>
+  </inVariable>
+  <inVariable localId="38" height="4" width="24">
+    <position x="92" y="338" />
+    <expression>SAFETRUE</expression>
+    <connectionPointOut>
+      <relPosition x="24" y="2" />
+    </connectionPointOut>
+  </inVariable>
+  <outVariable localId="39" height="4" width="46">
+    <position x="188" y="314" />
+    <expression>EmergencyReadyFault</expression>
+    <connectionPointIn>
+      <relPosition x="0" y="2" />
+      <connection refLocalId="33" formalParameter="Error">
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <connectedFormalparameter refLocalId="31" />
+          </data>
+        </addData>
+      </connection>
+    </connectionPointIn>
+  </outVariable>
+  <coil localId="42" height="8" width="42" negated="false">
+    <position x="218" y="476" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="45">
+        <position x="218" y="480" />
+        <position x="134" y="480" />
+      </connection>
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>DM_EmergencyReady</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </coil>
+  <contact localId="43" height="8" width="42" negated="true">
+    <position x="8" y="476" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="46" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>DM_NoEmergencyIn</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <contact localId="44" height="8" width="42" negated="false">
+    <position x="50" y="476" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="43" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>SM_EmergencyStopped</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <contact localId="45" height="8" width="42" negated="false">
+    <position x="92" y="476" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="44" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>Present</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <leftPowerRail localId="46" height="0" width="4">
+    <position x="4" y="480" />
+    <connectionPointOut>
+      <relPosition x="4" y="0" />
+    </connectionPointOut>
+  </leftPowerRail>
+  <rightPowerRail localId="47" height="0" width="4">
+    <position x="260" y="480" />
+    <connectionPointIn>
+      <relPosition x="0" y="0" />
+      <connection refLocalId="42" />
+    </connectionPointIn>
+  </rightPowerRail>
+  <comment localId="48" height="24" width="162">
+    <position x="0" y="400" />
+    <content>
+      <html xmlns="http://www.w3.org/1999/xhtml">
+        <head>
+          <title />
+        </head>
+        <body>
+          <p style="color:#000000;font-family:Arial;font-weight:normal;font-style:italic;font-size:14pt;">From Destination Machine&lt;br /&gt;- Emergency Ready Out&lt;br /&gt;________________________________________________________________________________&lt;br /&gt; </p>
+        </body>
+      </html>
+    </content>
+  </comment>
+  <comment localId="49" height="24" width="162">
+    <position x="0" y="48" />
+    <content>
+      <html xmlns="http://www.w3.org/1999/xhtml">
+        <head>
+          <title />
+        </head>
+        <body>
+          <p style="color:#000000;font-family:Arial;font-weight:normal;font-style:italic;font-size:14pt;">From Destination Machine&lt;br /&gt;- Push Button Pressed Out&lt;br /&gt;________________________________________________________________________________&lt;br /&gt; </p>
+        </body>
+      </html>
+    </content>
+  </comment>
+  <comment localId="50" height="30" width="162">
+    <position x="0" y="112" />
+    <content>
+      <html xmlns="http://www.w3.org/1999/xhtml">
+        <head>
+          <title />
+        </head>
+        <body>
+          <p style="color:#000000;font-family:Arial;font-weight:normal;font-style:italic;font-size:14pt;">From Destination Machine&lt;br /&gt;- Push Button Short Circuit Out&lt;br /&gt;  only for Hardware Input Connection&lt;br /&gt;________________________________________________________________________________&lt;br /&gt; </p>
+        </body>
+      </html>
+    </content>
+  </comment>
+  <comment localId="51" height="36" width="162">
+    <position x="0" y="232" />
+    <content>
+      <html xmlns="http://www.w3.org/1999/xhtml">
+        <head>
+          <title />
+        </head>
+        <body>
+          <p style="color:#000000;font-family:Arial;font-weight:normal;font-style:italic;font-size:14pt;">From Destination Machine&lt;br /&gt;- Emergency Stopped Feed-Back Fault Out&lt;br /&gt;To Destination Machine&lt;br /&gt;- Emergency Ready Out&lt;br /&gt;________________________________________________________________________________&lt;br /&gt; </p>
+        </body>
+      </html>
+    </content>
+  </comment>
+  <comment localId="52" height="24" width="162">
+    <position x="0" y="448" />
+    <content>
+      <html xmlns="http://www.w3.org/1999/xhtml">
+        <head>
+          <title />
+        </head>
+        <body>
+          <p style="color:#000000;font-family:Arial;font-weight:normal;font-style:italic;font-size:14pt;">To Destination Machine&lt;br /&gt;- Emergency Stopped Out&lt;br /&gt;________________________________________________________________________________&lt;br /&gt; </p>
+        </body>
+      </html>
+    </content>
+  </comment>
+  <inVariable localId="53" height="4" width="50">
+    <position x="70" y="314" />
+    <expression>DM_EmergencyReadyIn</expression>
+    <connectionPointOut>
+      <relPosition x="50" y="2" />
+    </connectionPointOut>
+  </inVariable>
+  <inVariable localId="54" height="4" width="50">
+    <position x="70" y="322" />
+    <expression>DM_EmergencyReadyIn</expression>
+    <connectionPointOut>
+      <relPosition x="50" y="2" />
+    </connectionPointOut>
+  </inVariable>
+  <outVariable localId="55" height="4" width="40">
+    <position x="188" y="306" />
+    <expression>DM_NoEmergency</expression>
+    <connectionPointIn>
+      <relPosition x="0" y="2" />
+      <connection refLocalId="33" formalParameter="S_EDM_Out">
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <connectedFormalparameter refLocalId="30" />
+          </data>
+        </addData>
+      </connection>
+    </connectionPointIn>
+  </outVariable>
+  <contact localId="56" height="8" width="42" negated="false">
+    <position x="50" y="146" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="14" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>Present</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <contact localId="58" height="8" width="42" negated="true">
+    <position x="50" y="428" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="6" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>EmergencyFault</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <contact localId="59" height="8" width="42" negated="false">
+    <position x="8" y="372" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="61" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>EmergencyReadyFault</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <coil localId="60" height="8" width="42" negated="false">
+    <position x="218" y="372" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="65" formalParameter="BOOL_TO_SAFEBOOL">
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <connectedFormalparameter refLocalId="64" />
+          </data>
+        </addData>
+        <position x="218" y="376" />
+        <position x="102" y="376" />
+      </connection>
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>EmergencyFault</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </coil>
+  <leftPowerRail localId="61" height="0" width="4">
+    <position x="4" y="376" />
+    <connectionPointOut>
+      <relPosition x="4" y="0" />
+    </connectionPointOut>
+  </leftPowerRail>
+  <rightPowerRail localId="62" height="0" width="4">
+    <position x="260" y="376" />
+    <connectionPointIn>
+      <relPosition x="0" y="0" />
+      <connection refLocalId="60" />
+    </connectionPointIn>
+  </rightPowerRail>
+  <block localId="65" height="16" width="44" typeName="BOOL_TO_SAFEBOOL">
+    <position x="54" y="368" />
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <fbData fbFuType="1" />
+      </data>
+    </addData>
+    <inputVariables>
+      <variable formalParameter="IN" hidden="true">
+        <connectionPointIn>
+          <relPosition x="0" y="8" />
+          <connection refLocalId="59" />
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="63" inState="640" outState="0" width="2" height="2" positionX="50" positionY="376" flagType="" dataType="BOOL" />
+          </data>
+        </addData>
+      </variable>
+    </inputVariables>
+    <inOutVariables />
+    <outputVariables>
+      <variable formalParameter="BOOL_TO_SAFEBOOL" hidden="true">
+        <connectionPointOut>
+          <relPosition x="44" y="8" />
+        </connectionPointOut>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="64" inState="0" outState="640" width="1" height="2" positionX="102" positionY="376" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+    </outputVariables>
+  </block>
+  <inVariable localId="67" height="4" width="22">
+    <position x="98" y="346" />
+    <expression>Al_Reset</expression>
+    <connectionPointOut>
+      <relPosition x="22" y="2" />
+    </connectionPointOut>
+  </inVariable>
+  <block localId="70" height="16" width="44" typeName="SAFEBOOL_TO_BOOL">
+    <position x="60" y="72" />
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <fbData fbFuType="1" />
+      </data>
+    </addData>
+    <inputVariables>
+      <variable formalParameter="IN" hidden="true">
+        <connectionPointIn>
+          <relPosition x="0" y="8" />
+          <connection refLocalId="10">
+            <position x="56" y="80" />
+            <position x="50" y="80" />
+          </connection>
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="68" inState="640" outState="0" width="2" height="2" positionX="56" positionY="80" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+    </inputVariables>
+    <inOutVariables />
+    <outputVariables>
+      <variable formalParameter="SAFEBOOL_TO_BOOL" hidden="true">
+        <connectionPointOut>
+          <relPosition x="44" y="8" />
+        </connectionPointOut>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="69" inState="0" outState="640" width="1" height="2" positionX="108" positionY="80" flagType="" dataType="BOOL" />
+          </data>
+        </addData>
+      </variable>
+    </outputVariables>
+  </block>
+  <block localId="75" height="36" width="26" typeName="SR" instanceName="Button">
+    <position x="112" y="72" />
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <fbData fbFuType="0" />
+      </data>
+    </addData>
+    <inputVariables>
+      <variable formalParameter="SET1" negated="false">
+        <connectionPointIn>
+          <relPosition x="0" y="8" />
+          <connection refLocalId="70" formalParameter="SAFEBOOL_TO_BOOL">
+            <addData>
+              <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+                <connectedFormalparameter refLocalId="69" />
+              </data>
+            </addData>
+          </connection>
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="72" inState="129" outState="0" width="7" height="2" positionX="108" positionY="80" flagType="" dataType="BOOL" />
+          </data>
+        </addData>
+      </variable>
+      <variable formalParameter="RESET" negated="false">
+        <connectionPointIn>
+          <relPosition x="0" y="26" />
+          <connection refLocalId="78" />
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="73" inState="129" outState="0" width="9" height="2" positionX="108" positionY="98" flagType="" dataType="BOOL" />
+          </data>
+        </addData>
+      </variable>
+    </inputVariables>
+    <inOutVariables />
+    <outputVariables>
+      <variable formalParameter="Q1" negated="false">
+        <connectionPointOut>
+          <relPosition x="26" y="8" />
+        </connectionPointOut>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="74" inState="0" outState="129" width="4" height="2" positionX="142" positionY="80" flagType="" dataType="BOOL" />
+          </data>
+        </addData>
+      </variable>
+    </outputVariables>
+  </block>
+  <inVariable localId="78" height="4" width="22">
+    <position x="86" y="96" />
+    <expression>Al_Reset</expression>
+    <connectionPointOut>
+      <relPosition x="22" y="2" />
+    </connectionPointOut>
+  </inVariable>
+  <outVariable localId="80" height="4" width="22">
+    <position x="188" y="322" />
+    <expression>DiagCode</expression>
+    <connectionPointIn>
+      <relPosition x="0" y="2" />
+      <connection refLocalId="33" formalParameter="DiagCode">
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <connectedFormalparameter refLocalId="32" />
+          </data>
+        </addData>
+      </connection>
+    </connectionPointIn>
+  </outVariable>
+  <outVariable localId="81" height="4" width="16">
+    <position x="188" y="298" />
+    <expression>Ready</expression>
+    <connectionPointIn>
+      <relPosition x="0" y="2" />
+      <connection refLocalId="33" formalParameter="Ready">
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <connectedFormalparameter refLocalId="29" />
+          </data>
+        </addData>
+      </connection>
+    </connectionPointIn>
+  </outVariable>
+  <inVariable localId="82" height="4" width="22">
+    <position x="98" y="330" />
+    <expression>TIME#7s</expression>
+    <connectionPointOut>
+      <relPosition x="22" y="2" />
+    </connectionPointOut>
+  </inVariable>
+  <contact localId="83" height="8" width="42" negated="true">
+    <position x="8" y="188" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="85" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>SM_EmergencyPB</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <coil localId="84" height="8" width="42" negated="false">
+    <position x="218" y="188" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="90" formalParameter="Q1">
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <connectedFormalparameter refLocalId="89" />
+          </data>
+        </addData>
+        <position x="218" y="192" />
+        <position x="136" y="192" />
+      </connection>
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>ACK_ControlON</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </coil>
+  <leftPowerRail localId="85" height="16" width="4">
+    <position x="4" y="192" />
+    <connectionPointOut>
+      <relPosition x="4" y="0" />
+    </connectionPointOut>
+    <connectionPointOut>
+      <relPosition x="4" y="16" />
+    </connectionPointOut>
+  </leftPowerRail>
+  <rightPowerRail localId="86" height="0" width="4">
+    <position x="260" y="192" />
+    <connectionPointIn>
+      <relPosition x="0" y="0" />
+      <connection refLocalId="84" />
+    </connectionPointIn>
+  </rightPowerRail>
+  <block localId="90" height="36" width="26" typeName="SR_S" instanceName="ACK_Control">
+    <position x="106" y="184" />
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <fbData fbFuType="0" />
+      </data>
+    </addData>
+    <inputVariables>
+      <variable formalParameter="SET1" negated="false">
+        <connectionPointIn>
+          <relPosition x="0" y="8" />
+          <connection refLocalId="83">
+            <position x="102" y="192" />
+            <position x="50" y="192" />
+          </connection>
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="87" inState="129" outState="0" width="7" height="2" positionX="102" positionY="192" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+      <variable formalParameter="RESET" negated="false">
+        <connectionPointIn>
+          <relPosition x="0" y="24" />
+          <connection refLocalId="94">
+            <position x="102" y="208" />
+            <position x="50" y="208" />
+          </connection>
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="88" inState="129" outState="0" width="9" height="2" positionX="102" positionY="208" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+    </inputVariables>
+    <inOutVariables />
+    <outputVariables>
+      <variable formalParameter="Q1" negated="false">
+        <connectionPointOut>
+          <relPosition x="26" y="8" />
+        </connectionPointOut>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="89" inState="0" outState="129" width="4" height="2" positionX="136" positionY="192" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+    </outputVariables>
+  </block>
+  <contact localId="94" height="8" width="42" negated="false">
+    <position x="8" y="204" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="85" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>DM_EmergencyReadyIn</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <contact localId="97" height="8" width="42" negated="true">
+    <position x="52" y="304" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="98" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>ACK_ControlON</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <contact localId="98" height="8" width="42" negated="false">
+    <position x="10" y="304" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="99" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>SM_EmergencyPB</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <leftPowerRail localId="99" height="0" width="4">
+    <position x="6" y="308" />
+    <connectionPointOut>
+      <relPosition x="4" y="0" />
+    </connectionPointOut>
+  </leftPowerRail>
+</FBD>
+END_FUNCTION_BLOCK

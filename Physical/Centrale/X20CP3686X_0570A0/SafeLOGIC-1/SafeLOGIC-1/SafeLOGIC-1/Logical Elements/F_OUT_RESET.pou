@@ -1,0 +1,248 @@
+﻿FUNCTION_BLOCK F_OUT_RESET
+{ VariableWorksheet := 'Variables' }
+﻿{GroupDefinition(0,'Input')}
+{GroupDefinition(3,'Output')}
+{GroupDefinition(5,'Var')}
+
+VAR_INPUT {Group(0)}
+    {LINE(1)}
+    In : SAFEBOOL;
+    {LINE(2)}
+    Reset : SAFEBOOL;
+END_VAR
+
+VAR_OUTPUT {Group(0)}
+END_VAR
+
+VAR {Group(0)}
+END_VAR
+
+VAR_INPUT {Group(3)}
+END_VAR
+
+VAR_OUTPUT {Group(3)}
+    {LINE(4)}
+    Out : SAFEBOOL;
+END_VAR
+
+VAR {Group(3)}
+END_VAR
+
+VAR_INPUT {Group(5)}
+END_VAR
+
+VAR_OUTPUT {Group(5)}
+END_VAR
+
+VAR {Group(5)}
+    {LINE(6)}
+    Trigger : R_TRIG_S;
+    {LINE(7)}
+    FlipFlop : RS_S;
+END_VAR
+
+{ CodeWorksheet := 'RESET', Type := '.fbd' }
+﻿<?xml version="1.0" encoding="utf-16" standalone="yes"?><FBD>
+  <addData>
+    <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+      <line localId="0" beginX="67" beginY="19" endX="67" endY="30" />
+      <line localId="1" beginX="67" beginY="19" endX="69" endY="19" />
+      <line localId="2" beginX="46" beginY="30" endX="46" endY="38" />
+      <line localId="3" beginX="67" beginY="30" endX="67" endY="38" />
+      <line localId="20" beginX="11" beginY="30" endX="46" endY="30" />
+    </data>
+  </addData>
+  <outVariable localId="5" height="4" width="12">
+    <position x="178" y="28" />
+    <expression>Out</expression>
+    <connectionPointIn>
+      <relPosition x="0" y="2" />
+      <connection refLocalId="18" formalParameter="Q1">
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <connectedFormalparameter refLocalId="15" />
+          </data>
+        </addData>
+      </connection>
+    </connectionPointIn>
+  </outVariable>
+  <contact localId="7" height="8" width="42" negated="true">
+    <position x="92" y="56" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="11">
+        <position x="92" y="60" />
+        <position x="22" y="60" />
+      </connection>
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>Reset</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <contact localId="8" height="8" width="42" negated="false">
+    <position x="96" y="26" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="19" formalParameter="Q">
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <connectedFormalparameter refLocalId="17" />
+          </data>
+        </addData>
+      </connection>
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>Reset</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <contact localId="9" height="8" width="42" negated="false">
+    <position x="22" y="26" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="12" />
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>In</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <contact localId="10" height="8" width="42" negated="true">
+    <position x="92" y="72" />
+    <connectionPointIn>
+      <relPosition x="0" y="4" />
+      <connection refLocalId="11">
+        <position x="92" y="76" />
+        <position x="92" y="60" />
+        <position x="22" y="60" />
+      </connection>
+    </connectionPointIn>
+    <connectionPointOut>
+      <relPosition x="42" y="4" />
+    </connectionPointOut>
+    <variable>In</variable>
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <contactData contactWidth="9" />
+      </data>
+    </addData>
+  </contact>
+  <leftPowerRail localId="11" height="0" width="4">
+    <position x="18" y="60" />
+    <connectionPointOut>
+      <relPosition x="4" y="0" />
+    </connectionPointOut>
+  </leftPowerRail>
+  <leftPowerRail localId="12" height="0" width="4">
+    <position x="18" y="30" />
+    <connectionPointOut>
+      <relPosition x="4" y="0" />
+    </connectionPointOut>
+  </leftPowerRail>
+  <block localId="18" height="24" width="32" typeName="RS_S" instanceName="FlipFlop">
+    <position x="142" y="22" />
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <fbData fbFuType="0" />
+      </data>
+    </addData>
+    <inputVariables>
+      <variable formalParameter="SET" negated="false">
+        <connectionPointIn>
+          <relPosition x="0" y="8" />
+          <connection refLocalId="8" />
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="13" inState="129" outState="0" width="7" height="2" positionX="138" positionY="30" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+      <variable formalParameter="RESET1" negated="false">
+        <connectionPointIn>
+          <relPosition x="0" y="16" />
+          <connection refLocalId="7">
+            <position x="138" y="38" />
+            <position x="134" y="38" />
+            <position x="134" y="60" />
+          </connection>
+          <connection refLocalId="10">
+            <position x="138" y="38" />
+            <position x="134" y="38" />
+            <position x="134" y="60" />
+            <position x="134" y="76" />
+          </connection>
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="14" inState="129" outState="0" width="11" height="2" positionX="138" positionY="38" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+    </inputVariables>
+    <inOutVariables />
+    <outputVariables>
+      <variable formalParameter="Q1" negated="false">
+        <connectionPointOut>
+          <relPosition x="32" y="8" />
+        </connectionPointOut>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="15" inState="0" outState="129" width="5" height="2" positionX="178" positionY="30" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+    </outputVariables>
+  </block>
+  <block localId="19" height="16" width="24" typeName="R_TRIG_S" instanceName="Trigger">
+    <position x="68" y="22" />
+    <addData>
+      <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+        <fbData fbFuType="0" />
+      </data>
+    </addData>
+    <inputVariables>
+      <variable formalParameter="CLK">
+        <connectionPointIn>
+          <relPosition x="0" y="8" />
+          <connection refLocalId="9" />
+        </connectionPointIn>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="16" inState="128" outState="0" width="7" height="2" positionX="64" positionY="30" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+    </inputVariables>
+    <inOutVariables />
+    <outputVariables>
+      <variable formalParameter="Q">
+        <connectionPointOut>
+          <relPosition x="24" y="8" />
+        </connectionPointOut>
+        <addData>
+          <data name="http://www.phoenixcontact-software.com" handleUnknown="preserve">
+            <fp localId="17" inState="0" outState="128" width="3" height="2" positionX="96" positionY="30" flagType="" dataType="SAFEBOOL" />
+          </data>
+        </addData>
+      </variable>
+    </outputVariables>
+  </block>
+</FBD>
+END_FUNCTION_BLOCK

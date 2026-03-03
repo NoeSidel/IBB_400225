@@ -1,0 +1,21 @@
+(*
+T: FUNCTION_BLOCK F_Guard
+FW: NO
+CI#: 81
+QSL: 16
+QVE: 16
+QVPC: 16
+QPar: 11
+QFBI: 3
+*)
+Activate	@IV 1	@TYP:43	VAR_INPUT
+EnableUnlock	@IV 2	@TYP:43	VAR_INPUT
+GuardOk	@IV 11	@TYP:43	VAR_OUTPUT
+ModeJog	@IV 4	@TYP:43	VAR_INPUT
+PowerOff	@IV 6	@TYP:43	VAR_INPUT
+roGuardUnlock	@IV 9	@TYP:1	VAR_OUTPUT
+SafeUnlock	@IV 7	@TYP:43	VAR_INPUT
+siGuard	@IV 3	@TYP:43	VAR_INPUT
+soGuardUnlock	@IV 8	@TYP:43	VAR_OUTPUT
+Standstill	@IV 5	@TYP:43	VAR_INPUT
+UnlockReady	@IV 10	@TYP:1	VAR_OUTPUT

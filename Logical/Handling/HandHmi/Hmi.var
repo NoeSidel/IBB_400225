@@ -1,0 +1,212 @@
+(*Variables*)
+VAR
+	PackML : REFERENCE TO t_MacroModule; (*Reference to own macromodule*)
+	i : UINT; (*Iterator*)
+	JogMaxBeltShaftSpeed : REAL; (*Max belt motor shaft speed (turns/second)*)
+END_VAR
+(*Vacuum*)
+VAR
+	TON_VacPumpOk : ARRAY[1..MAX_BAY] OF TON; (*Vacuum pump - delay for pump ok*)
+	VacPumpTokenBusy : BOOL; (*Vacuum pump start command - token busy*)
+	TON_VacPumpToken : TON; (*Delay between different vacuum pump start commands*)
+END_VAR
+(*Lighting*)
+VAR
+	R_Light : R_TRIG; (*Lighting pushbutton - rising edge*)
+END_VAR
+(*Grease carousel*)
+VAR
+	GreaseCarousel : GreasePerma; (*Grease carousel function block*)
+END_VAR
+VAR RETAIN
+	GreaseCarouselOldTurns : UDINT; (*Grease carousel - Value of ActTurns sampled at the beginning of the greasing cycle*)
+END_VAR
+(*First home TON*)
+VAR
+	TON_FirstHomeCarousel : TON; (*Delay before first home - carousel*)
+	TON_FirstHomeWorm : TON; (*Delay before first home - worm*)
+	TON_FirstHomeWorm2 : TON; (*Delay before first home - worm 2*)
+	TON_FirstHomeWormOut : TON; (*Delay before first home - worm outfeed*)
+	TON_FirstHomeStar1In : TON; (*Delay before first home - Star 1 in*)
+	TON_FirstHomeStar2In : TON; (*Delay before first home - Star 2 in*)
+	TON_FirstHomeStar1Out : TON; (*Delay before first home - Star 1 out*)
+	TON_FirstHomeStar2Out : TON; (*Delay before first home - Star 2 out*)
+	TON_FirstHomeHeadLift : TON; (*Delay before first home - head lifting*)
+	TON_FirstHomeVisionVer : TON; (*Delay before first home - vision vertical movement*)
+END_VAR
+(*Brake release*)
+VAR
+	R_ReleaseBrake : R_TRIG; (*Release brake rising pulse*)
+	F_ReleaseBrake : F_TRIG; (*Release brake falling pulse*)
+END_VAR
+(*UPS*)
+VAR
+	TON_HmiShutDown : TON; (*Delay between UPS in battery mode and HMI shutdown procedure*)
+	TON_HmiWakeUp : TON; (*Delay between UPS in battery mode and HMI power off*)
+	TOF_HmiRestart : TOF; (*Delay after restart HMI command*)
+	SR_HmiRestart : SR; (*Start HMI restart process - Set/Reset*)
+	SR_HmiShutDown : SR; (*Start HMI shut down process - Set/Reset*)
+	HmiShutDownReq : BOOL; (*Request to HMI to launch the shut down procedure*)
+END_VAR
+(*IBB*)
+VAR
+	IBBStatMotor : USINT; (*Selected motor for statistical counters*)
+	R_ChangeTool : R_TRIG; (*Change tool - rising edge of button pressed*)
+	R_TestForce : R_TRIG; (*Test force - rising edge of button pressed*)
+	R_Cleaning : R_TRIG; (*Cleaning - rising edge of button pressed*)
+	StCleaning : UINT; (*Cleaning state machine*)
+	IBBCleaningRotCount : UDINT; (*IBB cleaning - actual number of carousel rotation since beginning of cleaning phase*)
+	IBBCleaningRotMem : UDINT; (*IBB cleaning - cleaning phase carousel rotation at beginning*)
+	IBBRinsingRotCount : UDINT; (*IBB cleaning - actual number of carousel rotation since beginning of rinsing phase*)
+	IBBRinsingRotMem : UDINT; (*IBB cleaning - rinsing phase carousel rotation at beginning*)
+	IBBRinsingSpeed : UDINT := 48000; (*IBB cleaning - rinsing phase speed setpoint (bph)*)
+	IBBCleanBottleCount : UDINT; (*IBB cleaning - actual number of bottles from last cleaning*)
+	IBBCleanBottleMem : UDINT; (*IBB cleaning - number of bottles at cleaning beginning*)
+	R_IBBCleaningStartup : R_TRIG; (*IBB cleaning startup rising edge pulse*)
+END_VAR
+(*Change format*)
+VAR
+	F_GoToRecipe : F_TRIG; (*Go to recipe position command - falling edge*)
+	F_GoToHome : F_TRIG; (*Go to home position command - falling edge*)
+	TON_HeadLimited : TON; (*TON - Head lifting is jog limited*)
+	HeadLiftAtHome : BOOL; (*Head lifting is at home position*)
+END_VAR
+VAR RETAIN
+	HeadLiftAtRecipe : BOOL; (*Head lifting is at recipe position*)
+	OldRecHeadLiftPos : REAL; (*Old head lifting position value on recipe [mm]*)
+END_VAR
+VAR
+	VisionVerAtHome : BOOL; (*Vision vertical is at home position*)
+END_VAR
+VAR RETAIN
+	VisionVerAtRecipe : BOOL; (*Vision vertical is at recipe position*)
+	OldRecVisionVerPos : REAL; (*Old vision vertical position value on recipe [mm]*)
+END_VAR
+(*Conveyor*)
+VAR
+	ConvInRef : REAL; (*Infeed conveyor reference speed*)
+	ConvInRefLim : REAL; (*Infeed conveyor reference speed - limited*)
+	ConvOutRef : REAL; (*Outfeed conveyor reference speed*)
+	ConvOutRefLim : REAL; (*Outfeed conveyor reference speed - limited*)
+	TON_ConvInStandby : TON; (*Infeed conveyor timeout before standby*)
+	TON_ConvOutStandby : TON; (*Outfeed conveyor timeout before standby*)
+	TON_ConvInNoScrew : TON; (*Infeed conveyor timeout before standby because of no screw*)
+END_VAR
+(*Plates*)
+VAR
+	StCamRequest : UINT; (*Machine state for plates request to transfer cam*)
+	OldCamNumber : INT := 0; (*Old plates cam number*)
+	RestoreCamNumber : INT := 0; (*Plates cam number to be restored*)
+	pBuffer : UDINT; (*Pointer to buffer*)
+END_VAR
+(*Plates Recipe*)
+VAR
+	RF_PlatesNewRecName : RF_TRIG; (*Plates RecName was updated - pulse*)
+	PlatesjStr : USINT; (*Iterator for string concatenation*)
+	PlatespString : UDINT; (*Pointer to destination string - STRING*)
+	PlatesBuffer : STRING[5]; (*Temporary buffer*)
+	PlatesStConcat : USINT := 0; (*Concatenate plates cam name for HMI - state machine*)
+	PlatesRecipeListTmp : STRING[2500]; (*Concatenated recipe list - temporary copy*)
+	PlatesRecipeList : STRING[2500]; (*Concatenated recipe list - temporary copy*)
+	RefreshListCmd : BOOL := FALSE; (*Refresh cam recipes list*)
+	StRefreshList : USINT := 0;
+END_VAR
+(*Machine state for command bar*)
+VAR
+	StConvOutButton : UINT; (*State machine for command bar conveyor out*)
+	StConvInButton : UINT; (*State machine for command bar conveyor in*)
+END_VAR
+(*Start process*)
+VAR
+	RF_StartProcessCmd : RF_TRIG; (*Start process command - rising or falling edge*)
+	RF_StopProcessCmd : RF_TRIG; (*Stop process command - rising or falling edge*)
+END_VAR
+(*Virtual double ratio change*)
+VAR
+	StChangeVDouble : USINT; (*State machine for virtual double ratio change*)
+	TmpVDoubleRatio : USINT; (*Virtual double gear ratio - temporary value*)
+	VDoubleRatio : USINT := 2; (*Virtual double gear ratio*)
+END_VAR
+(*Var*)
+VAR
+	VacPumpNum : USINT; (*Number of bays with vacuum pump installed*)
+	FumesExtNum : USINT; (*Number of bays with fumes extractor installed*)
+END_VAR
+(*Dryer on machine*)
+VAR
+	TP_StartDryer : TP; (*Start dryer pulse*)
+END_VAR
+(*Blower on machine*)
+VAR
+	TP_StartBlower : TP; (*Start blower pulse*)
+END_VAR
+(*Bottles between worm and begin of shift*)
+VAR
+	StepCount : CTD; (*Step counter*)
+END_VAR
+(*Carousel positioning*)
+VAR
+	StCarPos : INT; (*Carousel positioning state machine*)
+	CmdCarPos : BOOL; (*Carousel positioning command*)
+	CmdCarPosPhase : BOOL; (*Carousel positioning command - machine phase*)
+END_VAR
+(*Machine phase - bay*)
+VAR
+	HalfCarouselAngle : REAL; (*Half of carousel labeling angle [deg]*)
+	PhaseFirstVal : ARRAY[1..MAX_BAY] OF REAL; (*First carousel phase position with labeling station*)
+	PhaseSecondVal : ARRAY[1..MAX_BAY] OF REAL; (*Second carousel phase position with labeling station*)
+END_VAR
+(*Module Ok*)
+VAR
+	ModuleOk_0570A3 : BOOL; (*0570A3 - Module Ok*)
+	ModuleOk_0570A3_1 : BOOL; (*0570A3_1 - Module Ok*)
+	ModuleOk_0570A3_2 : BOOL; (*0570A3_2 - Module Ok*)
+	ModuleOk_0570A4 : BOOL; (*0570A4 - Module Ok*)
+	ModuleOk_0570A4_1 : BOOL; (*0570A4_1 - Module Ok*)
+	ModuleOk_0570A7 : BOOL; (*0570A7 - Module Ok *)
+	ModuleOk_0570A7_1 : BOOL; (*0570A7_1 - Module Ok*)
+	ModuleOk_0570A7_2 : BOOL; (*0570A7_2 - Module Ok*)
+	ModuleOk_0570A7_3 : BOOL; (*0570A7_3 - Module Ok*)
+	ModuleOk_0570A9_3 : BOOL; (*0570A9_3 - Module Ok*)
+	ModuleOk_0571A0_3 : BOOL; (*0571A0_3 - Module Ok *)
+	ModuleOk_0571A1 : BOOL; (*0571A1 - Module Ok *)
+	ModuleOk_0571A1_2 : BOOL; (*0571A1_2 - Module Ok*)
+	ModuleOk_0571A2 : BOOL; (*0571A2 - Module Ok *)
+	ModuleOk_0500A2_1 : BOOL; (*0500A2_1 - Module Ok *)
+	ModuleOk_0500A3 : BOOL; (*0500A3 - Module Ok *)
+	ModuleOk_0500A3_1 : BOOL; (*0500A3_1 - Module Ok *)
+	ModuleOk_0500A3_2 : BOOL; (*0500A3_2 - Module Ok *)
+	ModuleOk_0500A4 : BOOL; (*0500A4 - Module Ok *)
+	ModuleOk_0500A5_2 : BOOL; (*0500A5_2 - Module Ok *)
+	ModuleOk_0500A6 : BOOL; (*0500A6 - Module Ok *)
+	ModuleOk_0500A6_1 : BOOL; (*0500A6_1 - Module Ok *)
+	ModuleOk_0500A6_2 : BOOL; (*0500A6_2 - Module Ok *)
+	ModuleOk_0500A7 : BOOL; (*0500A7 - Module Ok *)
+	ModuleOk_0500A7_1 : BOOL; (*0500A7_1 - Module Ok *)
+	ModuleOk_0500A7_2 : BOOL; (*0500A7_2 - Module Ok *)
+	ModuleOk_0500A9_1 : BOOL; (*0500A9_1 - Module Ok *)
+	ModuleOk_0501A2 : BOOL; (*0501A2 - Module Ok *)
+	ModuleOk_0501A2_1 : BOOL; (*0501A2_1 - Module Ok *)
+	ModuleOk_0501A3_1 : BOOL; (*0501A3_1 - Module Ok *)
+	ModuleOk_0501A3_2 : BOOL; (*0501A3_2 - Module Ok *)
+	ModuleOk_0501A4_1 : BOOL; (*0501A4_1 - Module Ok *)
+	ModuleOk_0410A2 : BOOL; (*0410A2 - Module Ok *)
+	ModuleOk_0410A2_1 : BOOL; (*0410A2_1 - Module Ok *)
+	ModuleOk_0410A3 : BOOL; (*0410A3 - Module Ok *)
+	ModuleOk_0410A3_1 : BOOL; (*0410A3_1 - Module Ok *)
+	ModuleOk_0410A3_2 : BOOL; (*0410A3_2 - Module Ok *)
+	ModuleOk_0410A4_2 : BOOL; (*0410A4_2 - Module Ok *)
+	ModuleOk_0410A4_3 : BOOL; (*0410A4_2 - Module Ok *)
+	ModuleOk_0410A5 : BOOL; (*0410A5 - Module Ok *)
+	ModuleOk_0420A2 : BOOL; (*0420A2 - Module Ok *)
+	ModuleOk_0420A2_1 : BOOL; (*0420A2_1 - Module Ok*)
+	ModuleOk_0420A2_2 : BOOL; (*0420A2_2- Module Ok*)
+	ModuleOk_0420A3 : BOOL; (*0420A3 - Module Ok*)
+	ModuleOk_0420A3_2 : BOOL; (*0420A3_2 - Module Ok*)
+	ModuleOk_0420A4 : BOOL; (*0420A4 - Module Ok *)
+	ModuleOk_6575A1 : BOOL; (*6575A1 - Module Ok *)
+	ModuleOk_6575A3 : BOOL; (*6575A3 - Module Ok *)
+	ModuleOk_6570A1 : BOOL; (*6570A1 - Module Ok *)
+	ModuleOk_6570A3 : BOOL; (*6570A3 - Module Ok *)
+	ModuleOk_6570A5 : BOOL; (*6570A5 - Module Ok*)
+END_VAR

@@ -1,0 +1,43 @@
+(*Error code*)
+VAR CONSTANT
+	ERR_MODULE_NO_ERROR : UINT := 0; (*No error*)
+	ERR_MODULE_HOME_REQUIRED : UINT := 1; (*Home is required before starting automat*)
+	ERR_MODULE_MASTER_REQUIRED : UINT := 2; (*Master axis is required before starting automat*)
+	ERR_MODULE_TIMEOUT : UINT := 3; (*Timeout during movement*)
+	ERR_MODULE_LIMIT_SWITCH : UINT := 4; (*Limit switch reached*)
+	ERR_MODULE_OUT_OF_RANGE : UINT := 5; (*Analog value out of range*)
+	ERR_MODULE_HIGH_TEMP : UINT := 6; (*High temperature alarm*)
+	ERR_MODULE_HOMING_DISTANCE : UINT := 7; (*Error during home with touch probe - max distance exceeded*)
+	ERR_MODULE_GENERIC_FAULT : UINT := 8; (*Generic fault from device*)
+	ERR_MODULE_LABEL_LOW : UINT := 9; (*Label lenght below limit*)
+	ERR_MODULE_LABEL_HIGH : UINT := 10; (*Label lenght above limit*)
+	ERR_MODULE_LABEL_DELTA : UINT := 11; (*Label lenght error to high during home*)
+	ERR_MODULE_MARK_NOT_FOUND : UINT := 12; (*Mark not found during home procedure*)
+	ERR_MODULE_SWITCH_CONFIG : UINT := 13; (*Wrong switch cam configuration*)
+	ERR_MODULE_DOOR : UINT := 14; (*Door opened during splice*)
+	ERR_MODULE_OVER_CURRENT : UINT := 15; (*Over current detected by module*)
+	ERR_MODULE_BROKEN_WIRE : UINT := 16; (*Broken wire detected*)
+	ERR_MODULE_LIFE_BIT : UINT := 17; (*Communication lost with device*)
+	ERR_MODULE_TIMEOUT_POWER : UINT := 18; (*Timeout during poweron*)
+	ERR_MODULE_CAM_REQUIRED : UINT := 19; (*Plate cam required*)
+	ERR_MODULE_NO_REMOTE_CONTROL : UINT := 20; (*No device remote control*)
+	ERR_MODULE_WRONG_DIR : UINT := 21; (*Movement in wrong direction*)
+END_VAR
+(*Module type*)
+VAR CONSTANT
+	MODULE_TYPE_AXIS : USINT := 1; (*Module type - axis*)
+	MODULE_TYPE_HEATING : USINT := 2; (*Module type - heating*)
+	MODULE_TYPE_VACUUM : USINT := 3; (*Module type - vacuum*)
+	MODULE_TYPE_BLOWS : USINT := 4; (*Module type - blows*)
+	MODULE_TYPE_OTHER : USINT := 5; (*Module type - other*)
+	MODULE_TYPE_FEED : USINT := 6;
+	MODULE_TYPE_REELS : USINT := 7; (*Module type - reels*)
+	MODULE_TYPE_CHANGEOVER : USINT := 8; (*Module type - changeover*)
+END_VAR
+(*Motorized plates*)
+VAR CONSTANT
+	PLATES_NUM_MAX : INT := 64; (*Maximum number of plates*)
+	CAM_NUM_MAX : INT := 100; (*Maximum number of cams*)
+	CAM_DES_LEN : INT := 20; (*CamDes lenght*)
+	CAM_POINTS_NUM_MAX : INT := 1025; (*Maximum number of the cam points*)
+END_VAR

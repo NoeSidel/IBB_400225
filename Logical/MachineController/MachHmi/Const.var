@@ -1,0 +1,9 @@
+VAR CONSTANT
+	ANALOG_LOW_LIMIT : INT := 0; (*Value for 4 mA*)
+	ANALOG_HIGH_LIMIT : INT := 32767; (*Value for 20 mA*)
+END_VAR
+(*Pneumatic circuit threshold*)
+VAR CONSTANT
+	PNEUMATIC_LOW : UINT := 3500; (*Threshold for low pressure (mbar)*)
+	PNEUMATIC_ALMOST_LOW : UINT := 4500; (*Threshold for almost low pressure (mbar)*)
+END_VAR

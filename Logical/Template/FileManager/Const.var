@@ -1,0 +1,12 @@
+(*File type*)
+VAR CONSTANT
+	FILE_ALARM : USINT := 0;
+	FILE_CONFIGURATION : USINT := 1;
+	FILE_RECIPE : USINT := 2;
+	FILE_STATISTICS : USINT := 3;
+	FILE_CAM : USINT := 4;
+END_VAR
+(*Var*)
+VAR CONSTANT
+	STATS_AUTO_SAVE_TIME : TIME := T#1d; (*Interval between statistics auto save*)
+END_VAR

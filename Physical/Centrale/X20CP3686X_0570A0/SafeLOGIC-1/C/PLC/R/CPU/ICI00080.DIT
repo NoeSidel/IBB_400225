@@ -1,0 +1,1804 @@
+(*
+T: PROGRAM Main
+FW: NO
+CI#: 80
+QSL: 299
+QVE: 299
+QVPC: 299
+QPar: 0
+QFBI: 59
+*)
+@V 1 2 0
+CabinetSafeModuleOk	1	VAR	@TYP:1
+		     
+
+;
+
+@V 1 3 0
+S_CabinetSafeModuleOk	2	VAR	@TYP:43
+		     
+
+;
+
+@V 1 4 0
+Bay45SafeModuleOk	3	VAR	@TYP:1
+		     
+
+;
+
+@V 1 5 0
+S_Bay45SafeModuleOk	4	VAR	@TYP:43
+		     
+
+;
+
+@V 1 6 0
+MotionSafeModuleOk	5	VAR	@TYP:1
+		     
+
+;
+
+@V 1 7 0
+S_MotionSafeModuleOk	6	VAR	@TYP:43
+		     
+
+;
+
+@V 1 8 0
+FlexibleSafeModuleOk	7	VAR	@TYP:1
+		     
+
+;
+
+@V 1 9 0
+S_FlexibleSafeModuleOk	8	VAR	@TYP:43
+		     
+
+;
+
+@V 1 10 0
+OP45SafeModuleOk	9	VAR	@TYP:1
+		     
+
+;
+
+@V 1 11 0
+S_OP45SafeModuleOk	10	VAR	@TYP:43
+		     
+
+;
+
+@V 1 12 0
+IBBSafeModuleOk	11	VAR	@TYP:1
+		     
+
+;
+
+@V 1 13 0
+S_IBBSafeModuleOk	12	VAR	@TYP:43
+		     
+
+;
+
+@V 1 14 0
+AllSafeModuleOk	13	VAR	@TYP:1
+		     
+
+;
+
+@V 1 15 0
+TONMovements	14	VAR	@FB:21
+		     
+
+;
+
+@V 1 16 0
+TONAirCh1	15	VAR	@FB:21
+		     
+
+;
+
+@V 1 17 0
+TONAirCh2	16	VAR	@FB:21
+		     
+
+;
+
+@V 1 18 0
+EnableAirCmd	17	VAR	@TYP:43
+		     
+
+;
+
+@V 1 19 0
+EDM_EnableAir	18	VAR	@FB:83
+		     
+
+;
+
+@V 1 20 0
+EnableAirOneCh	19	VAR	@TYP:43
+		     
+
+;
+
+@V 1 21 0
+EnableAirTwoCh	20	VAR	@TYP:43
+		     
+
+;
+
+@V 1 22 0
+EDM_EnablePlatesCh1	21	VAR	@FB:83
+		     
+
+;
+
+@V 1 23 0
+TONPlatesCh1	22	VAR	@FB:21
+		     
+
+;
+
+@V 1 24 0
+TONConvIn	23	VAR	@FB:21
+		     
+
+;
+
+@V 1 25 0
+TONConvOut	24	VAR	@FB:21
+		     
+
+;
+
+@V 1 26 0
+EDM_EnableCoder	25	VAR	@FB:83
+		     
+
+;
+
+@V 1 27 0
+TONCoder	26	VAR	@FB:21
+		     
+
+;
+
+@V 1 28 0
+TONLinear	27	VAR	@FB:21
+		     
+
+;
+
+@V 1 29 0
+TONReset	28	VAR	@FB:21
+		     
+
+;
+
+@V 1 30 0
+F_Reset	29	VAR	@FB:8
+		     
+
+;
+
+@V 1 31 0
+Reset	30	VAR	@TYP:1
+		     
+
+;
+
+@V 1 33 0
+Emergency_FB	31	VAR	@FB:87
+		     
+
+;
+
+@V 1 34 0
+EmergencyHandling	32	VAR	@TYP:43
+		     
+
+;
+
+@V 1 35 0
+EmergencyPeninsula	33	VAR	@TYP:43
+		     
+
+;
+
+@V 1 36 0
+EmergencyLabeller	34	VAR	@TYP:43
+		     
+
+;
+
+@V 1 37 0
+EmergencyBay	35	VAR	@TYP:43
+		     
+
+;
+
+@V 1 38 0
+EmergencyNoBay	36	VAR	@TYP:43
+		     
+
+;
+
+@V 1 39 0
+EmergencyToBay1	37	VAR	@TYP:43
+		     
+
+;
+
+@V 1 40 0
+EmergencyToBay2	38	VAR	@TYP:43
+		     
+
+;
+
+@V 1 41 0
+EmergencyToBay3	39	VAR	@TYP:43
+		     
+
+;
+
+@V 1 42 0
+EmergencyToBay4	40	VAR	@TYP:43
+		     
+
+;
+
+@V 1 43 0
+EmergencyToBay5	41	VAR	@TYP:43
+		     
+
+;
+
+@V 1 44 0
+EmergencyToPeninsula	42	VAR	@TYP:43
+		     
+
+;
+
+@V 1 45 0
+Emergency	43	VAR	@TYP:43
+		     
+
+;
+
+@V 1 46 0
+EmergencyDelayed	44	VAR	@TYP:43
+		     
+
+;
+
+@V 1 47 0
+TOFEmergency	45	VAR	@FB:43
+		     
+
+;
+
+@V 1 48 0
+errEmergency	46	VAR	@TYP:1
+		     
+
+;
+
+@V 1 50 0
+JogPosOkOp2	47	VAR	@TYP:43
+		     
+
+;
+
+@V 1 51 0
+JogPosOkOp3	48	VAR	@TYP:43
+		     
+
+;
+
+@V 1 52 0
+JogPosOkOp4	49	VAR	@TYP:43
+		     
+
+;
+
+@V 1 53 0
+JogPosOkOp5	50	VAR	@TYP:43
+		     
+
+;
+
+@V 1 54 0
+JogPosOkOp6	51	VAR	@TYP:43
+		     
+
+;
+
+@V 1 55 0
+JogPosOkOp7	52	VAR	@TYP:43
+		     
+
+;
+
+@V 1 56 0
+JogPosOkOp8	53	VAR	@TYP:43
+		     
+
+;
+
+@V 1 57 0
+JogPosOkBay1	54	VAR	@TYP:43
+		     
+
+;
+
+@V 1 58 0
+JogPosOkBay2	55	VAR	@TYP:43
+		     
+
+;
+
+@V 1 59 0
+JogPosOkBay3	56	VAR	@TYP:43
+		     
+
+;
+
+@V 1 60 0
+JogPosOkBay4	57	VAR	@TYP:43
+		     
+
+;
+
+@V 1 61 0
+JogPosOkBay5	58	VAR	@TYP:43
+		     
+
+;
+
+@V 1 62 0
+JogCmdOpBay1_3	59	VAR	@TYP:43
+		     
+
+;
+
+@V 1 63 0
+JogCmdOp4_5	60	VAR	@TYP:43
+		     
+
+;
+
+@V 1 64 0
+JogCmdBay4_5	61	VAR	@TYP:43
+		     
+
+;
+
+@V 1 65 0
+JogCmdErrOpBay1_3	62	VAR	@TYP:1
+		     
+
+;
+
+@V 1 66 0
+JogCmdErrOp4_5	63	VAR	@TYP:1
+		     
+
+;
+
+@V 1 67 0
+JogCmdErrBay4_5	64	VAR	@TYP:1
+		     
+
+;
+
+@V 1 68 0
+JogCmdResetOpBay1_3	65	VAR	@FB:84
+		     
+
+;
+
+@V 1 69 0
+JogCmdResetOp4_5	66	VAR	@FB:84
+		     
+
+;
+
+@V 1 70 0
+JogCmdResetBay4_5	67	VAR	@FB:84
+		     
+
+;
+
+@V 1 71 0
+LocalJogCmd	68	VAR	@TYP:43
+		     
+
+;
+
+@V 1 72 0
+SF_JogCmdOpBay1_3	69	VAR	@FB:85
+		     
+
+;
+
+@V 1 73 0
+SF_JogCmdOp4_5	70	VAR	@FB:85
+		     
+
+;
+
+@V 1 74 0
+SF_JogCmdBay4_5	71	VAR	@FB:85
+		     
+
+;
+
+@V 1 75 0
+JogCmd	72	VAR	@TYP:43
+		     
+
+;
+
+@V 1 76 0
+SF_JogPosSelectorHand	73	VAR	@FB:86
+		     
+
+;
+
+@V 1 77 0
+SF_JogPosSelectorOP4_5	74	VAR	@FB:86
+		     
+
+;
+
+@V 1 78 0
+SF_JogPosSelectorBay	75	VAR	@FB:86
+		     
+
+;
+
+@V 1 79 0
+NoJogPosHandling	76	VAR	@TYP:43
+		     
+
+;
+
+@V 1 80 0
+NoJogPosOp4_5	77	VAR	@TYP:43
+		     
+
+;
+
+@V 1 81 0
+NoJogPosBay	78	VAR	@TYP:43
+		     
+
+;
+
+@V 1 82 0
+ErrManyJogHand	79	VAR	@TYP:1
+		     
+
+;
+
+@V 1 83 0
+ErrManyJogOp4_5	80	VAR	@TYP:1
+		     
+
+;
+
+@V 1 84 0
+ErrManyJogBay	81	VAR	@TYP:1
+		     
+
+;
+
+@V 1 85 0
+NoModeSel	82	VAR	@TYP:43
+		     
+
+;
+
+@V 1 86 0
+SF_ModeSel	83	VAR	@FB:86
+		     
+
+;
+
+@V 1 87 0
+SafeEnableModeChange	84	VAR	@TYP:43
+		     
+
+;
+
+@V 1 88 0
+ModeJog	85	VAR	@TYP:43
+		     
+
+;
+
+@V 1 89 0
+LocalModeJog	86	VAR	@TYP:43
+		     
+
+;
+
+@V 1 90 0
+ModeJogValid	87	VAR	@TYP:43
+		     
+
+;
+
+@V 1 91 0
+JogDoorClosed	88	VAR	@TYP:43
+		     
+
+;
+
+@V 1 93 0
+Guard1	89	VAR	@FB:81
+		     
+
+;
+
+@V 1 94 0
+Guard2	90	VAR	@FB:81
+		     
+
+;
+
+@V 1 95 0
+Guard3	91	VAR	@FB:81
+		     
+
+;
+
+@V 1 96 0
+Guard5	92	VAR	@FB:81
+		     
+
+;
+
+@V 1 97 0
+Guard6	93	VAR	@FB:81
+		     
+
+;
+
+@V 1 98 0
+Guard7	94	VAR	@FB:81
+		     
+
+;
+
+@V 1 99 0
+Guard9	95	VAR	@FB:81
+		     
+
+;
+
+@V 1 100 0
+Guard10	96	VAR	@FB:81
+		     
+
+;
+
+@V 1 101 0
+Guard11	97	VAR	@FB:81
+		     
+
+;
+
+@V 1 102 0
+Guard1Ok	98	VAR	@TYP:43
+		     
+
+;
+
+@V 1 103 0
+Guard2Ok	99	VAR	@TYP:43
+		     
+
+;
+
+@V 1 104 0
+Guard3Ok	100	VAR	@TYP:43
+		     
+
+;
+
+@V 1 105 0
+Guard5Ok	101	VAR	@TYP:43
+		     
+
+;
+
+@V 1 106 0
+Guard6Ok	102	VAR	@TYP:43
+		     
+
+;
+
+@V 1 107 0
+Guard7Ok	103	VAR	@TYP:43
+		     
+
+;
+
+@V 1 108 0
+Guard9Ok	104	VAR	@TYP:43
+		     
+
+;
+
+@V 1 109 0
+Guard10Ok	105	VAR	@TYP:43
+		     
+
+;
+
+@V 1 110 0
+Guard11Ok	106	VAR	@TYP:43
+		     
+
+;
+
+@V 1 111 0
+PresenceBay1Ok	107	VAR	@TYP:43
+		     
+
+;
+
+@V 1 112 0
+PresenceBay2Ok	108	VAR	@TYP:43
+		     
+
+;
+
+@V 1 113 0
+PresenceBay3Ok	109	VAR	@TYP:43
+		     
+
+;
+
+@V 1 114 0
+TONPresenceBay1	110	VAR	@FB:44
+		     
+
+;
+
+@V 1 115 0
+TOFPresenceBay1	111	VAR	@FB:43
+		     
+
+;
+
+@V 1 116 0
+TONPresenceBay2	112	VAR	@FB:44
+		     
+
+;
+
+@V 1 117 0
+TOFPresenceBay2	113	VAR	@FB:43
+		     
+
+;
+
+@V 1 118 0
+TONPresenceBay3	114	VAR	@FB:44
+		     
+
+;
+
+@V 1 119 0
+TOFPresenceBay3	115	VAR	@FB:43
+		     
+
+;
+
+@V 1 120 0
+Zone2Real	116	VAR	@TYP:43
+		     
+
+;
+
+@V 1 121 0
+Zone2Jog	117	VAR	@TYP:43
+		     
+
+;
+
+@V 1 122 0
+Zone3Real	118	VAR	@TYP:43
+		     
+
+;
+
+@V 1 123 0
+Zone3Jog	119	VAR	@TYP:43
+		     
+
+;
+
+@V 1 124 0
+Zone4Real	120	VAR	@TYP:43
+		     
+
+;
+
+@V 1 125 0
+Zone4Jog	121	VAR	@TYP:43
+		     
+
+;
+
+@V 1 126 0
+Zone5Real	122	VAR	@TYP:43
+		     
+
+;
+
+@V 1 127 0
+Zone5Jog	123	VAR	@TYP:43
+		     
+
+;
+
+@V 1 128 0
+Zone6Real	124	VAR	@TYP:43
+		     
+
+;
+
+@V 1 129 0
+Zone6Jog	125	VAR	@TYP:43
+		     
+
+;
+
+@V 1 130 0
+Zone7HandlingReal	126	VAR	@TYP:43
+		     
+
+;
+
+@V 1 131 0
+Zone7IBBJog	127	VAR	@TYP:43
+		     
+
+;
+
+@V 1 132 0
+Zone7Real	128	VAR	@TYP:43
+		     
+
+;
+
+@V 1 133 0
+Zone7Jog	129	VAR	@TYP:43
+		     
+
+;
+
+@V 1 134 0
+ZonePeninsulaJog	130	VAR	@TYP:43
+		     
+
+;
+
+@V 1 135 0
+ZoneBay1Real	131	VAR	@TYP:43
+		     
+
+;
+
+@V 1 136 0
+ZoneBay2Real	132	VAR	@TYP:43
+		     
+
+;
+
+@V 1 137 0
+ZoneBay3Real	133	VAR	@TYP:43
+		     
+
+;
+
+@V 1 138 0
+ZonePeninsulaReal	134	VAR	@TYP:43
+		     
+
+;
+
+@V 1 139 0
+RealGuardsOk	135	VAR	@TYP:43
+		     
+
+;
+
+@V 1 140 0
+JogGuardsOk	136	VAR	@TYP:43
+		     
+
+;
+
+@V 1 141 0
+BayUnlockReady	137	VAR	@TYP:43
+		     
+
+;
+
+@V 1 142 0
+TONOP4_5	138	VAR	@FB:21
+		     
+
+;
+
+@V 1 143 0
+RSOP4_5	139	VAR	@FB:18
+		     
+
+;
+
+@V 1 145 0
+MotionIsSafeEmgy	140	VAR	@TYP:43
+		     
+
+;
+
+@V 1 146 0
+MotionIsSafeUnlock	141	VAR	@TYP:43
+		     
+
+;
+
+@V 1 147 0
+MotionIsEnabled	142	VAR	@TYP:1
+		     
+
+;
+
+@V 1 148 0
+MotionIsStandstill	143	VAR	@TYP:43
+		     
+
+;
+
+@V 1 149 0
+LocalEnableMotion	144	VAR	@TYP:43
+		     
+
+;
+
+@V 1 150 0
+JogCmdDelayed	145	VAR	@TYP:43
+		     
+
+;
+
+@V 1 151 0
+TOF_JogCmd	146	VAR	@FB:43
+		     
+
+;
+
+@V 1 152 0
+AxisSafeState	147	VAR	@TYP:43
+		     
+
+;
+
+@V 1 154 0
+OPT_Un_Worm	148	VAR	@TYP:1
+		     
+
+;
+
+@V 1 155 0
+OPT_Un_Worm2	149	VAR	@TYP:1
+		     
+
+;
+
+@V 1 156 0
+OPT_Un_Star2In	150	VAR	@TYP:1
+		     
+
+;
+
+@V 1 157 0
+OPT_Un_Star2Out	151	VAR	@TYP:1
+		     
+
+;
+
+@V 1 158 0
+OPT_Un_Belt	152	VAR	@TYP:1
+		     
+
+;
+
+@V 1 159 0
+OPT_Un_WormOut	153	VAR	@TYP:1
+		     
+
+;
+
+@V 1 161 0
+TONXchgEmgyBay1	154	VAR	@FB:21
+		     
+
+;
+
+@V 1 162 0
+TONXchgEmgyBay2	155	VAR	@FB:21
+		     
+
+;
+
+@V 1 163 0
+TONXchgEmgyBay3	156	VAR	@FB:21
+		     
+
+;
+
+@V 1 164 0
+TONXchgEmgyBay4	157	VAR	@FB:21
+		     
+
+;
+
+@V 1 165 0
+TONXchgEmgyBay5	158	VAR	@FB:21
+		     
+
+;
+
+@V 1 166 0
+TONXchgDoors	159	VAR	@FB:21
+		     
+
+;
+
+@V 1 167 0
+TONXchgUnlockReady	160	VAR	@FB:21
+		     
+
+;
+
+@V 1 169 0
+HanHm_Emergency	161	VAR	@TYP:43
+		     
+
+;
+
+@V 1 170 0
+HanHm_Doors	162	VAR	@TYP:43
+		     
+
+;
+
+@V 1 172 0
+HanPen_Emergency	163	VAR	@TYP:43
+		     
+
+;
+
+@V 1 173 0
+HanPen_Spare02	164	VAR	@TYP:43
+		     
+
+;
+
+@V 1 174 0
+HanPen_Spare03	165	VAR	@TYP:43
+		     
+
+;
+
+@V 1 175 0
+HanPen_Spare04	166	VAR	@TYP:43
+		     
+
+;
+
+@V 1 176 0
+HanPen_Spare05	167	VAR	@TYP:43
+		     
+
+;
+
+@V 1 177 0
+HanPen_Spare06	168	VAR	@TYP:43
+		     
+
+;
+
+@V 1 178 0
+HanPen_Spare07	169	VAR	@TYP:43
+		     
+
+;
+
+@V 1 179 0
+HanPen_Spare08	170	VAR	@TYP:43
+		     
+
+;
+
+@V 1 180 0
+PenHan_Emergency	171	VAR	@TYP:43
+		     
+
+;
+
+@V 1 181 0
+PenHan_Door	172	VAR	@TYP:43
+		     
+
+;
+
+@V 1 182 0
+PenHan_Spare03	173	VAR	@TYP:43
+		     
+
+;
+
+@V 1 183 0
+PenHan_Spare04	174	VAR	@TYP:43
+		     
+
+;
+
+@V 1 184 0
+PenHan_Spare05	175	VAR	@TYP:43
+		     
+
+;
+
+@V 1 185 0
+PenHan_Spare06	176	VAR	@TYP:43
+		     
+
+;
+
+@V 1 186 0
+PenHan_Spare07	177	VAR	@TYP:43
+		     
+
+;
+
+@V 1 187 0
+PenHan_Spare08	178	VAR	@TYP:43
+		     
+
+;
+
+@V 1 189 0
+SAFE_MC_AxCarousel	179	VAR	@FB:82
+		     
+
+;
+
+@V 1 190 0
+AxCarousel_StandStill	180	VAR	@TYP:43
+		     
+@TYP:43# 1
+;
+
+@V 1 191 0
+AxCarousel_Error	181	VAR	@TYP:1
+		     
+
+;
+
+@V 1 192 0
+AxCarousel_DiagCode	182	VAR	@TYP:18
+		     
+
+;
+
+@V 1 193 0
+AxCarousel_AxisStatus	183	VAR	@TYP:19
+		     
+
+;
+
+@V 1 194 0
+AxCarousel_NotErrFunc	184	VAR	@TYP:43
+		     
+
+;
+
+@V 1 195 0
+AxCarousel_Ready	185	VAR	@TYP:1
+		     
+@TYP:1# 1
+;
+
+@V 1 196 0
+AxCarousel_Enabled	186	VAR	@TYP:1
+		     
+
+;
+
+@V 1 197 0
+AxCarousel_PowerOff	187	VAR	@TYP:43
+		     
+
+;
+
+@V 1 198 0
+AxCarousel_SafeState	188	VAR	@TYP:43
+		     
+
+;
+
+@V 1 200 0
+SAFE_MC_AxBelt	189	VAR	@FB:82
+		     
+
+;
+
+@V 1 201 0
+AxBelt_StandStill	190	VAR	@TYP:43
+		     
+@TYP:43# 1
+;
+
+@V 1 202 0
+AxBelt_Error	191	VAR	@TYP:1
+		     
+
+;
+
+@V 1 203 0
+AxBelt_DiagCode	192	VAR	@TYP:18
+		     
+
+;
+
+@V 1 204 0
+AxBelt_AxisStatus	193	VAR	@TYP:19
+		     
+
+;
+
+@V 1 205 0
+AxBelt_NotErrFunc	194	VAR	@TYP:43
+		     
+
+;
+
+@V 1 206 0
+AxBelt_Ready	195	VAR	@TYP:1
+		     
+@TYP:1# 1
+;
+
+@V 1 207 0
+AxBelt_Enabled	196	VAR	@TYP:1
+		     
+
+;
+
+@V 1 208 0
+AxBelt_PowerOff	197	VAR	@TYP:43
+		     
+
+;
+
+@V 1 209 0
+AxBelt_SafeState	198	VAR	@TYP:43
+		     
+
+;
+
+@V 1 211 0
+SAFE_MC_AxStar1In	199	VAR	@FB:82
+		     
+
+;
+
+@V 1 212 0
+AxStar1In_StandStill	200	VAR	@TYP:43
+		     
+@TYP:43# 1
+;
+
+@V 1 213 0
+AxStar1In_Error	201	VAR	@TYP:1
+		     
+
+;
+
+@V 1 214 0
+AxStar1In_DiagCode	202	VAR	@TYP:18
+		     
+
+;
+
+@V 1 215 0
+AxStar1In_AxisStatus	203	VAR	@TYP:19
+		     
+
+;
+
+@V 1 216 0
+AxStar1In_NotErrFunc	204	VAR	@TYP:43
+		     
+
+;
+
+@V 1 217 0
+AxStar1In_Ready	205	VAR	@TYP:1
+		     
+@TYP:1# 1
+;
+
+@V 1 218 0
+AxStar1In_Enabled	206	VAR	@TYP:1
+		     
+
+;
+
+@V 1 219 0
+AxStar1In_PowerOff	207	VAR	@TYP:43
+		     
+
+;
+
+@V 1 220 0
+AxStar1In_SafeState	208	VAR	@TYP:43
+		     
+
+;
+
+@V 1 222 0
+SAFE_MC_AxStar2In	209	VAR	@FB:82
+		     
+
+;
+
+@V 1 223 0
+AxStar2In_StandStill	210	VAR	@TYP:43
+		     
+@TYP:43# 1
+;
+
+@V 1 224 0
+AxStar2In_Error	211	VAR	@TYP:1
+		     
+
+;
+
+@V 1 225 0
+AxStar2In_DiagCode	212	VAR	@TYP:18
+		     
+
+;
+
+@V 1 226 0
+AxStar2In_AxisStatus	213	VAR	@TYP:19
+		     
+
+;
+
+@V 1 227 0
+AxStar2In_NotErrFunc	214	VAR	@TYP:43
+		     
+
+;
+
+@V 1 228 0
+AxStar2In_Ready	215	VAR	@TYP:1
+		     
+@TYP:1# 1
+;
+
+@V 1 229 0
+AxStar2In_Enabled	216	VAR	@TYP:1
+		     
+
+;
+
+@V 1 230 0
+AxStar2In_PowerOff	217	VAR	@TYP:43
+		     
+
+;
+
+@V 1 231 0
+AxStar2In_SafeState	218	VAR	@TYP:43
+		     
+
+;
+
+@V 1 233 0
+SAFE_MC_AxStar1Out	219	VAR	@FB:82
+		     
+
+;
+
+@V 1 234 0
+AxStar1Out_StandStill	220	VAR	@TYP:43
+		     
+@TYP:43# 1
+;
+
+@V 1 235 0
+AxStar1Out_Error	221	VAR	@TYP:1
+		     
+
+;
+
+@V 1 236 0
+AxStar1Out_DiagCode	222	VAR	@TYP:18
+		     
+
+;
+
+@V 1 237 0
+AxStar1Out_AxisStatus	223	VAR	@TYP:19
+		     
+
+;
+
+@V 1 238 0
+AxStar1Out_NotErrFunc	224	VAR	@TYP:43
+		     
+
+;
+
+@V 1 239 0
+AxStar1Out_Ready	225	VAR	@TYP:1
+		     
+@TYP:1# 1
+;
+
+@V 1 240 0
+AxStar1Out_Enabled	226	VAR	@TYP:1
+		     
+
+;
+
+@V 1 241 0
+AxStar1Out_PowerOff	227	VAR	@TYP:43
+		     
+
+;
+
+@V 1 242 0
+AxStar1Out_SafeState	228	VAR	@TYP:43
+		     
+
+;
+
+@V 1 244 0
+SAFE_MC_AxStar2Out	229	VAR	@FB:82
+		     
+
+;
+
+@V 1 245 0
+AxStar2Out_StandStill	230	VAR	@TYP:43
+		     
+@TYP:43# 1
+;
+
+@V 1 246 0
+AxStar2Out_Error	231	VAR	@TYP:1
+		     
+
+;
+
+@V 1 247 0
+AxStar2Out_DiagCode	232	VAR	@TYP:18
+		     
+
+;
+
+@V 1 248 0
+AxStar2Out_AxisStatus	233	VAR	@TYP:19
+		     
+
+;
+
+@V 1 249 0
+AxStar2Out_NotErrFunc	234	VAR	@TYP:43
+		     
+
+;
+
+@V 1 250 0
+AxStar2Out_Ready	235	VAR	@TYP:1
+		     
+@TYP:1# 1
+;
+
+@V 1 251 0
+AxStar2Out_Enabled	236	VAR	@TYP:1
+		     
+
+;
+
+@V 1 252 0
+AxStar2Out_PowerOff	237	VAR	@TYP:43
+		     
+
+;
+
+@V 1 253 0
+AxStar2Out_SafeState	238	VAR	@TYP:43
+		     
+
+;
+
+@V 1 255 0
+SAFE_MC_AxWorm	239	VAR	@FB:82
+		     
+
+;
+
+@V 1 256 0
+AxWorm_StandStill	240	VAR	@TYP:43
+		     
+@TYP:43# 1
+;
+
+@V 1 257 0
+AxWorm_Error	241	VAR	@TYP:1
+		     
+
+;
+
+@V 1 258 0
+AxWorm_DiagCode	242	VAR	@TYP:18
+		     
+
+;
+
+@V 1 259 0
+AxWorm_AxisStatus	243	VAR	@TYP:19
+		     
+
+;
+
+@V 1 260 0
+AxWorm_NotErrFunc	244	VAR	@TYP:43
+		     
+
+;
+
+@V 1 261 0
+AxWorm_Ready	245	VAR	@TYP:1
+		     
+@TYP:1# 1
+;
+
+@V 1 262 0
+AxWorm_Enabled	246	VAR	@TYP:1
+		     
+
+;
+
+@V 1 263 0
+AxWorm_PowerOff	247	VAR	@TYP:43
+		     
+
+;
+
+@V 1 264 0
+AxWorm_SafeState	248	VAR	@TYP:43
+		     
+
+;
+
+@V 1 266 0
+SAFE_MC_AxWorm2	249	VAR	@FB:82
+		     
+
+;
+
+@V 1 267 0
+AxWorm2_StandStill	250	VAR	@TYP:43
+		     
+@TYP:43# 1
+;
+
+@V 1 268 0
+AxWorm2_Error	251	VAR	@TYP:1
+		     
+
+;
+
+@V 1 269 0
+AxWorm2_DiagCode	252	VAR	@TYP:18
+		     
+
+;
+
+@V 1 270 0
+AxWorm2_AxisStatus	253	VAR	@TYP:19
+		     
+
+;
+
+@V 1 271 0
+AxWorm2_NotErrFunc	254	VAR	@TYP:43
+		     
+
+;
+
+@V 1 272 0
+AxWorm2_Ready	255	VAR	@TYP:1
+		     
+@TYP:1# 1
+;
+
+@V 1 273 0
+AxWorm2_Enabled	256	VAR	@TYP:1
+		     
+
+;
+
+@V 1 274 0
+AxWorm2_PowerOff	257	VAR	@TYP:43
+		     
+
+;
+
+@V 1 275 0
+AxWorm2_SafeState	258	VAR	@TYP:43
+		     
+
+;
+
+@V 1 277 0
+SAFE_MC_AxWormOut	259	VAR	@FB:82
+		     
+
+;
+
+@V 1 278 0
+AxWormOut_StandStill	260	VAR	@TYP:43
+		     
+@TYP:43# 1
+;
+
+@V 1 279 0
+AxWormOut_Error	261	VAR	@TYP:1
+		     
+
+;
+
+@V 1 280 0
+AxWormOut_DiagCode	262	VAR	@TYP:18
+		     
+
+;
+
+@V 1 281 0
+AxWormOut_AxisStatus	263	VAR	@TYP:19
+		     
+
+;
+
+@V 1 282 0
+AxWormOut_NotErrFunc	264	VAR	@TYP:43
+		     
+
+;
+
+@V 1 283 0
+AxWormOut_Ready	265	VAR	@TYP:1
+		     
+@TYP:1# 1
+;
+
+@V 1 284 0
+AxWormOut_Enabled	266	VAR	@TYP:1
+		     
+
+;
+
+@V 1 285 0
+AxWormOut_PowerOff	267	VAR	@TYP:43
+		     
+
+;
+
+@V 1 286 0
+AxWormOut_SafeState	268	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@12	269	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@63	270	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@64	271	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@65	272	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@66	273	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@321	274	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@71	275	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@72	276	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@73	277	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@184	278	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@185	279	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@187	280	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@312	281	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@313	282	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@315	283	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@331	284	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@174	285	VAR	@TYP:43
+		     
+
+;
+
+
+__Code@@176	286	VAR	@TYP:43
+		     
+
+;
+
+
+__Emergency@@189	287	VAR	@TYP:43
+		     
+
+;
+
+
+__Emergency@@190	288	VAR	@TYP:43
+		     
+
+;
+
+
+__Emergency@@192	289	VAR	@TYP:43
+		     
+
+;
+
+
+__Emergency@@193	290	VAR	@TYP:43
+		     
+
+;
+
+
+__Emergency@@194	291	VAR	@TYP:43
+		     
+
+;
+
+@V 4 191 0
+__Emergency@@191	292	VAR	@TYP:43
+		     
+
+;
+
+
+__Doors@@560	293	VAR	@TYP:43
+		     
+
+;
+
+
+__Doors@@426	294	VAR	@TYP:1
+		     
+
+;
+
+@V 6 427 0
+__Doors@@427	295	VAR	@TYP:43
+		     
+
+;
+
+
+__Motion@@80	296	VAR	@TYP:43
+		     
+
+;
+
+
+__ExchangeOut@@405	297	VAR	@TYP:43
+		     
+
+;
+
+
+__ExchangeOut@@463	298	VAR	@TYP:43
+		     
+
+;
+
+
+__ExchangeOut@@456	299	VAR	@TYP:43
+		     
+
+;
+

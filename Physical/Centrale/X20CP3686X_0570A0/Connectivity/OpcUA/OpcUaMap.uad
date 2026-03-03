@@ -1,0 +1,912 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<OpcUaSource FileVersion="7" ArVersion="G4.90">
+  <Aliases>
+    <ACLAliases />
+    <EURangeViolationAliases />
+    <EURangesAliases />
+    <EngineeringUnitAliases />
+  </Aliases>
+  <DefaultView>
+    <Module Name="&lt;Default&gt;">
+      <GlobalVariables>
+        <Variable Name="VAR_EIT" MinimumSamplingInterval="Timer7">
+          <Variable Name="Version" MinimumSamplingInterval="Timer7" />
+          <Variable Name="Reason" MinimumSamplingInterval="Timer7" />
+          <Variable Name="StopBit" MinimumSamplingInterval="Timer7" />
+          <Variable Name="ProductionSpeed" MinimumSamplingInterval="Timer7" />
+          <Variable Name="SetSpeed" MinimumSamplingInterval="Timer7" />
+          <Variable Name="UnitPerCount" MinimumSamplingInterval="Timer7" />
+          <Variable Name="SKU" MinimumSamplingInterval="Timer7" />
+          <Variable Name="RecipeName" MinimumSamplingInterval="Timer7" />
+          <Variable Name="OperatorPresence" MinimumSamplingInterval="Timer7" />
+          <Variable Name="MachineStatus" MinimumSamplingInterval="Timer7" />
+          <Variable Name="Format" MinimumSamplingInterval="Timer7" />
+          <Variable Name="Count" MinimumSamplingInterval="Timer7">
+            <Variable Name="BottleOut" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectManually" MinimumSamplingInterval="Timer7" />
+            <Variable Name="InfeedCount" MinimumSamplingInterval="Timer7" />
+            <Variable Name="LabelMiss" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectForProcess" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectForQuality" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectedReject1" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectedReject2" MinimumSamplingInterval="Timer7" />
+            <Variable Name="LSEjectedForFault" MinimumSamplingInterval="Timer7" />
+            <Variable Name="PowerMeter" MinimumSamplingInterval="Timer7" />
+            <Variable Name="FlowMeter" MinimumSamplingInterval="Timer7" />
+          </Variable>
+          <Variable Name="Measure" MinimumSamplingInterval="Timer7">
+            <Variable Name="PressureInfeed" MinimumSamplingInterval="Timer7" />
+            <Variable Name="PowerMeter" MinimumSamplingInterval="Timer7" />
+            <Variable Name="FlowMeter" MinimumSamplingInterval="Timer7" />
+          </Variable>
+          <Variable Name="CountV2" MinimumSamplingInterval="Timer7">
+            <Variable Name="BottleOut" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectManually" MinimumSamplingInterval="Timer7" />
+            <Variable Name="InfeedCount" MinimumSamplingInterval="Timer7" />
+            <Variable Name="LabelMiss" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectForProcess" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectForQuality" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectedReject1" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectedReject2" MinimumSamplingInterval="Timer7" />
+            <Variable Name="LSEjectedForFault" MinimumSamplingInterval="Timer7" />
+            <Variable Name="PowerMeter" MinimumSamplingInterval="Timer7" />
+            <Variable Name="FlowMeter" MinimumSamplingInterval="Timer7" />
+          </Variable>
+        </Variable>
+        <Variable Name="VAR_PackMLv30" MinimumSamplingInterval="Timer7">
+          <Variable Name="Status" MinimumSamplingInterval="Timer7">
+            <Variable Name="UnitModeCurrent" MinimumSamplingInterval="Timer7" />
+            <Variable Name="StateCurrent" MinimumSamplingInterval="Timer7" />
+          </Variable>
+          <Variable Name="Command" MinimumSamplingInterval="Timer7">
+            <Variable Name="New_Member" MinimumSamplingInterval="Timer7" />
+          </Variable>
+          <Variable Name="Admin" MinimumSamplingInterval="Timer7">
+            <Variable Name="Alarm" MinimumSamplingInterval="Timer7">
+              <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Managed" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Set" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Active" MinimumSamplingInterval="Timer7" />
+              <Variable Name="HmiGlobal" MinimumSamplingInterval="Timer7" />
+              <Variable Name="HmiLocal" MinimumSamplingInterval="Timer7" />
+              <Variable Name="AutoLatch" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Abort" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Stop" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Hold" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Suspend" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Complete" MinimumSamplingInterval="Timer7" />
+              <Variable Name="QuickRamp" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Blue" MinimumSamplingInterval="Timer7" />
+              <Variable Name="AcousticSignal" MinimumSamplingInterval="Timer7" />
+              <Variable Name="AlwaysDisplayed" MinimumSamplingInterval="Timer7" />
+              <Variable Name="QueueWeight" MinimumSamplingInterval="Timer7" />
+            </Variable>
+          </Variable>
+        </Variable>
+        <Variable Name="VAR_PML" MinimumSamplingInterval="Timer7">
+          <Variable Name="Command" MinimumSamplingInterval="Timer7">
+            <Variable Name="UnitMode" MinimumSamplingInterval="Timer7" />
+            <Variable Name="UnitModeChangeRequest" MinimumSamplingInterval="Timer7" />
+            <Variable Name="MachSpeed" MinimumSamplingInterval="Timer7" />
+            <Variable Name="CntrlCmd" MinimumSamplingInterval="Timer7" />
+            <Variable Name="CmdChangeRequest" MinimumSamplingInterval="Timer7" />
+          </Variable>
+          <Variable Name="Status" MinimumSamplingInterval="Timer7">
+            <Variable Name="UnitModeCurrent" MinimumSamplingInterval="Timer7" />
+            <Variable Name="StateCurrent" MinimumSamplingInterval="Timer7" />
+            <Variable Name="MachSpeed" MinimumSamplingInterval="Timer7" />
+            <Variable Name="EquipmentInterlock" MinimumSamplingInterval="Timer7">
+              <Variable Name="Blocked" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Starved" MinimumSamplingInterval="Timer7" />
+            </Variable>
+            <Variable Name="Product" EnableArrayElements="True">
+              <Variable Name="Product[1]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ProductID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="ProcessVariables" EnableArrayElements="True" MinimumSamplingInterval="Timer7">
+                  <Variable Name="ProcessVariables[1]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[2]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[3]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[4]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[5]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[6]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[7]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[8]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[9]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[10]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[11]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[12]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[13]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[14]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[15]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[16]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[17]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[18]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[19]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[20]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[21]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[22]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[23]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[24]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[25]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[26]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[27]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[28]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[29]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[30]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                  <Variable Name="ProcessVariables[31]" MinimumSamplingInterval="Timer7">
+                    <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+                    <Variable Name="ValueString" MinimumSamplingInterval="Timer7" />
+                  </Variable>
+                </Variable>
+              </Variable>
+            </Variable>
+            <Variable Name="CurMachSpeed" MinimumSamplingInterval="Timer7" />
+            <Variable Name="Parameter" MinimumSamplingInterval="Timer7" />
+          </Variable>
+          <Variable Name="Admin" MinimumSamplingInterval="Timer7">
+            <Variable Name="Parameter" EnableArrayElements="True">
+              <Variable Name="Parameter[1]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="Parameter[2]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="Parameter[3]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="Parameter[4]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="Parameter[5]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="Parameter[6]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="Parameter[7]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="Parameter[8]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="Parameter[9]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="Parameter[10]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+              </Variable>
+            </Variable>
+            <Variable Name="StopReason" MinimumSamplingInterval="Timer7">
+              <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Value" MinimumSamplingInterval="Timer7" />
+            </Variable>
+            <Variable Name="ProdConsumedCount" EnableArrayElements="True">
+              <Variable Name="ProdConsumedCount[1]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdConsumedCount[2]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdConsumedCount[3]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdConsumedCount[4]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdConsumedCount[5]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdConsumedCount[6]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdConsumedCount[7]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdConsumedCount[8]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdConsumedCount[9]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdConsumedCount[10]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+            </Variable>
+            <Variable Name="ProdProcessedCount" EnableArrayElements="True">
+              <Variable Name="ProdProcessedCount[1]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdProcessedCount[2]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdProcessedCount[3]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdProcessedCount[4]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdProcessedCount[5]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdProcessedCount[6]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdProcessedCount[7]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdProcessedCount[8]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdProcessedCount[9]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdProcessedCount[10]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+            </Variable>
+            <Variable Name="ProdDefectiveCount" EnableArrayElements="True">
+              <Variable Name="ProdDefectiveCount[1]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdDefectiveCount[2]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdDefectiveCount[3]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdDefectiveCount[4]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdDefectiveCount[5]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdDefectiveCount[6]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdDefectiveCount[7]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdDefectiveCount[8]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdDefectiveCount[9]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="ProdDefectiveCount[10]" MinimumSamplingInterval="Timer7">
+                <Variable Name="ID" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Name" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Unit" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Count" MinimumSamplingInterval="Timer7" />
+                <Variable Name="AccCount" MinimumSamplingInterval="Timer7" />
+              </Variable>
+            </Variable>
+            <Variable Name="ModeCumulativeTime" MinimumSamplingInterval="Timer7" />
+            <Variable Name="StateCumulativeTime" MinimumSamplingInterval="Timer7" />
+          </Variable>
+        </Variable>
+        <Variable Name="VAR_WS" MinimumSamplingInterval="Timer7">
+          <Variable Name="CurMode" MinimumSamplingInterval="Timer7" />
+          <Variable Name="CurProg" MinimumSamplingInterval="Timer7" />
+          <Variable Name="CurState" MinimumSamplingInterval="Timer7" />
+          <Variable Name="NoticeOfFailure" MinimumSamplingInterval="Timer7" />
+          <Variable Name="SetMachSpeed" MinimumSamplingInterval="Timer7" />
+          <Variable Name="CurMachSpeed" MinimumSamplingInterval="Timer7" />
+          <Variable Name="Count" MinimumSamplingInterval="Timer7">
+            <Variable Name="BottleOut" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectManually" MinimumSamplingInterval="Timer7" />
+            <Variable Name="InfeedCount" MinimumSamplingInterval="Timer7" />
+            <Variable Name="LabelMiss" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectForProcess" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectForQuality" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectedReject1" MinimumSamplingInterval="Timer7" />
+            <Variable Name="BottleEjectedReject2" MinimumSamplingInterval="Timer7" />
+            <Variable Name="LSEjectedForFault" MinimumSamplingInterval="Timer7" />
+            <Variable Name="PowerMeter" MinimumSamplingInterval="Timer7" />
+            <Variable Name="FlowMeter" MinimumSamplingInterval="Timer7" />
+          </Variable>
+          <Variable Name="Measure" MinimumSamplingInterval="Timer7">
+            <Variable Name="PressureInfeed" MinimumSamplingInterval="Timer7" />
+            <Variable Name="PowerMeter" MinimumSamplingInterval="Timer7" />
+            <Variable Name="FlowMeter" MinimumSamplingInterval="Timer7" />
+          </Variable>
+        </Variable>
+      </GlobalVariables>
+      <Task Name="MotorData">
+        <Variable Name="MotorDataHandling" MinimumSamplingInterval="Timer7">
+          <Variable Name="Motor" EnableArrayElements="True" MinimumSamplingInterval="Timer7">
+            <Variable Name="Motor[22]" MinimumSamplingInterval="Timer7">
+              <Variable Name="ModName" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ModNumber" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Torque" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePercent" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorqueMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="CF" MinimumSamplingInterval="Timer7" />
+              <Variable Name="MotorTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="EncoderTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="OutputPower" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagError" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorPeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="HardwareInfo" MinimumSamplingInterval="Timer7">
+                <Variable Name="Drive" MinimumSamplingInterval="Timer7">
+                  <Variable Name="ModelNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="SerialNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="Revision" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="MissionTimeEndDate" MinimumSamplingInterval="Timer7" />
+                </Variable>
+                <Variable Name="Card" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Motor" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="JunctionTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ActualSpeed" MinimumSamplingInterval="Timer7" />
+            </Variable>
+            <Variable Name="Motor[23]" MinimumSamplingInterval="Timer7">
+              <Variable Name="ModName" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ModNumber" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Torque" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePercent" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorqueMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="CF" MinimumSamplingInterval="Timer7" />
+              <Variable Name="MotorTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="EncoderTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="OutputPower" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagError" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorPeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="HardwareInfo" MinimumSamplingInterval="Timer7">
+                <Variable Name="Drive" MinimumSamplingInterval="Timer7">
+                  <Variable Name="ModelNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="SerialNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="Revision" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="MissionTimeEndDate" MinimumSamplingInterval="Timer7" />
+                </Variable>
+                <Variable Name="Card" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Motor" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="JunctionTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ActualSpeed" MinimumSamplingInterval="Timer7" />
+            </Variable>
+            <Variable Name="Motor[2]" MinimumSamplingInterval="Timer7">
+              <Variable Name="ModName" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ModNumber" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Torque" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePercent" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorqueMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="CF" MinimumSamplingInterval="Timer7" />
+              <Variable Name="MotorTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="EncoderTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="OutputPower" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagError" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorPeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="HardwareInfo" MinimumSamplingInterval="Timer7">
+                <Variable Name="Drive" MinimumSamplingInterval="Timer7">
+                  <Variable Name="ModelNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="SerialNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="Revision" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="MissionTimeEndDate" MinimumSamplingInterval="Timer7" />
+                </Variable>
+                <Variable Name="Card" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Motor" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="JunctionTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ActualSpeed" MinimumSamplingInterval="Timer7" />
+            </Variable>
+            <Variable Name="Motor[3]" MinimumSamplingInterval="Timer7">
+              <Variable Name="ModName" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ModNumber" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Torque" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePercent" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorqueMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="CF" MinimumSamplingInterval="Timer7" />
+              <Variable Name="MotorTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="EncoderTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="OutputPower" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagError" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorPeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="HardwareInfo" MinimumSamplingInterval="Timer7">
+                <Variable Name="Drive" MinimumSamplingInterval="Timer7">
+                  <Variable Name="ModelNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="SerialNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="Revision" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="MissionTimeEndDate" MinimumSamplingInterval="Timer7" />
+                </Variable>
+                <Variable Name="Card" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Motor" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="JunctionTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ActualSpeed" MinimumSamplingInterval="Timer7" />
+            </Variable>
+            <Variable Name="Motor[4]" MinimumSamplingInterval="Timer7">
+              <Variable Name="ModName" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ModNumber" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Torque" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePercent" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorqueMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="CF" MinimumSamplingInterval="Timer7" />
+              <Variable Name="MotorTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="EncoderTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="OutputPower" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagError" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorPeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="HardwareInfo" MinimumSamplingInterval="Timer7">
+                <Variable Name="Drive" MinimumSamplingInterval="Timer7">
+                  <Variable Name="ModelNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="SerialNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="Revision" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="MissionTimeEndDate" MinimumSamplingInterval="Timer7" />
+                </Variable>
+                <Variable Name="Card" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Motor" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="JunctionTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ActualSpeed" MinimumSamplingInterval="Timer7" />
+            </Variable>
+            <Variable Name="Motor[5]" MinimumSamplingInterval="Timer7">
+              <Variable Name="ModName" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ModNumber" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Torque" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePercent" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorqueMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="CF" MinimumSamplingInterval="Timer7" />
+              <Variable Name="MotorTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="EncoderTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="OutputPower" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagError" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorPeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="HardwareInfo" MinimumSamplingInterval="Timer7">
+                <Variable Name="Drive" MinimumSamplingInterval="Timer7">
+                  <Variable Name="ModelNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="SerialNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="Revision" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="MissionTimeEndDate" MinimumSamplingInterval="Timer7" />
+                </Variable>
+                <Variable Name="Card" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Motor" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="JunctionTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ActualSpeed" MinimumSamplingInterval="Timer7" />
+            </Variable>
+            <Variable Name="Motor[6]" MinimumSamplingInterval="Timer7">
+              <Variable Name="ModName" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ModNumber" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Torque" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePercent" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorqueMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="CF" MinimumSamplingInterval="Timer7" />
+              <Variable Name="MotorTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="EncoderTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="OutputPower" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagError" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorPeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="HardwareInfo" MinimumSamplingInterval="Timer7">
+                <Variable Name="Drive" MinimumSamplingInterval="Timer7">
+                  <Variable Name="ModelNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="SerialNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="Revision" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="MissionTimeEndDate" MinimumSamplingInterval="Timer7" />
+                </Variable>
+                <Variable Name="Card" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Motor" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="JunctionTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ActualSpeed" MinimumSamplingInterval="Timer7" />
+            </Variable>
+            <Variable Name="Motor[7]" MinimumSamplingInterval="Timer7">
+              <Variable Name="ModName" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ModNumber" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Torque" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePercent" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorqueMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="CF" MinimumSamplingInterval="Timer7" />
+              <Variable Name="MotorTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="EncoderTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="OutputPower" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagError" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorPeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="HardwareInfo" MinimumSamplingInterval="Timer7">
+                <Variable Name="Drive" MinimumSamplingInterval="Timer7">
+                  <Variable Name="ModelNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="SerialNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="Revision" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="MissionTimeEndDate" MinimumSamplingInterval="Timer7" />
+                </Variable>
+                <Variable Name="Card" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Motor" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="JunctionTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ActualSpeed" MinimumSamplingInterval="Timer7" />
+            </Variable>
+            <Variable Name="Motor[8]" MinimumSamplingInterval="Timer7">
+              <Variable Name="ModName" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ModNumber" MinimumSamplingInterval="Timer7" />
+              <Variable Name="Torque" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePercent" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorqueMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="TorquePeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="CF" MinimumSamplingInterval="Timer7" />
+              <Variable Name="MotorTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="EncoderTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="OutputPower" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagError" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorMeanRMS" MinimumSamplingInterval="Timer7" />
+              <Variable Name="LagErrorPeak" MinimumSamplingInterval="Timer7" />
+              <Variable Name="HardwareInfo" MinimumSamplingInterval="Timer7">
+                <Variable Name="Drive" MinimumSamplingInterval="Timer7">
+                  <Variable Name="ModelNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="SerialNumber" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="Revision" MinimumSamplingInterval="Timer7" />
+                  <Variable Name="MissionTimeEndDate" MinimumSamplingInterval="Timer7" />
+                </Variable>
+                <Variable Name="Card" MinimumSamplingInterval="Timer7" />
+                <Variable Name="Motor" MinimumSamplingInterval="Timer7" />
+              </Variable>
+              <Variable Name="JunctionTemperature" MinimumSamplingInterval="Timer7" />
+              <Variable Name="ActualSpeed" MinimumSamplingInterval="Timer7" />
+            </Variable>
+          </Variable>
+          <Variable Name="PowerSupplyEnergy" MinimumSamplingInterval="Timer7">
+            <Variable Name="IntervalNumber" MinimumSamplingInterval="Timer7" />
+            <Variable Name="IntervalDuration" MinimumSamplingInterval="Timer7" />
+            <Variable Name="AverageActivePower" MinimumSamplingInterval="Timer7" />
+            <Variable Name="AverageReactivePower" MinimumSamplingInterval="Timer7" />
+            <Variable Name="MaximumActivePower" MinimumSamplingInterval="Timer7" />
+            <Variable Name="MinimalActivePower" MinimumSamplingInterval="Timer7" />
+            <Variable Name="ConsumedEnergy" MinimumSamplingInterval="Timer7" />
+            <Variable Name="RegeneratedEnergy" MinimumSamplingInterval="Timer7" />
+            <Variable Name="EnergyBalance" MinimumSamplingInterval="Timer7" />
+            <Variable Name="Reserve1" MinimumSamplingInterval="Timer7" />
+            <Variable Name="Reserve2" MinimumSamplingInterval="Timer7" />
+            <Variable Name="Reserve3" MinimumSamplingInterval="Timer7" />
+            <Variable Name="Reserve4" MinimumSamplingInterval="Timer7" />
+            <Variable Name="Reserve5" MinimumSamplingInterval="Timer7" />
+          </Variable>
+        </Variable>
+      </Task>
+    </Module>
+  </DefaultView>
+</OpcUaSource>

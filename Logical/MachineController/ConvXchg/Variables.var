@@ -1,0 +1,49 @@
+(*TCP IP - partner 1*)
+VAR
+	TcpIp1 : TCP_COM; (*Function block used for the TCP IP communication*)
+	Tcp1ConvIn : t_TcpInConv; (*Exchange structure for conveyor*)
+	Tcp1ConvOut : t_TcpOutConv; (*Exchange structure for conveyor*)
+END_VAR
+(*TCP IP - partner 2*)
+VAR
+	TcpIp2 : TCP_COM; (*Function block used for the TCP IP communication*)
+	Tcp2ConvIn : t_TcpInConv; (*Exchange structure for conveyor*)
+	Tcp2ConvOut : t_TcpOutConv; (*Exchange structure for conveyor*)
+END_VAR
+(*Ethernet IP*)
+VAR
+	EthIpComm : ETHIP_COM; (*Ethernet IP communication Function Block*)
+	EthIpReset : BOOL; (*Reset communication command*)
+	EthIpConvOut : ARRAY[0..4] OF INT; (*Data from B&R to AB*)
+	EthIpConvIn : ARRAY[0..4] OF INT; (*Data from AB to B&R*)
+END_VAR
+(*Variables*)
+VAR
+	ExchangeLifeBit : Blinker; (*Life bit conveyor*)
+	TOF_LifeError1 : TOF; (*Delay for life bit check with partner 1*)
+	TOF_LifeError2 : TOF; (*Delay for life bit check with partner 2*)
+	RF_LifeBit1 : RF_TRIG; (*Life bit change pulse - 1*)
+	RF_LifeBit2 : RF_TRIG; (*Life bit change pulse - 2*)
+END_VAR
+(*Get Ip adress - Subnet - Gateway*)
+VAR
+	GetIp : CfgGetIPAddr; (*Function for get the IP address*)
+	GetMask : CfgGetSubnetMask; (*Function for get the mask*)
+	GetGateway : CfgGetDefaultGateway; (*Function for get the default gateway*)
+	FirstRun : BOOL := TRUE; (*First run interlock*)
+END_VAR
+(*No cabinet*)
+VAR
+	TON_GateOpen : TON;
+	TOF_GateOpen : TOF;
+	TON_TooFull : TON;
+	TOF_TooFull : TOF;
+	TON_MediumHigh : TON;
+	TOF_MediumHigh : TOF;
+	TON_LowMedium : TON;
+	TOF_LowMedium : TOF;
+	TON_MediumLow : TON;
+	TOF_MediumLow : TOF;
+	TON_HighMedium : TON;
+	TOF_HighMedium : TOF;
+END_VAR

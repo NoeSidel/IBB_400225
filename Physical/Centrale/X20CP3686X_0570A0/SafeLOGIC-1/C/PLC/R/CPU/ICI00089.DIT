@@ -1,0 +1,39 @@
+(*
+T: FUNCTION_BLOCK SF_SafeMC_Speed_BR_V1_01
+FW: YES	NO_VARIANT SF_SafeMC_Speed_BR_V1_01 SKIP_NOTHING	
+CI#: 89
+QSL: 0
+QVE: 4
+QVPC: 4
+QPar: 3
+QFBI: 0
+CIFNUM: 129
+CIFID: 2
+CIFMAJ: 1
+CIFMIN: 2
+CIFSTACK: 500
+*)
+
+S_AxisID	1	VAR_INPUT	@TYP:48
+		     
+
+;
+
+
+S_ScaledSpeed	2	VAR_OUTPUT	@TYP:48
+		     
+
+;
+
+
+S_NotErrENC	3	VAR_OUTPUT	@TYP:43
+		     
+
+;
+
+
+S_FirstRun	4	VAR	@TYP:59
+		     
+
+;
+

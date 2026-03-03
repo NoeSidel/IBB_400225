@@ -1,0 +1,70 @@
+(********************************************************************
+ * COPYRIGHT -- Microsoft
+ ********************************************************************
+ * Program: MotorizedPlates
+ * File: MotorizedPlates.var
+ * Author: Andrea Maestri
+ * Created: July 03, 2015
+ ********************************************************************
+ * Local variables of program MotorizedPlates
+ ********************************************************************)
+(*Module parameters*)
+VAR
+	ModNum : USINT; (*My own module number*)
+END_VAR
+(*Var*)
+VAR
+	Parameters : REFERENCE TO t_PlatesParameters; (*Parameters*)
+	Values : REFERENCE TO t_PlatesValues; (*Actual values*)
+	Stats : REFERENCE TO t_PlatesStats; (*Statistics*)
+	StCyclic : UINT; (*Main state machine*)
+	StControl : UINT; (*Control sequencer state*)
+	StHome : UINT; (*Home sequencer state*)
+	StPos : UINT; (*Positioning sequencer state*)
+	StAuto : UINT; (*Automatic sequencer state*)
+	StSendData : UINT; (*Send parameters and cam sequencer state*)
+	RestartReq : BOOL; (*Request module initialization*)
+	ErrorReset : BOOL; (*Send a reset to the gateway*)
+	RestartCmd : BOOL; (*Command to restart gateway*)
+	RestartMode : USINT;
+END_VAR
+(*Communication*)
+VAR
+	EplCommOk : BOOL := FALSE; (*Powerlink communication with gateway - OK*)
+	TcpCommOk : BOOL := FALSE; (*TCP/IP communication with gateway - OK*)
+	TCPIoctl : TcpIoctl; (*TCP function*)
+	TCPOpen : TcpOpen; (*TCP function*)
+	TCPClose : TcpClose; (*TCP function*)
+	TCPSend : TcpSend; (*TCP function*)
+	TCPClient : TcpClient; (*TCP function*)
+	TCPRec : TcpRecv; (*TCP function*)
+	TON_TcpTimeOut : TON; (*TON timeout of the communication*)
+	TcpLingerOpt : tcpLINGER_typ; (*TCP function*)
+	GatewayAck : UDINT; (*Data from gateway - acknowledge*)
+	StCom : t_MPlatesComState; (*Communication internal state*)
+	CommErrorState : t_MPlatesComState; (*State that raised an error*)
+	TcpEnable : BOOL; (*Enable TCP/IP communication with gateway*)
+	CommDone : BOOL; (*Command done*)
+	CommIdle : BOOL; (*Communication state machine ready to accept commands*)
+END_VAR
+(*Command*)
+VAR
+	CmdSendCam : BOOL; (*Send cam command*)
+	CmdSendPar : BOOL; (*Send par command*)
+END_VAR
+(*Exchange data*)
+VAR
+	MPlates : t_MPlatesMain; (*Global structure plates*)
+	SysSW : t_MPlatesSysStatusWord; (*System status word*)
+	SysCW : t_MPlatesSysControlWord; (*System control word*)
+	SelPlateSW : t_MPlatesStatusWord; (*Selected plate status word*)
+	SelPlateCW : t_MPlatesControlWord; (*Selected plate control word*)
+END_VAR
+(*Error*)
+VAR
+	HomeRequired : BOOL; (*Home required*)
+	CamRequired : BOOL; (*Cam required*)
+	CalcCamCmd : BOOL; (*Calculation of the cam*)
+	Timeout : BOOL; (*Timeout during movement*)
+	i : INT;
+END_VAR

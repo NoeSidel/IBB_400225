@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.2.12.129 SP?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="Program" Language="IEC" Description="(0) - Machine Controller">MachineController</Object>
+    <Object Type="Program" Language="IEC" Description="(0) - Machine Controller File Manager">MachineFM</Object>
+    <Object Type="Program" Language="IEC" Description="Global file manager">GlobalFM</Object>
+    <Object Type="Program" Language="IEC" Description="(0) - Machine controller hmi communication">MachHmi</Object>
+    <Object Type="Program" Language="IEC" Description="Machine controller utilities">Utilities</Object>
+    <Object Type="Program" Language="IEC" Description="(0) - Machine controller fast program">MachFast</Object>
+    <Object Type="Program" Language="IEC" Description="Exchange data with conveyor">ConvXchg</Object>
+    <Object Type="Program" Language="IEC" Description="Prepare data EIT">EIT</Object>
+    <Object Type="File" Description="Package variables" Private="true">Package.var</Object>
+    <Object Type="File" Description="Package constants" Private="true">PackageConst.var</Object>
+    <Object Type="File" Private="true">IO.var</Object>
+    <Object Type="DataObject" Language="Simple" Description="Ethernet IP configuration">ETHIP</Object>
+  </Objects>
+</Package>

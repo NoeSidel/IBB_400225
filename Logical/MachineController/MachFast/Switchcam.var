@@ -1,0 +1,26 @@
+(*Read axis position*)
+VAR
+	ReadPosStep : MC_BR_ReadCyclicPosition; (*Read virtual step position*)
+	ReadPosCarousel : MC_BR_ReadCyclicPosition; (*Read carousel position*)
+	ReadPosDouble : MC_BR_ReadCyclicPosition; (*Read virtual double position*)
+	ReadPosStar1In : MC_BR_ReadCyclicPosition; (*Read star M11 position*)
+END_VAR
+(*Switchcam*)
+VAR
+	StepCam : ASMcDcsGeneralDigitalCamSwitch; (*Machine step switchcam*)
+	BottleCarouselInCam : ASMcDcsGeneralDigitalCamSwitch; (*Bottle presence at carousel infeed switchcam*)
+	BottleCarouselOutCam : ASMcDcsGeneralDigitalCamSwitch; (*Bottle presence at carousel outfeed switchcam*)
+	OldBottleCarouselInBegin : UINT; (*Bottle presence at carousel infeed switchcam - old begin value*)
+	OldBottleCarouselInEnd : UINT; (*Bottle presence at carousel infeed switchcam - old end value*)
+	OldBottleCarouselOutBegin : UINT; (*Bottle presence at carousel outfeed switchcam - old begin value*)
+	OldBottleCarouselOutEnd : UINT; (*Bottle presence at carousel outfeed switchcam - old end value*)
+	R_BottleCarouselInCam : R_TRIG; (*Bottle presence at carousel infeed switchcam - beginning pulse*)
+	F_BottleCarouselInCam : F_TRIG; (*Bottle presence at carousel infeed switchcam - end pulse*)
+	R_BottleCarouselOutCam : R_TRIG; (*Bottle presence at carousel outfeed switchcam - beginning pulse*)
+	F_BottleCarouselOutCam : F_TRIG; (*Bottle presence at carousel outfeed switchcam - end pulse*)
+END_VAR
+(*Delayed position*)
+VAR
+	DoubleStepDelay : MTBasicsTimeDelay; (*Double step delayed position*)
+	CarouselDelay : MTBasicsTimeDelay; (*Carousel delayed position*)
+END_VAR

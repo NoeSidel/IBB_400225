@@ -1,0 +1,26 @@
+(*DayOfWeek*)
+VAR CONSTANT
+	JANUARY : INT := 1;
+	FEBRUARY : INT := 2;
+	MARCH : INT := 3;
+	APRIL : INT := 4;
+	MAY : INT := 5;
+	JUNE : INT := 6;
+	JULY : INT := 7;
+	AUGUST : INT := 8;
+	SEPTEMBER : INT := 9;
+	OCTOBER : INT := 10;
+	NOVEMBER : INT := 11;
+	DECEMBER : INT := 12;
+	SATURDAY : USINT := 0;
+	SUNDAY : USINT := 1;
+	MONDAY : USINT := 2;
+	TUESDAY : USINT := 3;
+	WEDNESDAY : USINT := 4;
+	THURSDAY : USINT := 5;
+	FRIDAY : USINT := 6;
+END_VAR
+(*tokenizer, stringfy*)
+VAR CONSTANT
+	TOKENIZER_MAX_TOKEN : USINT := 4 -1; (*Maximum number of tokens*)
+END_VAR

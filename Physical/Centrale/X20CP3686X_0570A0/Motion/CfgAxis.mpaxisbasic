@@ -1,0 +1,410 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Configuration>
+  <Element ID="gBeltLink" Type="mpaxisbasic">
+    <Selector ID="AxisConfiguration" Value="AxisWithConfiguration">
+      <Property ID="AxisName" Value="Plates belt" />
+      <Group ID="Axis">
+        <Group ID="MovementLimits">
+          <Property ID="VelocityPositive" Value="22.0" />
+          <Property ID="VelocityNegative" Value="22.0" />
+          <Property ID="Acceleration" Value="22.0" />
+          <Property ID="Deceleration" Value="22.0" />
+          <Property ID="VelocityErrorStopLimitMode" Value="2" />
+        </Group>
+      </Group>
+      <Group ID="Drive">
+        <Group ID="Controller">
+          <Group ID="Position">
+            <Property ID="ProportionalGain" Value="549" />
+            <Property ID="TotalDelayTime" Value="0.0112" />
+          </Group>
+          <Group ID="Speed">
+            <Property ID="ProportionalGain" Value="23.7" />
+          </Group>
+          <Group ID="LoopFilters">
+            <Selector ID="[0]" />
+            <Selector ID="[1]" />
+            <Selector ID="[2]" />
+          </Group>
+        </Group>
+        <Group ID="StopReaction">
+          <Property ID="DriveError" Value="50" />
+        </Group>
+      </Group>
+    </Selector>
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+  <Element ID="gCarouselLink" Type="mpaxisbasic">
+    <Selector ID="AxisConfiguration" Value="AxisWithConfiguration">
+      <Property ID="AxisName" Value="Carousel" />
+      <Group ID="Axis">
+        <Group ID="MovementLimits">
+          <Property ID="VelocityPositive" Value="6600.0" />
+          <Property ID="VelocityNegative" Value="6600.0" />
+          <Property ID="Acceleration" Value="6600.0" />
+          <Property ID="Deceleration" Value="6600.0" />
+          <Property ID="PositionErrorStopLimit" Value="4.0" />
+          <Property ID="VelocityErrorStopLimitMode" Value="2" />
+        </Group>
+      </Group>
+      <Group ID="Drive">
+        <Group ID="Controller">
+          <Property ID="Mode" Value="33" />
+          <Group ID="Position">
+            <Property ID="ProportionalGain" Value="540" />
+            <Property ID="TotalDelayTime" Value="0.0140" />
+          </Group>
+          <Group ID="Speed">
+            <Property ID="ProportionalGain" Value="6.15" />
+          </Group>
+          <Group ID="FeedForward">
+            <Property ID="TorquePositive" Value="2.1" />
+            <Property ID="TorqueNegative" Value="2.1" />
+            <Property ID="SpeedTorqueFactor" Value="0.15" />
+            <Property ID="Inertia" Value="0.05" />
+          </Group>
+          <Group ID="LoopFilters">
+            <Selector ID="[0]" />
+            <Selector ID="[1]" />
+            <Selector ID="[2]" />
+          </Group>
+        </Group>
+        <Group ID="StopReaction">
+          <Property ID="DriveError" Value="50" />
+        </Group>
+      </Group>
+    </Selector>
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+  <Element ID="gPSULink" Type="mpaxisbasic">
+    <Selector ID="AxisConfiguration" Value="AxisWithConfiguration">
+      <Property ID="AxisName" Value="Power supply" />
+      <Group ID="Drive">
+        <Group ID="Controller">
+          <Group ID="LoopFilters">
+            <Selector ID="[0]" />
+            <Selector ID="[1]" />
+            <Selector ID="[2]" />
+          </Group>
+        </Group>
+      </Group>
+    </Selector>
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+  <Element ID="gStar1InLink" Type="mpaxisbasic">
+    <Selector ID="AxisConfiguration" Value="AxisWithConfiguration">
+      <Property ID="AxisName" Value="StarIn1" />
+      <Group ID="Axis">
+        <Group ID="MovementLimits">
+          <Property ID="VelocityPositive" Value="6600.0" />
+          <Property ID="VelocityNegative" Value="6600.0" />
+          <Property ID="Acceleration" Value="6600.0" />
+          <Property ID="Deceleration" Value="6600.0" />
+          <Property ID="PositionErrorStopLimit" Value="4.0" />
+          <Property ID="VelocityErrorStopLimitMode" Value="2" />
+        </Group>
+      </Group>
+      <Group ID="Drive">
+        <Group ID="Controller">
+          <Group ID="Position">
+            <Property ID="ProportionalGain" Value="650" />
+            <Property ID="TotalDelayTime" Value="0.0112" />
+          </Group>
+          <Group ID="Speed">
+            <Property ID="ProportionalGain" Value="2.50" />
+          </Group>
+          <Group ID="LoopFilters">
+            <Selector ID="[0]" />
+            <Selector ID="[1]" />
+            <Selector ID="[2]" />
+          </Group>
+        </Group>
+        <Group ID="StopReaction">
+          <Property ID="DriveError" Value="50" />
+        </Group>
+      </Group>
+    </Selector>
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+  <Element ID="gStar2InLink" Type="mpaxisbasic">
+    <Selector ID="AxisConfiguration" Value="AxisWithConfiguration">
+      <Property ID="AxisName" Value="Star2In" />
+      <Group ID="Axis">
+        <Group ID="MovementLimits">
+          <Property ID="VelocityPositive" Value="6600.0" />
+          <Property ID="VelocityNegative" Value="6600.0" />
+          <Property ID="Acceleration" Value="6600.0" />
+          <Property ID="Deceleration" Value="6600.0" />
+          <Property ID="PositionErrorStopLimit" Value="4.0" />
+          <Property ID="VelocityErrorStopLimitMode" Value="2" />
+        </Group>
+      </Group>
+      <Group ID="Drive">
+        <Group ID="Controller">
+          <Group ID="Position">
+            <Property ID="ProportionalGain" Value="650" />
+            <Property ID="TotalDelayTime" Value="0.0112" />
+          </Group>
+          <Group ID="Speed">
+            <Property ID="ProportionalGain" Value="2.50" />
+          </Group>
+          <Group ID="LoopFilters">
+            <Selector ID="[0]" />
+            <Selector ID="[1]" />
+            <Selector ID="[2]" />
+          </Group>
+        </Group>
+        <Group ID="StopReaction">
+          <Property ID="DriveError" Value="50" />
+        </Group>
+      </Group>
+    </Selector>
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+  <Element ID="gStar1OutLink" Type="mpaxisbasic">
+    <Selector ID="AxisConfiguration" Value="AxisWithConfiguration">
+      <Property ID="AxisName" Value="Star1Out" />
+      <Group ID="Axis">
+        <Group ID="MovementLimits">
+          <Property ID="VelocityPositive" Value="6600.0" />
+          <Property ID="VelocityNegative" Value="6600.0" />
+          <Property ID="Acceleration" Value="6600.0" />
+          <Property ID="Deceleration" Value="6600.0" />
+          <Property ID="PositionErrorStopLimit" Value="4.0" />
+          <Property ID="VelocityErrorStopLimitMode" Value="2" />
+        </Group>
+      </Group>
+      <Group ID="Drive">
+        <Group ID="Controller">
+          <Group ID="Position">
+            <Property ID="ProportionalGain" Value="650" />
+            <Property ID="TotalDelayTime" Value="0.0112" />
+          </Group>
+          <Group ID="Speed">
+            <Property ID="ProportionalGain" Value="2.50" />
+          </Group>
+          <Group ID="LoopFilters">
+            <Selector ID="[0]" />
+            <Selector ID="[1]" />
+            <Selector ID="[2]" />
+          </Group>
+        </Group>
+        <Group ID="StopReaction">
+          <Property ID="DriveError" Value="50" />
+        </Group>
+      </Group>
+    </Selector>
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+  <Element ID="gStar2OutLink" Type="mpaxisbasic">
+    <Selector ID="AxisConfiguration" Value="AxisWithConfiguration">
+      <Property ID="AxisName" Value="Star2Out" />
+      <Group ID="Axis">
+        <Group ID="MovementLimits">
+          <Property ID="VelocityPositive" Value="6600.0" />
+          <Property ID="VelocityNegative" Value="6600.0" />
+          <Property ID="Acceleration" Value="6600.0" />
+          <Property ID="Deceleration" Value="6600.0" />
+          <Property ID="PositionErrorStopLimit" Value="4.0" />
+          <Property ID="VelocityErrorStopLimitMode" Value="2" />
+        </Group>
+      </Group>
+      <Group ID="Drive">
+        <Group ID="Controller">
+          <Group ID="Position">
+            <Property ID="ProportionalGain" Value="650" />
+            <Property ID="TotalDelayTime" Value="0.0112" />
+          </Group>
+          <Group ID="Speed">
+            <Property ID="ProportionalGain" Value="2.50" />
+          </Group>
+          <Group ID="LoopFilters">
+            <Selector ID="[0]" />
+            <Selector ID="[1]" />
+            <Selector ID="[2]" />
+          </Group>
+        </Group>
+        <Group ID="StopReaction">
+          <Property ID="DriveError" Value="50" />
+        </Group>
+      </Group>
+    </Selector>
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+  <Element ID="gVDoubleLink" Type="mpaxisbasic">
+    <Selector ID="AxisConfiguration" Value="AxisWithConfiguration">
+      <Property ID="AxisName" Value="Virtual double" />
+      <Group ID="Axis">
+        <Group ID="MovementLimits">
+          <Property ID="VelocityPositive" Value="6600.0" />
+          <Property ID="VelocityNegative" Value="6600.0" />
+          <Property ID="Acceleration" Value="6600.0" />
+          <Property ID="Deceleration" Value="6600.0" />
+        </Group>
+      </Group>
+      <Group ID="Drive">
+        <Group ID="Controller">
+          <Group ID="Position">
+            <Property ID="TotalDelayTime" Value="0.0120" />
+          </Group>
+          <Group ID="LoopFilters">
+            <Selector ID="[0]" />
+            <Selector ID="[1]" />
+            <Selector ID="[2]" />
+          </Group>
+        </Group>
+      </Group>
+    </Selector>
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+  <Element ID="gVMasterLink" Type="mpaxisbasic">
+    <Selector ID="AxisConfiguration" Value="AxisWithConfiguration">
+      <Property ID="AxisName" Value="Virtual master" />
+      <Group ID="Axis">
+        <Group ID="MovementLimits">
+          <Property ID="VelocityPositive" Value="6600.0" />
+          <Property ID="VelocityNegative" Value="6600.0" />
+          <Property ID="Acceleration" Value="6600.0" />
+          <Property ID="Deceleration" Value="6600.0" />
+          <Property ID="JerkTime" Value="0.2" />
+        </Group>
+      </Group>
+      <Group ID="Drive">
+        <Group ID="Controller">
+          <Group ID="Position">
+            <Property ID="TotalDelayTime" Value="0.0140" />
+          </Group>
+          <Group ID="LoopFilters">
+            <Selector ID="[0]" />
+            <Selector ID="[1]" />
+            <Selector ID="[2]" />
+          </Group>
+        </Group>
+      </Group>
+    </Selector>
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+  <Element ID="gVStepLink" Type="mpaxisbasic">
+    <Selector ID="AxisConfiguration" Value="AxisWithConfiguration">
+      <Property ID="AxisName" Value="Virtual step" />
+      <Group ID="Axis">
+        <Group ID="MovementLimits">
+          <Property ID="VelocityPositive" Value="6600.0" />
+          <Property ID="VelocityNegative" Value="6600.0" />
+          <Property ID="Acceleration" Value="6600.0" />
+          <Property ID="Deceleration" Value="6600.0" />
+        </Group>
+      </Group>
+      <Group ID="Drive">
+        <Group ID="Controller">
+          <Group ID="Position">
+            <Property ID="TotalDelayTime" Value="0.0132" />
+          </Group>
+          <Group ID="LoopFilters">
+            <Selector ID="[0]" />
+            <Selector ID="[1]" />
+            <Selector ID="[2]" />
+          </Group>
+        </Group>
+      </Group>
+    </Selector>
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+  <Element ID="gWormOutLink" Type="mpaxisbasic">
+    <Selector ID="AxisConfiguration" Value="AxisWithConfiguration">
+      <Property ID="AxisName" Value="WormOut" />
+      <Group ID="Axis">
+        <Group ID="MovementLimits">
+          <Property ID="VelocityPositive" Value="6600.0" />
+          <Property ID="VelocityNegative" Value="6600.0" />
+          <Property ID="Acceleration" Value="6600.0" />
+          <Property ID="Deceleration" Value="6600.0" />
+          <Property ID="PositionErrorStopLimit" Value="4.0" />
+          <Property ID="VelocityErrorStopLimitMode" Value="2" />
+        </Group>
+      </Group>
+      <Group ID="Drive">
+        <Group ID="Controller">
+          <Group ID="Position">
+            <Property ID="ProportionalGain" Value="600" />
+            <Property ID="TotalDelayTime" Value="0.0112" />
+          </Group>
+          <Group ID="Speed">
+            <Property ID="ProportionalGain" Value="3.45" />
+          </Group>
+          <Group ID="LoopFilters">
+            <Selector ID="[0]" />
+            <Selector ID="[1]" />
+            <Selector ID="[2]" />
+          </Group>
+        </Group>
+      </Group>
+    </Selector>
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+  <Element ID="gWormLink" Type="mpaxisbasic">
+    <Selector ID="AxisConfiguration" Value="AxisWithConfiguration">
+      <Property ID="AxisName" Value="Worm" />
+      <Group ID="Axis">
+        <Group ID="MovementLimits">
+          <Property ID="VelocityPositive" Value="6600.0" />
+          <Property ID="VelocityNegative" Value="6600.0" />
+          <Property ID="Acceleration" Value="6600.0" />
+          <Property ID="Deceleration" Value="6600.0" />
+          <Property ID="PositionErrorStopLimit" Value="4.0" />
+          <Property ID="VelocityErrorStopLimitMode" Value="2" />
+        </Group>
+      </Group>
+      <Group ID="Drive">
+        <Group ID="Controller">
+          <Group ID="Position">
+            <Property ID="ProportionalGain" Value="600" />
+            <Property ID="TotalDelayTime" Value="0.0112" />
+          </Group>
+          <Group ID="Speed">
+            <Property ID="ProportionalGain" Value="3.45" />
+          </Group>
+          <Group ID="LoopFilters">
+            <Selector ID="[0]" />
+            <Selector ID="[1]" />
+            <Selector ID="[2]" />
+          </Group>
+        </Group>
+      </Group>
+    </Selector>
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+  <Element ID="gWorm2Link" Type="mpaxisbasic">
+    <Selector ID="AxisConfiguration" Value="AxisWithConfiguration">
+      <Property ID="AxisName" Value="Worm2" />
+      <Group ID="Axis">
+        <Group ID="MovementLimits">
+          <Property ID="VelocityPositive" Value="6600.0" />
+          <Property ID="VelocityNegative" Value="6600.0" />
+          <Property ID="Acceleration" Value="6600.0" />
+          <Property ID="Deceleration" Value="6600.0" />
+          <Property ID="PositionErrorStopLimit" Value="4.0" />
+          <Property ID="VelocityErrorStopLimitMode" Value="2" />
+        </Group>
+      </Group>
+      <Group ID="Drive">
+        <Group ID="Controller">
+          <Group ID="Position">
+            <Property ID="ProportionalGain" Value="600" />
+            <Property ID="TotalDelayTime" Value="0.0112" />
+          </Group>
+          <Group ID="Speed">
+            <Property ID="ProportionalGain" Value="3.45" />
+          </Group>
+          <Group ID="LoopFilters">
+            <Selector ID="[0]" />
+            <Selector ID="[1]" />
+            <Selector ID="[2]" />
+          </Group>
+        </Group>
+      </Group>
+    </Selector>
+    <Selector ID="Alarms" Value="None" />
+  </Element>
+</Configuration>

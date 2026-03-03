@@ -1,0 +1,6 @@
+VAR_CONFIG
+	Cyclic#3.::HandlingHMI.CommandBar.Conveyor.Enable AT %Q.Cyclic#3.::MCHmi.CommandBar.Conveyor.Enable; (*Insert your comment here...*)
+	Cyclic#3.::HandlingHMI.CommandBar.Conveyor.State AT %Q.Cyclic#3.::MCHmi.CommandBar.Conveyor.State; (*Insert your comment here...*)
+	Cyclic#3.::MCHmi.CommandBar.Conveyor.Cmd AT %Q.Cyclic#3.::HandlingHMI.CommandBar.Conveyor.Cmd; (*Insert your comment here...*)
+	Cyclic#3.::HandlingHMI.CommandBar.Conveyor.Present AT %Q.Cyclic#3.::MCHmi.CommandBar.Conveyor.Present; (*Insert your comment here...*)
+END_VAR

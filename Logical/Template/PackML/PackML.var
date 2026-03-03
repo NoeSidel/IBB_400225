@@ -1,0 +1,67 @@
+(********************************************************************
+ * COPYRIGHT --  
+ ********************************************************************
+ * Program: PackML_Module_Template
+ * File: PackML_Module_Template.var
+ ********************************************************************
+ * Local variables of program PackML_Module_Template
+ ********************************************************************)
+(*Var*)
+VAR
+	PackML : REFERENCE TO t_MacroModule; (*Reference to own macromodule*)
+	NextState : UDINT := ABORTED;
+	Trx : t_Transitions;
+	TrxReasonID : UDINT; (*Transition reason ID*)
+END_VAR
+VAR RETAIN
+	SavedStopReasonID : UDINT; (*Stop reason ID saved across reboot*)
+END_VAR
+VAR
+	RemoteReset : BOOL; (*Reset ack*)
+	LocalReset : BOOL;
+	SafetyRemoteReset : BOOL; (*Safety reset ack*)
+	SafetyLocalReset : BOOL;
+	i : UINT;
+	j : USINT;
+	TmrState : ARRAY[1..3,0..17] OF t_TimerStateMode; (*Timer for each PackML state of each PackML mode*)
+	TmrStateTmp : TIME; (*Temporary timer (internal use only)*)
+	TmrMode : ARRAY[1..3] OF t_TimerStateMode; (*Timer for each PackML mode*)
+	TmrModeTmp : TIME; (*Temporary timer (internal use only)*)
+	ModeCur : UDINT := MODE_AUTO; (*Current PackML mode*)
+	StateCur : UDINT := ABORTED; (*Current PackML state*)
+	OldModeCur : UDINT; (*Old PackML mode*)
+	OldStateCur : UDINT; (*Old PackML state*)
+	TON_MaskClear : TON; (*Time to ignore abort command at start of clearing*)
+	TON_MaskReset : TON; (*Time to ignore stop command at start of resetting*)
+	StMacroBoot : USINT := 0; (*Macromodule boot state machine - current state*)
+	StClearing : USINT; (*Clearing state machine - current state*)
+	StResetting : USINT; (*Resetting state machine - current state*)
+	StStarting : USINT; (*Starting state machine - current state*)
+	StUnholding : USINT; (*Unholding state machine - current state*)
+	StUnsuspending : USINT; (*Unsuspending state machine - current state*)
+	StCompleting : USINT; (*Completing state machine - current state*)
+	StStopping : USINT; (*Stopping state machine - current state*)
+	StAborting : USINT; (*Aborting state machine - current state*)
+	ModuleNeedRestart : BOOL; (*At least one module need restart*)
+END_VAR
+(*Mode active*)
+VAR
+	AutoModeAct : BOOL; (*Automatic mode active*)
+	JogModeAct : BOOL; (*Jog mode active*)
+	ManualModeAct : BOOL; (*Manual mode active*)
+END_VAR
+(*Alarm manager*)
+VAR
+	WeightAbortMax : DINT; (*Highest weigth of active alarm in Abort queue (1:max weight; MIN_WEIGHT: lowest weight)*)
+	WeightStopMax : DINT; (*Highest weigth of active alarm in Stop queue (1:max weight; MIN_WEIGHT: lowest weight)*)
+	WeightWarningMax : DINT; (*Highest weigth of active alarm in Warning queue (1:max weight; MIN_WEIGHT: lowest weight)*)
+	AcousticCount : UINT; (*Number of managed and active alarms with acousting signal behaviour*)
+	OldMacroNum : USINT := 255; (*Old value of macromodule number*)
+	AlrOld : ARRAY[0..31] OF UDINT; (*Array of alarm requiring acknowledge*)
+	AlrActive : ARRAY[0..31] OF UDINT; (*Array of alarm requiring acknowledge*)
+	AtLeast : BOOL; (*At least one alarm present that require acknowledge*)
+	EdgeAlarm : BOOL; (*At least one alarm present that is not yet acknowledged*)
+	BlueOld : ARRAY[0..31] OF UDINT; (*Array of blue lamp alarm requiring acknowledge*)
+	BlueActive : ARRAY[0..31] OF UDINT; (*Array of blue lamp alarm requiring acknowledge*)
+	EdgeBlue : BOOL; (*At least one blue lamp alarm present that is not yet acknowledged*)
+END_VAR

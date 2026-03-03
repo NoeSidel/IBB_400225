@@ -1,0 +1,108 @@
+(********************************************************************
+ * COPYRIGHT --  
+ ********************************************************************
+ * Program: HandlingFileManager
+ * File: HandlingFileManager.var
+ ********************************************************************
+ * Local variables of program HandlingFileManager
+ ********************************************************************)
+(*Mapp function block*)
+VAR
+	MpRecipeXmlFM : MpRecipeXml;
+	MpRecipeRegPar_Config : MpRecipeRegPar;
+	MpRecipeRegPar_Recipe : MpRecipeRegPar;
+	MpRecipeRegPar_Alarm : MpRecipeRegPar;
+	MpRecipeRegPar_StatsMacro : MpRecipeRegPar;
+	MpRecipeRegPar_StatsModule : MpRecipeRegPar;
+	pMpLinkRecipeXml : UDINT; (*Pointer to MpLink of RecipeXml object*)
+END_VAR
+(*File IO function block*)
+VAR
+	CreateDir : DirCreate;
+	FileCp : FileCopy;
+	FileDel : FileDelete;
+	OpenDir : DirOpen;
+	DReadEx : DirReadEx;
+	CloseDir : DirClose;
+END_VAR
+(*AsTime function block*)
+VAR
+	GetDateTime : DTGetTime;
+END_VAR
+(*Process variables*)
+VAR
+	PVNameConfig : STRING[100]; (*Target variable for the configuration*)
+	PVNameRecipe : STRING[100]; (*Target variable for the Recipes*)
+	PVNameAlarm : STRING[100]; (*Target variable for the Alarms*)
+	PVNameStatsMacro : STRING[100]; (*Target variable for the macromodule statiscs*)
+	PVNameStatsModule : STRING[100]; (*Target variable for the modules statiscs*)
+	MacroNumStr : STRING[3]; (*Macromodule number converted to string*)
+END_VAR
+(*Command*)
+VAR
+	CmdFolderCreate : BOOL; (*Create default folder*)
+	CmdRecFileList : BOOL; (*List recipes*)
+	CmdConfigLoad : BOOL; (*Load machine configuration*)
+	CmdConfigSave : BOOL; (*Save machine configuration*)
+	CmdAlarmLoad : BOOL; (*Load alarm configuration*)
+	CmdAlarmSave : BOOL; (*Save alarm configuration*)
+	CmdStatsLoad : BOOL; (*Load statistics*)
+	CmdStatsSave : BOOL; (*Save statistics*)
+	CmdStatsCheck : BOOL; (*Check statistics consistency*)
+END_VAR
+(*Var*)
+VAR
+	PackML : REFERENCE TO t_MacroModule; (*Reference to own macromodule*)
+	FileHeader : MpRecipeXmlHeaderType; (*File header*)
+	FirstConfigLoad : BOOL; (*First load of a Configuration*)
+	FirstRecipeLoad : BOOL; (*First load of a Recipe*)
+	FirstAlarmLoad : BOOL; (*First load of an Alarm*)
+	FirstStatsLoad : BOOL; (*First load of statistics*)
+	RecInTmp : USINT; (*Number of recipe in temporary memory*)
+	StStatsAuto : UINT := 0; (*Auto save statistics state machine - current state*)
+	StBoot : UINT; (*Boot state machine - current state*)
+	StFMState : t_FileManagerState; (*File manager internal state*)
+	StFileList : t_FileListState; (*FILE_LIST internal state*)
+	FileList : fiDIR_READ_EX_DATA; (*List of files*)
+	FileName : STRING[12];
+	FileNameSrc : STRING[12]; (*Name of the source file in a copy operation*)
+	FileNameDst : STRING[12]; (*Name of the destination file in a copy operation*)
+	i : USINT;
+	j : UINT;
+	FilterName : ARRAY[0..12] OF USINT; (*Filter for file list creation*)
+	RecipeSize : UINT; (*Size of recipe structure*)
+	StatsMacroSize : UINT; (*Size of macromodule statistics structure*)
+	StatsModuleSize : UINT; (*Size of modules statistics structure*)
+	CategoryConfig : STRING[50];
+	CategoryRecipe : STRING[50];
+	CategoryAlarm : STRING[50];
+	CategoryStats : STRING[50];
+	RecipeEditAddr : UDINT; (*Pointer to recipe in edit*)
+	RecipeRunAddr : UDINT; (*Pointer to recipe running*)
+	RecipeTmpAddr : UDINT; (*Pointer to recipe in temporary location*)
+	DefaultRecAddr : UDINT; (*Pointer to default recipe*)
+	MacroStatsAddr : UDINT; (*Pointer to macromodule statistics*)
+	ModuleStatsAddr : UDINT; (*Pointer to module statistics*)
+	MacroStatsTmpAddr : UDINT; (*Pointer to macromodule temporary statistics*)
+	ModuleStatsTmpAddr : UDINT; (*Pointer to module temporary statistics*)
+	MacroStatsValidAddr : UDINT; (*Pointer to macromodule statistics data valid flag*)
+	ModuleStatsValidAddr : UDINT; (*Pointer to module statistics data valid flag*)
+	MacroStatsTmpValidAddr : UDINT; (*Pointer to macromodule temporary statistics data valid flag*)
+	ModuleStatsTmpValidAddr : UDINT; (*Pointer to module temporary statistics data valid flag*)
+	R_RecName : R_TRIG; (*Pulse to update rec name trigger*)
+	R_RecRun : R_TRIG; (*Pulse to update rec run trigger*)
+	StatsMacroValid : REFERENCE TO BOOL; (*Macromodule statistics memory valid*)
+	StatsModuleValid : REFERENCE TO BOOL; (*Module statistics memory valid*)
+	StatsMacroFileValid : REFERENCE TO BOOL; (*Macromodule statistics file valid*)
+	StatsModuleFileValid : REFERENCE TO BOOL; (*Module statistics file valid*)
+	StatsTimeMem : TIME; (*Statistics save - timestamp of last save*)
+	StatsTimeCount : TIME; (*Statistics save - elapsed time since last save*)
+END_VAR
+(*Recipe description parameters*)
+VAR
+	EnableRecipePar : BOOL; (*Enable recipe parameters*)
+	ParList : ARRAY[0..TOKENIZER_MAX_TOKEN] OF t_TokenizerToken; (*Parameter list*)
+	RetVal : INT; (*Function return value*)
+	ParDescription : STRING[255]; (*Recipe description field*)
+	ParProductID : UINT; (*Product ID*)
+END_VAR

@@ -1,0 +1,19 @@
+(*Variables*)
+(*Broken bottle at infeed*)
+VAR
+	R_RejectIn : R_TRIG; (*Step cam - rising edge*)
+	F_RejectIn : F_TRIG; (*Step cam - falling edge*)
+	OldBrokenBottleIn : BOOL; (*Old - Broken bottle detection*)
+	BrokenAdvanceIn : USINT; (*Compensation for speed*)
+	BrokenShiftPosIn : UINT; (*Position in the shift register*)
+	TOF_BrokenIn : TOF; (*Delay for alarm*)
+END_VAR
+(*Broken bottle at outfeed*)
+VAR
+	R_RejectOut : R_TRIG; (*Step cam - rising edge*)
+	F_RejectOut : F_TRIG; (*Step cam - falling edge*)
+	OldBrokenBottleOut : BOOL; (*Old - Broken bottle detection*)
+	BrokenAdvanceOut : USINT; (*Compensation for speed*)
+	BrokenShiftPosOut : UINT; (*Position in the shift register*)
+	TOF_BrokenOut : TOF; (*Delay for alarm*)
+END_VAR

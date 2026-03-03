@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.2.12.129 SP?>
+<AcoposParameterTable>
+  <Root Name="Parameters">
+    <Group Name="DELAY">
+      <Parameter Name="FUNCTION_BLOCK_CREATE" ID="777" Value="DELAY_IN_PARID+0" Description="Function block: Create a FB instance" />
+      <Parameter Name="DELAY_IN_PARID+0" ID="7168" Value="MA1_CYCLIC_POS" Description="FB0 DELAY parameter ID of input" />
+      <Parameter Name="DELAY_TIME+0" ID="7176" Value="0.0132" Unit="s" Description="FB0 DELAY time" />
+    </Group>
+  </Root>
+</AcoposParameterTable>

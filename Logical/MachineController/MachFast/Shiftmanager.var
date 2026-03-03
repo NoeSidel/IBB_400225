@@ -1,0 +1,23 @@
+(*Variables*)
+VAR
+	TON_UpdateShift : TON; (*Maximum delay between two update of shift register calculation*)
+	BeginOfStep : BOOL; (*Begin of step pulse*)
+END_VAR
+(*Mask*)
+VAR
+	EmptyLen : UINT; (*Lenght of mask for shift register empty*)
+	EmptyLenOld : UINT; (*Lenght of mask for shift register empty*)
+	MaskEmpty : ARRAY[0..15] OF BYTE; (*Mask to test shift register empty*)
+	EmptyCarBegin : UINT; (*Carousel shift register empty - beginning step*)
+	EmptyCarEnd : UINT; (*Carousel shift register empty - end step*)
+	EmptyCarLen : UINT; (*Lenght of mask for carousel shift register emptyl*)
+	EmptyCarLenOld : UINT; (*Lenght of mask for carousel shift register emptyl*)
+	MaskEmptyCar : ARRAY[0..15] OF BYTE; (*Mask to test carousel shift register empty*)
+END_VAR
+(*Bottle presence*)
+VAR
+	BottleCarouselIn : BOOL; (*Bottle presence at carousel infeed*)
+	BottleCarouselOut : BOOL; (*Bottle presence at carousel outfeed*)
+	BottleCarouselInMem : BOOL := TRUE; (*Bottle presence at carousel infeed - fault memory*)
+	BottleCarouselOutMem : BOOL := TRUE; (*Bottle presence at combi outfeed - fault memory*)
+END_VAR

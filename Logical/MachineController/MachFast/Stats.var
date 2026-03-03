@@ -1,0 +1,11 @@
+VAR
+	BottleSample : BOOL; (*Bottle shift register sample*)
+	RejectSample : WORD; (*Reject shift register sample*)
+	Rejected : BOOL; (*Bottle was really rejected*)
+	R_PowerMeter : R_TRIG; (*Power meter pulse - rising edge*)
+	R_FlowMeter : R_TRIG; (*Flow meter pulse - rising edge*)
+	TON_StatMin : TON; (*One minute timer*)
+	TON_StatProduct : TON; (*One minute timer - machine producing*)
+	RecInUse : USINT; (*Number of recipe in use*)
+	RecInEdit : USINT; (*Number of recipe in edit*)
+END_VAR

@@ -1,0 +1,7 @@
+VAR CONSTANT
+	DUMMY_ALARM : UINT := 9999; (*Dummy alarm number*)
+	REASON_EXT : UINT := 8888; (*State change requested via interface*)
+	ENABLE_ALARM_FILTER : BOOL := TRUE; (*Enable alarm filter*)
+	PRIORITY_QUEUE_ENABLE : BOOL := FALSE; (*Priority queue management enable (TRUE: queue managed with priority; FALSE: priority ignored*)
+	MIN_WEIGHT : DINT := 2147483647;
+END_VAR

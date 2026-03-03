@@ -1,0 +1,47 @@
+(*Module parameters*)
+VAR
+	ModNum : USINT; (*My own module number*)
+	ExtLimitEnable : BOOL; (*Enable external limit switches*)
+END_VAR
+(*Movement parameters*)
+VAR
+	DeadBand : UINT; (*Width of the dead band to stop the motor (analog)*)
+	StandStillHyst : UINT; (*Hysteresis for stand still detection*)
+END_VAR
+(*Var*)
+VAR
+	Parameters : REFERENCE TO t_LiftParameters; (*Parameters*)
+	Values : REFERENCE TO t_LiftValues; (*Actual values*)
+	Stats : REFERENCE TO t_LiftStats; (*Statistics*)
+	StCyclic : UINT; (*Main state machine*)
+	StControl : UINT; (*Control sequencer state*)
+	RestartReq : BOOL; (*Request module restart*)
+	AnalogPosMin : INT; (*Minimum position for scaling (analog)*)
+	AnalogPosMax : INT; (*Maximum position for scaling (analog)*)
+	SetPosPts : INT; (*Setpoint position (analog)*)
+	Movement : t_LiftMovement; (*Movement command*)
+	TOF_Timeout : TOF; (*TOF for stall detection*)
+	Timeout : BOOL; (*Timeout during movement*)
+	OnSwitch : BOOL; (*Error - movement against a limit switch*)
+END_VAR
+(*Input Output*)
+VAR
+	doFwd : BOOL; (*Output: move forward (up)*)
+	doBack : BOOL; (*Output: move backward (down)*)
+	diMaxHeight : BOOL; (*Sensor - module not at maximum height*)
+	diMinHeight : BOOL; (*Sensor - module not at minimum height*)
+	diExtMaxHeight : BOOL; (*External sensor - module not at maximum height*)
+	diExtMinHeight : BOOL; (*External sensor - module not at minimum height*)
+	aiActPosPts : INT; (*Actual position of the module (analog)*)
+END_VAR
+(*Movement detection*)
+VAR
+	OldPosPts : INT; (*Old position for stand still detection (analog)*)
+	MoveActive : BOOL; (*Module in movement*)
+	TOF_Movement : TOF; (*TOF for movement detection*)
+END_VAR
+(*Movement changement rate*)
+VAR
+	OldMovement : t_LiftMovement; (*Old movement command*)
+	TOF_MovementCmd : TOF; (*Delay between different commands*)
+END_VAR

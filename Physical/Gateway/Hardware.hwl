@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?AutomationStudio FileVersion="4.9"?>
+<BR.AS.HardwareTopology>
+  <TimeStamps>
+    <TimeStamp LogicalPath="Gateway.Hardware.hw" LastWriteTime="06/27/2023 14:39:47" />
+  </TimeStamps>
+  <Modules>
+    <Module Name="X20CP3586_0318A0" Type="X20CP3586" X="123" Y="123" />
+    <Module Name="EPL_Labeller" Type="X20IF1082-2" X="235" Y="123" />
+    <Module Name="X20BM11" Type="X20BM11" X="323" Y="123" />
+    <Module Name="X20DI6371_0318A4.2" Type="X20DI6371" X="323" Y="123" />
+    <Module Name="X20TB12" Type="X20TB12" X="323" Y="150" />
+    <Module Name="X20BM11b" Type="X20BM11" X="336" Y="123" />
+    <Module Name="X20DS4389_0318A5" Type="X20DS4389" X="336" Y="123" />
+    <Module Name="X20TB12b" Type="X20TB12" X="336" Y="150" />
+  </Modules>
+  <Links />
+  <InfoElements />
+</BR.AS.HardwareTopology>

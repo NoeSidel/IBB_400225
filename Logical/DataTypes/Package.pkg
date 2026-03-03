@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File" Description="Local data types">CommonRecipe.typ</Object>
+    <Object Type="File" Description="Local data types">CommonConfig.typ</Object>
+    <Object Type="File" Description="Package data types">CommonHmi.typ</Object>
+    <Object Type="File">CommonStat.typ</Object>
+    <Object Type="File" Description="Local data types">MCRecipe.typ</Object>
+    <Object Type="File" Description="Local data types">MCConfig.typ</Object>
+    <Object Type="File">MCHmi.typ</Object>
+    <Object Type="File">MCStat.typ</Object>
+    <Object Type="File" Description="Local data types">HandlingRecipe.typ</Object>
+    <Object Type="File" Description="Local data types">HandlingConfig.typ</Object>
+    <Object Type="File" Description="Package data types">HandlingHmi.typ</Object>
+    <Object Type="File">HandlingStat.typ</Object>
+    <Object Type="File">HandlingExchange.typ</Object>
+    <Object Type="File">BayExchange.typ</Object>
+    <Object Type="File">RollExchange.typ</Object>
+    <Object Type="File">PSLExchange.typ</Object>
+    <Object Type="File">CGExchange.typ</Object>
+    <Object Type="File">HotMeltExchange.typ</Object>
+    <Object Type="File" Description="Macromodule exchange data type">MacroExchange.typ</Object>
+    <Object Type="File" Description="Conveyor exchange data">ConvExchange.typ</Object>
+    <Object Type="File" Description="EIT">EIT.typ</Object>
+    <Object Type="File" Description="OMAC">OMAC.typ</Object>
+    <Object Type="File" Description="Weihenstephan">WS.typ</Object>
+    <Object Type="File" Description="DAP">DAP.typ</Object>
+    <Object Type="File" Description="Machine power meter">MachPowerMeter.typ</Object>
+    <Object Type="File" Description="Data collection for statistical purposes">DataCollection.typ</Object>
+  </Objects>
+</Package>

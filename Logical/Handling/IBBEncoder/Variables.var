@@ -1,0 +1,34 @@
+(*Configuration parameters*)
+VAR
+	pSenderAxis : UDINT; (*Address of sender axis*)
+	pEncoderAxis : UDINT; (*Address of encoder axis*)
+	EncOffset : DINT; (*Encoder zero offset*)
+	EncScaling : UDINT; (*Encoder scaling: increment per encoder revolution*)
+	LoadScaling : UDINT; (*Load scaling: units per load revolution*)
+	CyclicSend : UINT; (*ParID sent cyclic*)
+	CyclicPos : ARRAY[0..1] OF UINT; (*Cyclic position input*)
+	CyclicPosStatus : UINT; (*ParID of cyclic position status*)
+	EncOutParID : UINT; (*ParID used as source position*)
+END_VAR
+(*Variables*)
+VAR
+	StEncoder : UINT; (*Encoder state machine - current state*)
+	EncoderAxis : REFERENCE TO ACP10AXIS_typ; (*Reference to encoder axis*)
+	ReadParID : MC_BR_ReadParID; (*Function to read ParID*)
+	WriteParID : MC_BR_WriteParID; (*Function to write ParID*)
+	InitAxis : MC_BR_InitAxisSubjectPar; (*Initialize axis data*)
+	OldEncOffset : DINT; (*Old: encoder zero offset*)
+	TON_Status : TON; (*Delay between status query*)
+	StatusQuery : USINT; (*Status query index*)
+	EncStatus : DINT; (*Encoder status*)
+	CommStatus : USINT; (*Status of communication with master axis*)
+	ZeroParID : UINT := 0; (*ParID initialized to zero*)
+END_VAR
+(*PLC Open management*)
+VAR
+	McReset : MC_Reset; (*MC_Reset function block*)
+	McMasterDriveStatus : MC_BR_ReadDriveStatus; (*MC_BR_ReadDriveStatus function block - master axis*)
+	McSlaveDriveStatus : MC_BR_ReadDriveStatus; (*MC_BR_ReadDriveStatus function block - slave axis*)
+	MasterDriveStatus : MC_DRIVESTATUS_TYP; (*Drive status structure - master axis*)
+	SlaveDriveStatus : MC_DRIVESTATUS_TYP; (*Drive status structure - slave axis*)
+END_VAR

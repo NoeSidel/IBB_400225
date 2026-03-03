@@ -1,0 +1,71 @@
+(*Variables*)
+VAR
+	i : UINT; (*Iterator*)
+	j : USINT;
+	R_GroupTypeSel : ARRAY[1..MAX_BAY] OF R_TRIG; (*Group type selection pulse*)
+	TmpGroupModeOther : INT; (*Group type combination for other- temporary variable*)
+	TmpGroupModeRoll : INT; (*Group type combination for roll - temporary variable*)
+	TmpGroupModeArray : ARRAY[1..MAX_BAY] OF UINT; (*Group order - temporary variable*)
+	TmpGroupNthArray : ARRAY[1..MAX_BAY] OF UINT; (*Group apply label every n'th bottle - temporary variable*)
+	TmpGroupEnabled : USINT; (*Number of group enabled - temporary variable*)
+	StartLampFix : BOOL; (*Start lamp fixed on condition*)
+	StartLampBlink : BOOL; (*Start lamp blink condition*)
+END_VAR
+VAR RETAIN
+	SetProdSpeedBPH : UDINT; (*Production speed setpoint (bph)*)
+END_VAR
+(*Pneumatic*)
+VAR
+	TON_PneumaticCmd : TON; (*Delay after main air valve command*)
+	TON_PneumaticLow : TON; (*Delay before main air value low*)
+	TON_PneumaticAlmostLow : TON; (*Delay before main air value almost low*)
+	TON_PneumaticFaulty : TON; (*Delay before main air valve fault*)
+END_VAR
+(*Recipe*)
+VAR
+	RF_NewRecName : RF_TRIG; (*RecName was updated - pulse*)
+	RF_NewRecRun : RF_TRIG; (*Recipe put in run - pulse*)
+	OldSelectedNum : USINT; (*Number of previous recipe selected*)
+	RecInEdit : USINT; (*Number of recipe in edit*)
+END_VAR
+(*Mode change*)
+VAR
+	TON_JogMode : TON; (*Settling time for jog mode*)
+	TON_ManualMode : TON; (*Settling time for manual mode*)
+	TON_AutoMode : TON; (*Settling time for auto mode*)
+END_VAR
+(*Change format*)
+VAR
+	StFormatHome : USINT; (*Change format state machine - home position*)
+	GroupAtHome : BOOL; (*All groups are at home position*)
+	StFormatAuto : USINT; (*Change format state machine - auto postion*)
+	GroupAtRecipe : BOOL; (*All groups are at recipe position*)
+	F_MCManIdle : F_TRIG; (*Machine controller - leaving manual idle*)
+	F_HandlingManIdle : F_TRIG; (*Handling - leaving manual idle*)
+	F_GroupManIdle : ARRAY[1..MAX_MACRO] OF F_TRIG; (*Group - leaving manual idle*)
+END_VAR
+(*Bactch process*)
+VAR
+	R_BatchCounterCmd : R_TRIG; (*Batch counter pushbutton - rising edge*)
+	R_BatchReached : R_TRIG; (*Batch counter reached - rising edge*)
+	OldBottleBatchCounter : UDINT; (*Batch process stored start counter on pushbutton - rising edge*)
+	BatchCounterEnable : BOOL; (*Batch process active*)
+	BatchCounterTarget : DINT; (*Batch process - actual target*)
+	TOF_AlarmBatch : TOF; (*Batch processing - delay after alarm set*)
+END_VAR
+(*Start process*)
+VAR
+	R_StartProcessCmd : R_TRIG; (*Start process pushbutton - rising edge*)
+END_VAR
+(*Date and time settings*)
+VAR
+	SetTimeOffset : CfgSetTimeOffset; (*Set PLC time offset*)
+END_VAR
+(*Operator presence*)
+VAR
+	TOF_ScreenTouched : TOF; (*Delay after screen touched by operator*)
+	TON_ScreenTouched : TON; (*Delay after screen touched by operator*)
+	ScreenTouched : BOOL; (*Screen touched by operator*)
+	TP_OperatorPresence : TP; (*Delay for operator presence*)
+	OldModeSelector : USINT; (*Old status for mode selector*)
+END_VAR

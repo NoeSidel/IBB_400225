@@ -1,0 +1,6 @@
+VAR
+	TON_CoderSafe : TON; (*Delay before coder safety circuit engaged*)
+	TOF_CoderSafe : TOF; (*Delay after coder safety circuit engaged*)
+	TP_CoderStart : TP; (*Coder start pulse*)
+	R_CoderWarning : R_TRIG; (*diCoderWarning rising edge*)
+END_VAR
